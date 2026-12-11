@@ -47,11 +47,11 @@
     selfInfoTips3: 副业
     selfInfoContent3: 🧑‍💻 业余开发者
   personalities:
-    author_name: 折腾型人格
-    personality_type: ENTP
+    author_name: ""
+    personality_type: ""
     photo_url: https://q1.qlogo.cn/g?b=qq&nk=83955506&s=640
     personality_img: https://bu.dusays.com/2023/02/15/63ec8fd9a9b17.png
-    name_url: https://www.16personalities.com/
+    name_url: ""
     personality_type_color: "#ac899c"
   maxim:
     maxim_tips: 座右铭

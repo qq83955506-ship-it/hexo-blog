@@ -819,7 +819,7 @@ aside:
     category: true
   card_author:
     enable: true
-    description: 欲买桂花同载酒 · 终不似少年游
+    description: 欲买桂花同载酒，终不似少年游
     name_link: /
 
   card_announcement:
@@ -1062,7 +1062,7 @@ home_top:
   enable: true # 开关
   timemode: date #date/updated
   title: 楠神的blog
-  subTitle: 欲买桂花同载酒 · 终不似少年游
+  subTitle: 欲买桂花同载酒，终不似少年游
   siteText: blog1.83955506.xyz
   category:
     - name: 电商资讯
@@ -1250,6 +1250,7 @@ dynamicEffect:
 inject:
   head:
     - <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css">
+    - <style>.card-widget.card-info{background:url(/images/card-bg.jpg) center/cover no-repeat !important}.card-widget.card-info .author-info__desc{white-space:normal !important;line-height:1.5;max-width:9em}</style>
     # 自定义css
     # - <link rel="stylesheet" href="/css/custom.css" media="defer" onload="this.media='all'">
 

@@ -1,6 +1,7 @@
 ---
 title: "电商资讯日报｜2026年12月11日：双12今晚加码、即时零售扩围与平台AI商品图规模化"
 date: 2026-12-11 19:59:00
+tags: [电商资讯, 淘宝天猫, AI, 双12]
 categories:
   - "电商资讯"
 cover: "https://pic.cyol.com/img/20201112/img_969f1db66b4a9f08f0f38d83161eda1557_c.jpg"

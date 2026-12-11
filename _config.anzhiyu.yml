@@ -644,7 +644,7 @@ sidebar:
     tag: true
     category: true
   menus_items: true
-  tags_cloud: false
+  tags_cloud: true
   display_mode: true
   nav_menu_project: false
 
@@ -1189,11 +1189,11 @@ greetingBox:
 
 # 文章顶部ai摘要
 post_head_ai_description:
-  enable: true
-  gptName: AnZhiYu
+  enable: false
+  gptName: 楠神
   mode: local # 默认模式 可选值: tianli/local
   switchBtn: false # 可以配置是否显示切换按钮 以切换tianli/local
-  btnLink: https://afdian.net/item/886a79d4db6711eda42a52540025c377
+  btnLink: /about/
   randomNum: 3 # 按钮最大的随机次数，也就是一篇文章最大随机出来几种
   basicWordCount: 1000 # 最低获取字符数, 最小1000, 最大1999
   key: xxxx
@@ -1245,6 +1245,7 @@ dynamicEffect:
 inject:
   head:
     - <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css">
+    - <style>.author-content-item.personalities,.author-content-item.myphoto{display:none !important}</style>
     - <style>.post-reward{display:none !important}</style>
     - <style>#sidebar-menus{padding:20px 18px}#sidebar-menus .sidebar-site-data{background:linear-gradient(135deg,#425AEF,#7b8cff);border-radius:16px;padding:14px 0;margin-bottom:16px}#sidebar-menus .sidebar-site-data a{color:#fff}#sidebar-menus .sidebar-menu-item-title{font-size:12px;opacity:.55;margin:14px 4px 8px;display:block}#sidebar-menus .menu-item{border-radius:12px}#sidebar-menus .site-page{padding:10px 12px;border-radius:12px}#sidebar-menus .site-page:hover{background:rgba(66,90,239,.1)}</style>
     - <style>.card-widget.card-info{background:url(/images/card-bg.jpg) center/cover no-repeat !important}.card-widget.card-info .author-info__desc{white-space:normal !important;line-height:1.5;max-width:9em}</style>

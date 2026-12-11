@@ -1,6 +1,7 @@
 ---
 title: "加速你的项目！详解 Cloudflare Workers & Pages 优选域名设置"
 date: 2026-12-04 11:04:41
+tags: [Cloudflare, Workers]
 categories:
   - "默认分类"
 cover: "https://blog.cmliussss.com/img/BestWorkers.png"

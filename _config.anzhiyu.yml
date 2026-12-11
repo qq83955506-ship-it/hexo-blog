@@ -71,15 +71,18 @@ copy:
 # formal:
 #   name: link || icon
 social:
-  # Github: https://github.com/anzhiyu-c || anzhiyu-icon-github
+  Github: https://github.com/qq83955506-ship-it || anzhiyu-icon-github
   # BiliBili: https://space.bilibili.com/372204786 || anzhiyu-icon-bilibili
 
 # 作者卡片 状态
 author_status:
-  enable: false
+  enable: true
   # 可以是任何图片，建议放表情包或者emoji图片，效果都很好，[表情包速查](https://emotion.xiaokang.me/)
   statusImg: "https://bu.dusays.com/2023/08/24/64e6ce9c507bb.png"
   skills:
+    - 🐑 薅羊毛小能手
+    - 🛒 电商运营人
+    - 💡 分享个人感悟
     # - 🤖️ 数码科技爱好者
     # - 🔍 分享与热心帮助
     # - 🏠 智能家居小能手

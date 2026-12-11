@@ -1,0 +1,27 @@
+backend:
+  name: github
+  repo: qq83955506-ship-it/hexo-blog
+  branch: main
+  base_url: https://decap-cms-auth.qq83955506.workers.dev
+  auth_endpoint: auth
+
+locale: zh_Hans
+site_url: https://blog1.83955506.xyz
+display_url: https://blog1.83955506.xyz
+
+media_folder: source/images/uploads
+public_folder: /images/uploads
+
+collections:
+  - name: posts
+    label: 文章
+    folder: source/_posts
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - { label: 标题, name: title, widget: string }
+      - { label: 发布时间, name: date, widget: datetime, format: "YYYY-MM-DD HH:mm:ss", date_format: "YYYY-MM-DD", time_format: "HH:mm:ss" }
+      - { label: 分类, name: categories, widget: list, required: false }
+      - { label: 标签, name: tags, widget: list, required: false }
+      - { label: 封面图, name: cover, widget: image, required: false }
+      - { label: 正文, name: body, widget: markdown }

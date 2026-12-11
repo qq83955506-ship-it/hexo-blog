@@ -1,0 +1,7 @@
+top:
+  - name: 音乐
+    id_name: card-music
+    class_name: card-music
+    icon: anzhiyufont anzhiyu-icon-music
+    html: |
+      <meting-js server="tencent" type="playlist" id="9590799858" fixed="false" autoplay="false" loop="all" order="random" preload="none" list-folded="true" list-max-height="240px" volume="0.7"></meting-js>

@@ -22,7 +22,7 @@
       icon: https://cdn.simpleicons.org/html5/white
     - name: CSS3
       color: "#1572B6"
-      icon: https://cdn.simpleicons.org/css3/white
+      icon: https://cdn.simpleicons.org/css/white
     - name: Node.js
       color: "#339933"
       icon: https://cdn.simpleicons.org/nodedotjs/white
@@ -40,7 +40,7 @@
       icon: https://cdn.simpleicons.org/wordpress/white
     - name: QQ
       color: "#12B7F5"
-      icon: https://cdn.simpleicons.org/tencentqq/white
+      icon: https://cdn.simpleicons.org/qq/white
     - name: 微信
       color: "#07C160"
       icon: https://cdn.simpleicons.org/wechat/white
@@ -49,7 +49,7 @@
       icon: https://cdn.simpleicons.org/taobao/white
     - name: VS Code
       color: "#007ACC"
-      icon: https://cdn.simpleicons.org/visualstudiocode/white
+      icon: https://cdn.simpleicons.org/vscode/white
     - name: Git
       color: "#F05032"
       icon: https://cdn.simpleicons.org/git/white

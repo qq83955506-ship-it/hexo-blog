@@ -47,9 +47,9 @@
     - name: 淘宝
       color: "#FF5000"
       icon: https://cdn.simpleicons.org/taobao/white
-    - name: VS Code
-      color: "#007ACC"
-      icon: https://cdn.simpleicons.org/vscode/white
+    - name: Markdown
+      color: "#000000"
+      icon: https://cdn.simpleicons.org/markdown/white
     - name: Git
       color: "#F05032"
       icon: https://cdn.simpleicons.org/git/white

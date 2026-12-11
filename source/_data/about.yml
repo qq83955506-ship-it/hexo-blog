@@ -1,0 +1,85 @@
+- name: 李楠
+  subtitle: 分享羊毛电商个人感悟，网络上的一隅
+  avatarImg: https://q1.qlogo.cn/g?b=qq&nk=83955506&s=640
+  description: 🧑‍💻 业余开发者 · 📦 电商运营 · 👨‍👩‍👧 已婚有娃
+  helloAbout: 业余，但从不敷衍。
+  avatarSkills:
+    left:
+      - 🧑‍💻 业余开发者
+      - 📦 电商运营
+    right:
+      - 👨‍👩‍👧 已婚有娃
+      - 🐑 薅羊毛小能手
+  aboutsiteTips:
+    tips: 追求
+    title1: 源于
+    title2: 热爱而去
+    word:
+      - 折腾
+      - 创造
+      - 分享
+      - 生活
+  skillsTips:
+    tips: 技能
+    title: 折腾过的项目
+  careers:
+    tips: 经历
+    title: 一路折腾，一路热爱
+    list:
+      - desc: 初中 · 钻进代码的世界，捣鼓 QQ卡盟、博客、代刷网
+        color: "#357ef5"
+      - desc: 高中 · 上线技术教程网、云免网
+        color: "#ff7242"
+      - desc: 如今 · 主业电商运营，和数据、流量、转化率打交道
+        color: "#42d392"
+      - desc: 副业 · 业余写代码，享受从零搭建的纯粹快乐
+        color: "#9b59b6"
+  map:
+    title: 我现在住在
+    StrengthenTitle: 中国，浙江湖州
+    background: https://bu.dusays.com/2023/02/15/63ec8fd9a9b17.png
+    backgroundDark: https://bu.dusays.com/2023/02/15/63ec8fd9a9b17.png
+  selfInfo:
+    selfInfoTips1: 生于
+    selfInfoContentYear: "90 后"
+    selfInfoTips2: 主业
+    selfInfoContent2: 📦 电商运营
+    selfInfoTips3: 副业
+    selfInfoContent3: 🧑‍💻 业余开发者
+  personalities:
+    author_name: 折腾型人格
+    personality_type: ENTP
+    photo_url: https://q1.qlogo.cn/g?b=qq&nk=83955506&s=640
+    personality_img: https://bu.dusays.com/2023/02/15/63ec8fd9a9b17.png
+    name_url: https://www.16personalities.com/
+    personality_type_color: "#ac899c"
+  maxim:
+    maxim_tips: 座右铭
+    maxim_top: 业余
+    maxim_bottom: 但从不敷衍
+  buff:
+    buff_tips: 特长
+    buff_top: 从零搭建
+    buff_bottom: 一路折腾，一路热爱
+  game:
+    game_tips: 爱好
+    game_title: 折腾网站
+    game_uid: blog1.83955506.xyz
+    game_bg: https://bu.dusays.com/2023/02/15/63ec8fd9a9b17.png
+  comic:
+    comic_tips: 偏好
+    comic_title: 喜欢的站点
+    comic_list:
+      - name: CMLiussss Blog
+        href: https://blog.cmliussss.com
+        cover: https://blog.cmliussss.com/img/favicon.ico
+  music:
+    music_tips: 音乐
+    music_title: 音乐馆
+    music_link: /music/
+    music_bg: https://bu.dusays.com/2023/02/15/63ec8fd9a9b17.png
+  like:
+    like_tips: 关注
+    like_title: 电商与 AI
+    like_bottom: 淘宝/天猫玩法 · AI 工具 · 羊毛分享
+    like_bg: https://bu.dusays.com/2023/02/15/63ec8fd9a9b17.png

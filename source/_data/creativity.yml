@@ -1,19 +1,55 @@
 - creativity_list:
-    - name: QQ卡盟
-      color: "#12b7f5"
-      icon: https://cdn.simpleicons.org/tencentqq/white
-    - name: 博客
-      color: "#425AEF"
-      icon: https://cdn.simpleicons.org/hexo/white
-    - name: 代刷网
-      color: "#ff7242"
-      icon: https://cdn.simpleicons.org/php/white
-    - name: 教程网
-      color: "#42d392"
-      icon: https://cdn.simpleicons.org/markdown/white
-    - name: 云免网
-      color: "#9b59b6"
+    - name: Cloudflare
+      color: "#F38020"
       icon: https://cdn.simpleicons.org/cloudflare/white
-    - name: 个人主页
-      color: "#f1c40f"
+    - name: GitHub
+      color: "#181717"
+      icon: https://cdn.simpleicons.org/github/white
+    - name: Hexo
+      color: "#0E83CD"
+      icon: https://cdn.simpleicons.org/hexo/white
+    - name: JavaScript
+      color: "#F7DF1E"
+      icon: https://cdn.simpleicons.org/javascript/black
+    - name: Python
+      color: "#3776AB"
+      icon: https://cdn.simpleicons.org/python/white
+    - name: PHP
+      color: "#777BB4"
+      icon: https://cdn.simpleicons.org/php/white
+    - name: HTML5
+      color: "#E34F26"
       icon: https://cdn.simpleicons.org/html5/white
+    - name: CSS3
+      color: "#1572B6"
+      icon: https://cdn.simpleicons.org/css3/white
+    - name: Node.js
+      color: "#339933"
+      icon: https://cdn.simpleicons.org/nodedotjs/white
+    - name: Docker
+      color: "#2496ED"
+      icon: https://cdn.simpleicons.org/docker/white
+    - name: Linux
+      color: "#FCC624"
+      icon: https://cdn.simpleicons.org/linux/black
+    - name: MySQL
+      color: "#4479A1"
+      icon: https://cdn.simpleicons.org/mysql/white
+    - name: WordPress
+      color: "#21759B"
+      icon: https://cdn.simpleicons.org/wordpress/white
+    - name: QQ
+      color: "#12B7F5"
+      icon: https://cdn.simpleicons.org/tencentqq/white
+    - name: 微信
+      color: "#07C160"
+      icon: https://cdn.simpleicons.org/wechat/white
+    - name: 淘宝
+      color: "#FF5000"
+      icon: https://cdn.simpleicons.org/taobao/white
+    - name: VS Code
+      color: "#007ACC"
+      icon: https://cdn.simpleicons.org/visualstudiocode/white
+    - name: Git
+      color: "#F05032"
+      icon: https://cdn.simpleicons.org/git/white

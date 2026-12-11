@@ -1,6 +1,7 @@
 ---
 title: "电商资讯日报｜2026年12月9日：抖音扶持新商家、小红书闪拍新规与AI电商提速"
 date: 2026-12-09 22:06:05
+tags: [电商资讯, 淘宝天猫, AI]
 categories:
   - "电商资讯"
 cover: "https://www.piyao.org.cn/20240202/133ea9d7bbf549b1862f87d71d0b3fff/20240202133ea9d7bbf549b1862f87d71d0b3fff_20240202ecde09db774240b69a593628e09fbcf9.jpg"

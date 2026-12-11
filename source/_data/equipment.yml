@@ -1,0 +1,12 @@
+- class_name: 我的装备
+  description: 日常使用的好物
+  tip: 持续更新中
+  good_things:
+    - title: 数码设备
+      description: 日常主力设备
+      equipment_list:
+        - name: 待补充
+          specification: 告诉我你的设备，我来填
+          description: 手机、电脑、耳机等都可以放这里
+          image: https://q1.qlogo.cn/g?b=qq&nk=83955506&s=640
+          link: https://blog1.83955506.xyz

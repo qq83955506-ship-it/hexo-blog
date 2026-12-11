@@ -1,0 +1,19 @@
+- creativity_list:
+    - name: QQ卡盟
+      color: "#12b7f5"
+      icon: https://cdn.simpleicons.org/tencentqq/white
+    - name: 博客
+      color: "#425AEF"
+      icon: https://cdn.simpleicons.org/hexo/white
+    - name: 代刷网
+      color: "#ff7242"
+      icon: https://cdn.simpleicons.org/php/white
+    - name: 教程网
+      color: "#42d392"
+      icon: https://cdn.simpleicons.org/markdown/white
+    - name: 云免网
+      color: "#9b59b6"
+      icon: https://cdn.simpleicons.org/cloudflare/white
+    - name: 个人主页
+      color: "#f1c40f"
+      icon: https://cdn.simpleicons.org/html5/white

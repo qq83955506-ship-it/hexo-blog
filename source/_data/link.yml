@@ -1,0 +1,16 @@
+- class_name: 我的站点
+  class_desc: 楠神的另一个博客
+  flink_style: anzhiyu
+  link_list:
+    - name: 楠神的blog（Halo版）
+      link: https://blog.951928534.xyz
+      avatar: https://q1.qlogo.cn/g?b=qq&nk=83955506&s=640
+      descr: 分享羊毛电商个人感悟，网络上的一隅
+- class_name: 友情链接
+  class_desc: 欢迎交换友链
+  flink_style: anzhiyu
+  link_list:
+    - name: CMLiussss Blog
+      link: https://blog.cmliussss.com
+      avatar: https://blog.cmliussss.com/img/favicon.ico
+      descr: CM喂饭干货满满

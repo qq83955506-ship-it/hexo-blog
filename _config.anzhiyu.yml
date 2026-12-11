@@ -644,7 +644,7 @@ sidebar:
     tag: true
     category: true
   menus_items: true
-  tags_cloud: true
+  tags_cloud: false
   display_mode: true
   nav_menu_project: false
 
@@ -1245,6 +1245,7 @@ dynamicEffect:
 inject:
   head:
     - <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css">
+    - <style>#sidebar-menus{padding:20px 18px}#sidebar-menus .sidebar-site-data{background:linear-gradient(135deg,#425AEF,#7b8cff);border-radius:16px;padding:14px 0;margin-bottom:16px}#sidebar-menus .sidebar-site-data a{color:#fff}#sidebar-menus .sidebar-menu-item-title{font-size:12px;opacity:.55;margin:14px 4px 8px;display:block}#sidebar-menus .menu-item{border-radius:12px}#sidebar-menus .site-page{padding:10px 12px;border-radius:12px}#sidebar-menus .site-page:hover{background:rgba(66,90,239,.1)}</style>
     - <style>.card-widget.card-info{background:url(/images/card-bg.jpg) center/cover no-repeat !important}.card-widget.card-info .author-info__desc{white-space:normal !important;line-height:1.5;max-width:9em}</style>
     # 自定义css
     # - <link rel="stylesheet" href="/css/custom.css" media="defer" onload="this.media='all'">

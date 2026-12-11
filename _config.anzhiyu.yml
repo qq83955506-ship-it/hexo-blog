@@ -5,6 +5,9 @@ menu:
     分类: /categories/ || anzhiyu-icon-shapes
     标签: /tags/ || anzhiyu-icon-tags
   友链: /link/ || anzhiyu-icon-link
+  音乐: /music/ || anzhiyu-icon-music
+  即刻: /essay/ || anzhiyu-icon-bolt
+  装备: /equipment/ || anzhiyu-icon-toolbox
   # 文章:
   #   隧道: /archives/ || anzhiyu-icon-box-archive
   #   分类: /categories/ || anzhiyu-icon-shapes

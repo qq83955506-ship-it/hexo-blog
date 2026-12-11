@@ -1,6 +1,7 @@
 ---
 title: "电商资讯日报｜2026年12月10日：拼多多回款提速、双12加码窗口临近与AI助手直连商家服务"
 date: 2026-12-10 22:01:23
+tags: [电商资讯, 淘宝天猫, AI, 双12]
 categories:
   - "电商资讯"
 cover: "https://goodgate.co.kr/wp-content/uploads/2026/06/2026-06-07_1688%EC%86%A1%EC%9E%A5%EC%9E%90%EB%8F%99%EB%8F%99%EA%B8%B0%ED%99%94_real8-1.jpg"

@@ -8,6 +8,7 @@ menu:
   音乐: /music/ || anzhiyu-icon-music
   即刻: /essay/ || anzhiyu-icon-bolt
   装备: /equipment/ || anzhiyu-icon-toolbox
+  关于: /about/ || anzhiyu-icon-user
   # 文章:
   #   隧道: /archives/ || anzhiyu-icon-box-archive
   #   分类: /categories/ || anzhiyu-icon-shapes

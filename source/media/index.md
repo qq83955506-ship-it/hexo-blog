@@ -13,5 +13,5 @@ date: 2026-12-11 22:12:00
 ## 📚 最近读过的书
 
 <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin:16px 0">
-<div style="text-align:center"><img src="https://q1.qlogo.cn/g?b=qq&nk=83955506&s=640" style="width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:12px"><div style="margin-top:6px;font-weight:600">待补充</div><div style="opacity:.65;font-size:13px">告诉我书名，我来填封面和感想</div></div>
+<div style="text-align:center"><img src="/images/book-zengguofan.jpg" style="width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:12px"><div style="margin-top:6px;font-weight:600">曾国藩家书</div><div style="color:#e74c3c">❤️❤️❤️❤️❤️ 5.0</div></div>
 </div>

@@ -819,7 +819,7 @@ aside:
     category: true
   card_author:
     enable: true
-    description: 分享羊毛电商个人感悟，网络上的一隅
+    description: 欲买桂花同载酒 · 终不似少年游
     name_link: /
 
   card_announcement:
@@ -1062,7 +1062,7 @@ home_top:
   enable: true # 开关
   timemode: date #date/updated
   title: 楠神的blog
-  subTitle: 分享羊毛电商个人感悟，网络上的一隅
+  subTitle: 欲买桂花同载酒 · 终不似少年游
   siteText: blog1.83955506.xyz
   category:
     - name: 电商资讯
@@ -1249,10 +1249,13 @@ dynamicEffect:
 # 插入代码到头部 </head> 之前 和 底部 </body> 之前
 inject:
   head:
+    - <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css">
     # 自定义css
     # - <link rel="stylesheet" href="/css/custom.css" media="defer" onload="this.media='all'">
 
   bottom:
+    - <script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script>
+    - <script src="https://cdn.jsdelivr.net/npm/meting@2.0.1/dist/Meting.min.js"></script>
     # 自定义js
     # - <script src="/js/xxx"></script>
 

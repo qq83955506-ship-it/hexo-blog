@@ -1,0 +1,9 @@
+- title: 即刻短文
+  subTitle: 记录日常的碎碎念
+  tips: 分享羊毛电商个人感悟，网络上的一隅
+  buttonText: 关于我
+  buttonLink: /about/
+  limit: 30
+  essay_list:
+    - content: 新博客上线了，Hexo + 安知鱼主题，慢慢把这里填满。
+      date: 2026-12-11

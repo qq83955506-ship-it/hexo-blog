@@ -8,5 +8,39 @@
 </head>
 <body>
   <script src="https://cdn.jsdelivr.net/npm/decap-cms@3/dist/decap-cms.js"></script>
+  <script>
+    var FRAMES = ['0','rainbow-girl','honor-light','bird-girl','purple-crystal','flower-ring','lantern-cloud','ease-cloud','festival-luck','happy-mouse','two-mouse','bull-puff','christmas-knot','christmas-ring','santa-claus','cactus','rabbit','gaoda','donut','bat','bilibili','constellation','putin','princess','mangci','maid','orchid','gulu','gufeng'];
+    var WIDGETS = ['0','angel','meteor','rain','wing','rotate-heart','fall-in-love','sun-flower','swirl-heart'];
+    function makePicker(list, kind) {
+      return createClass({
+        render: function () {
+          var value = this.props.value || '0';
+          var onChange = this.props.onChange;
+          return h('div', { style: { display: 'grid', gridTemplateColumns: 'repeat(5,1fr)', gap: '8px', padding: '8px 0' } },
+            list.map(function (f) {
+              var active = f === value;
+              return h('button', {
+                key: f, type: 'button',
+                onClick: function () { onChange(f); },
+                style: {
+                  background: active ? 'rgba(66,90,239,.08)' : '#fff',
+                  border: '2px solid ' + (active ? '#425aef' : '#e3e8f7'),
+                  borderRadius: '10px', padding: '6px 2px', cursor: 'pointer',
+                  display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '4px'
+                }
+              },
+                f === '0'
+                  ? h('span', { style: { width: '52px', height: '52px', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#bbb' } }, '无')
+                  : h('img', { src: '/images/' + kind + '/' + f + '.webp', alt: f, style: { width: '52px', height: '52px', objectFit: 'contain' } }),
+                h('span', { style: { fontSize: '11px', color: '#666', wordBreak: 'break-all', lineHeight: '1.2' } }, f)
+              );
+            })
+          );
+        }
+      });
+    }
+    CMS.registerWidget('frame-picker', makePicker(FRAMES, 'frame'));
+    CMS.registerWidget('pendant-picker', makePicker(WIDGETS, 'widget'));
+  </script>
 </body>
 </html>

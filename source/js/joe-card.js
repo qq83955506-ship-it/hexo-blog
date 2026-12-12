@@ -40,8 +40,12 @@ window.JOE_CARD = {
     var items = (statsMap[c.stats] || statsMap['category-tag-post']).map(function (s) {
       return '<a class="item" href="' + s[2] + '"><span class="num" data-jc-stat="' + s[0] + '">-</span><span>' + s[1] + '</span></a>';
     }).join('');
+    var ICONS = {
+      github: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 1.28.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>',
+      email: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M2 5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2zm2.3.5L12 12l7.7-6.5zM20 7.3l-8 6.8-8-6.8V19h16z"/></svg>'
+    };
     var social = c.social.map(function (s) {
-      return '<a href="' + s.url + '" target="_blank" rel="noopener" title="' + s.platform + '"><i class="' + s.icon + '"></i></a>';
+      return '<a href="' + s.url + '" target="_blank" rel="noopener" title="' + s.platform + '">' + (ICONS[s.platform] || s.platform) + '</a>';
     }).join('');
     card.innerHTML =
       '<img class="jc-cover" src="' + c.cover + '" alt="">' +
@@ -66,11 +70,11 @@ window.JOE_CARD = {
       document.querySelectorAll('[data-jc-stat="post"]').forEach(function (e) { e.textContent = posts || '-'; });
     }).catch(function () {});
     fetch('/categories/').then(function (r) { return r.text(); }).then(function (h) {
-      var n = (h.match(/category-list-link/g) || []).length;
+      var n = new Set(h.match(/href="\/categories\/[^"\/]+\//g) || []).size;
       document.querySelectorAll('[data-jc-stat="category"]').forEach(function (e) { e.textContent = n || '-'; });
     }).catch(function () {});
     fetch('/tags/').then(function (r) { return r.text(); }).then(function (h) {
-      var n = (h.match(/tag-cloud-list-item|tags-cloud-item/g) || []).length;
+      var n = new Set(h.match(/href="\/tags\/[^"\/]+\//g) || []).size;
       document.querySelectorAll('[data-jc-stat="tag"]').forEach(function (e) { e.textContent = n || '-'; });
     }).catch(function () {});
     document.querySelectorAll('[data-jc-stat="comment"]').forEach(function (e) { e.textContent = '0'; });

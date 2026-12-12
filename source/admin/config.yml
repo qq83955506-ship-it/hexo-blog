@@ -25,3 +25,79 @@ collections:
       - { label: 标签, name: tags, widget: list, required: false }
       - { label: 封面图, name: cover, widget: image, required: false }
       - { label: 正文, name: body, widget: markdown }
+
+  - name: settings
+    label: 站点设置
+    files:
+      - name: joe-card
+        label: 博主卡片
+        file: source/joe-card.json
+        fields:
+          - { label: 昵称, name: name, widget: string }
+          - { label: 签名, name: motto, widget: string, required: false }
+          - { label: 头像URL, name: avatar, widget: string }
+          - { label: 卡片背景图, name: cover, widget: image }
+          - label: 头像形状
+            name: avatar_shape
+            widget: select
+            options:
+              - { label: 圆形, value: circle }
+              - { label: 圆角矩形, value: rounded }
+          - label: 头像框
+            name: avatar_frame
+            widget: select
+            options:
+              - { label: "0", value: "0" }
+              - { label: "rainbow-girl", value: "rainbow-girl" }
+              - { label: "honor-light", value: "honor-light" }
+              - { label: "bird-girl", value: "bird-girl" }
+              - { label: "purple-crystal", value: "purple-crystal" }
+              - { label: "flower-ring", value: "flower-ring" }
+              - { label: "lantern-cloud", value: "lantern-cloud" }
+              - { label: "ease-cloud", value: "ease-cloud" }
+              - { label: "festival-luck", value: "festival-luck" }
+              - { label: "happy-mouse", value: "happy-mouse" }
+              - { label: "two-mouse", value: "two-mouse" }
+              - { label: "bull-puff", value: "bull-puff" }
+              - { label: "christmas-knot", value: "christmas-knot" }
+              - { label: "christmas-ring", value: "christmas-ring" }
+              - { label: "santa-claus", value: "santa-claus" }
+              - { label: "cactus", value: "cactus" }
+              - { label: "rabbit", value: "rabbit" }
+              - { label: "gaoda", value: "gaoda" }
+              - { label: "donut", value: "donut" }
+              - { label: "bat", value: "bat" }
+              - { label: "bilibili", value: "bilibili" }
+              - { label: "constellation", value: "constellation" }
+              - { label: "putin", value: "putin" }
+              - { label: "princess", value: "princess" }
+              - { label: "mangci", value: "mangci" }
+              - { label: "maid", value: "maid" }
+              - { label: "orchid", value: "orchid" }
+              - { label: "gulu", value: "gulu" }
+              - { label: "gufeng", value: "gufeng" }
+          - label: 头像挂件
+            name: avatar_pendant
+            widget: select
+            options:
+              - { label: "0", value: "0" }
+              - { label: "angel", value: "angel" }
+              - { label: "meteor", value: "meteor" }
+              - { label: "rain", value: "rain" }
+              - { label: "wing", value: "wing" }
+              - { label: "rotate-heart", value: "rotate-heart" }
+              - { label: "fall-in-love", value: "fall-in-love" }
+              - { label: "sun-flower", value: "sun-flower" }
+              - { label: "swirl-heart", value: "swirl-heart" }
+          - { label: 博主等级标识, name: level, widget: boolean }
+          - { label: 每日一句（签名为空时）, name: daily_quote, widget: boolean }
+          - label: 统计项
+            name: stats
+            widget: select
+            options:
+              - { label: "分类 · 标签 · 文章", value: category-tag-post }
+              - { label: "分类 · 标签 · 评论", value: category-tag-comment }
+              - { label: "分类 · 文章 · 评论", value: category-post-comment }
+              - { label: "标签 · 文章 · 评论", value: tag-post-comment }
+          - { label: 悬停彩带, name: ribbons, widget: boolean }
+          - { label: 显示前台切换器, name: picker, widget: boolean }

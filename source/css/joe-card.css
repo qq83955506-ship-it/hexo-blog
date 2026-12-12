@@ -59,3 +59,11 @@
 .jc-pick.active{border-color:#425aef;background:rgba(66,90,239,.08)}
 .jc-none{display:flex;align-items:center;justify-content:center;width:44px;height:44px;color:#bbb}
 .jc-social a{color:#425aef;display:inline-flex;margin:0 6px}
+.weather-card{padding:14px 16px;margin-top:16px}
+.wc-head{font-weight:700;margin-bottom:8px}
+.wc-now{display:flex;align-items:baseline;gap:10px}
+.wc-big{font-size:26px;font-weight:700}
+.wc-sub{color:#999;font-size:13px;margin:4px 0 10px}
+.wc-days{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center}
+.wc-day{display:flex;flex-direction:column;gap:2px;font-size:12px;color:#666;background:rgba(66,90,239,.06);border-radius:10px;padding:8px 2px}
+.wc-ico{font-size:18px}

@@ -49,3 +49,13 @@
 .joe-card:hover .jc-ribbons{opacity:1}
 .joe-card .jc-picker{position:relative;z-index:6;text-align:center;margin-top:10px}
 .joe-card .jc-picker select{max-width:46%;font-size:12px;border-radius:6px;padding:2px}
+
+.jc-picker{padding:10px 12px;border-top:1px dashed #e3e8f7}
+.jc-picker-title{font-size:12px;color:#999;margin:6px 0}
+.jc-picker-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.jc-pick{background:none;border:2px solid transparent;border-radius:10px;padding:4px 2px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+.jc-pick img{width:44px;height:44px;object-fit:contain}
+.jc-pick span{font-size:10px;color:#999;word-break:break-all;line-height:1.1}
+.jc-pick.active{border-color:#425aef;background:rgba(66,90,239,.08)}
+.jc-none{display:flex;align-items:center;justify-content:center;width:44px;height:44px;color:#bbb}
+.jc-social a{color:#425aef;display:inline-flex;margin:0 6px}

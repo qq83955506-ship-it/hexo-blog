@@ -1245,7 +1245,7 @@ dynamicEffect:
 # 插入代码到头部 </head> 之前 和 底部 </body> 之前
 inject:
   head:
-    - <link rel="stylesheet" href="/css/joe-card.css">
+    - <link rel="stylesheet" href="/css/joe-card.css?v=3">
     - <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css">
     - <style>.author-content-item.personalities,.author-content-item.myphoto{display:none !important}</style>
     - <style>.post-reward{display:none !important}</style>
@@ -1255,7 +1255,7 @@ inject:
     # - <link rel="stylesheet" href="/css/custom.css" media="defer" onload="this.media='all'">
 
   bottom:
-    - <script src="/js/joe-card.js"></script>
+    - <script src="/js/joe-card.js?v=3"></script>
     - <script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script>
     - <script src="https://cdn.jsdelivr.net/npm/meting@2.0.1/dist/Meting.min.js"></script>
     # 自定义js

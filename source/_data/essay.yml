@@ -5,5 +5,9 @@
   buttonLink: /about/
   limit: 30
   essay_list:
+    - content: 今天有些冷🥶 湖州这天儿，风一吹直打哆嗦，大家记得添衣。
+      date: 2026-12-12
+      image:
+        - /images/essay-cold-20261212.jpg
     - content: 新博客上线了，Hexo + 安知鱼主题，慢慢把这里填满。
       date: 2026-12-11

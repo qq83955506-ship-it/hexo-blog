@@ -1,55 +1,49 @@
 - creativity_list:
-    - name: Cloudflare
-      color: "#F38020"
-      icon: https://cdn.simpleicons.org/cloudflare/white
-    - name: GitHub
-      color: "#181717"
-      icon: https://cdn.simpleicons.org/github/white
-    - name: Hexo
-      color: "#0E83CD"
-      icon: https://cdn.simpleicons.org/hexo/white
-    - name: JavaScript
-      color: "#F7DF1E"
-      icon: https://cdn.simpleicons.org/javascript/black
-    - name: Python
-      color: "#3776AB"
-      icon: https://cdn.simpleicons.org/python/white
-    - name: PHP
-      color: "#777BB4"
-      icon: https://cdn.simpleicons.org/php/white
-    - name: HTML5
-      color: "#E34F26"
-      icon: https://cdn.simpleicons.org/html5/white
-    - name: CSS3
-      color: "#1572B6"
-      icon: https://cdn.simpleicons.org/css/white
-    - name: Node.js
-      color: "#339933"
-      icon: https://cdn.simpleicons.org/nodedotjs/white
-    - name: Docker
-      color: "#2496ED"
-      icon: https://cdn.simpleicons.org/docker/white
-    - name: Linux
-      color: "#FCC624"
-      icon: https://cdn.simpleicons.org/linux/black
-    - name: MySQL
-      color: "#4479A1"
-      icon: https://cdn.simpleicons.org/mysql/white
-    - name: WordPress
-      color: "#21759B"
-      icon: https://cdn.simpleicons.org/wordpress/white
-    - name: QQ
-      color: "#12B7F5"
-      icon: https://cdn.simpleicons.org/qq/white
     - name: 微信
       color: "#07C160"
-      icon: https://cdn.simpleicons.org/wechat/white
+      icon: /images/icons/wechat.svg
+    - name: QQ
+      color: "#12B7F5"
+      icon: /images/icons/qq.svg
+    - name: 支付宝
+      color: "#1677FF"
+      icon: /images/icons/alipay.svg
     - name: 淘宝
       color: "#FF5000"
-      icon: https://cdn.simpleicons.org/taobao/white
-    - name: Markdown
+      icon: /images/icons/taobao.svg
+    - name: 抖音
       color: "#000000"
-      icon: https://cdn.simpleicons.org/markdown/white
-    - name: Git
-      color: "#F05032"
-      icon: https://cdn.simpleicons.org/git/white
+      icon: /images/icons/tiktok.svg
+    - name: 快手
+      color: "#FF4906"
+      icon: /images/icons/kuaishou.svg
+    - name: 小红书
+      color: "#FF2442"
+      icon: /images/icons/xiaohongshu.svg
+    - name: 哔哩哔哩
+      color: "#FB7299"
+      icon: /images/icons/bilibili.svg
+    - name: 微博
+      color: "#E6162D"
+      icon: /images/icons/sinaweibo.svg
+    - name: 知乎
+      color: "#0066FF"
+      icon: /images/icons/zhihu.svg
+    - name: 百度
+      color: "#2932E1"
+      icon: /images/icons/baidu.svg
+    - name: 美团
+      color: "#FFC300"
+      icon: /images/icons/meituan.svg
+    - name: 网易云音乐
+      color: "#D33A31"
+      icon: /images/icons/neteasecloudmusic.svg
+    - name: 豆瓣
+      color: "#007722"
+      icon: /images/icons/douban.svg
+    - name: CSDN
+      color: "#FC5531"
+      icon: /images/icons/csdn.svg
+    - name: 掘金
+      color: "#1E80FF"
+      icon: /images/icons/juejin.svg

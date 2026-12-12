@@ -21,6 +21,7 @@ window.JOE_CARD = {
   var FRAMES = ['0','rainbow-girl','honor-light','bird-girl','purple-crystal','flower-ring','lantern-cloud','ease-cloud','festival-luck','happy-mouse','two-mouse','bull-puff','christmas-knot','christmas-ring','santa-claus','cactus','rabbit','gaoda','donut','bat','bilibili','constellation','putin','princess','mangci','maid','orchid','gulu','gufeng'];
   var WIDGETS = ['0','angel','meteor','rain','wing','rotate-heart','fall-in-love','sun-flower','swirl-heart'];
   var c = window.JOE_CARD;
+  fetch('/joe-card.json').then(function(r){return r.json()}).then(function(j){Object.assign(c,j);build()}).catch(function(){build()});
   function build() {
     var aside = document.querySelector('#aside-content') || document.querySelector('.aside-content');
     if (!aside || document.querySelector('.joe-card')) return;
@@ -99,6 +100,6 @@ window.JOE_CARD = {
       card.addEventListener('mouseleave', function () { cancelAnimationFrame(raf); });
     }
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build); else build();
+  // build 由 fetch 回调触发
   document.addEventListener('pjax:complete', build);
 })();

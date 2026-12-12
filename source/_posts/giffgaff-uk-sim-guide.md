@@ -1,7 +1,7 @@
 ---
 title: 低成本长期拥有一张国外手机卡：英国 giffgaff 实体卡全攻略
 date: 2026-12-12 18:35:00
-categories: [折腾]
+categories: [技术教程]
 tags: [手机卡, giffgaff]
 cover: /images/giffgaff-card.webp
 ---

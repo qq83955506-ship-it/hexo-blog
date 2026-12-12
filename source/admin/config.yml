@@ -36,7 +36,7 @@ collections:
           - { label: 昵称, name: name, widget: string }
           - { label: 签名, name: motto, widget: string, required: false }
           - { label: 头像URL, name: avatar, widget: string }
-          - { label: 卡片背景图, name: cover, widget: image }
+          - { label: 卡片背景图路径, name: cover, widget: string }
           - label: 头像形状
             name: avatar_shape
             widget: select

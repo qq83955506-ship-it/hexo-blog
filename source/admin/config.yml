@@ -6,8 +6,8 @@ backend:
   auth_endpoint: auth
 
 locale: zh_Hans
-site_url: https://blog1.83955506.xyz
-display_url: https://blog1.83955506.xyz
+site_url: https://blog.83955506.xyz
+display_url: https://blog.83955506.xyz
 
 media_folder: source/images/uploads
 public_folder: /images/uploads

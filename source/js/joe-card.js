@@ -58,11 +58,11 @@ window.JOE_CARD = {
       '<div class="jc-count">' + items + '</div>' +
       '<div class="jc-social">' + social + '</div>' +
       (c.ribbons ? '<canvas class="jc-ribbons"></canvas>' : '') +
-      (c.picker ? '<div class="jc-picker"><select id="jc-frame-sel">' +
-        FRAMES.map(function (f) { return '<option value="' + f + '"' + (f === frame ? ' selected' : '') + '>框:' + f + '</option>'; }).join('') +
-        '</select> <select id="jc-pendant-sel">' +
-        WIDGETS.map(function (w) { return '<option value="' + w + '"' + (w === pendant ? ' selected' : '') + '>挂件:' + w + '</option>'; }).join('') +
-        '</select></div>' : '');
+      (c.picker ? '<div class="jc-picker"><div class="jc-picker-title">头像框预览（点选即换）</div><div class="jc-picker-grid">' +
+        FRAMES.map(function (f) { return '<button type="button" class="jc-pick' + (f === frame ? ' active' : '') + '" data-kind="frame" data-val="' + f + '">' + (f === '0' ? '<span class="jc-none">无</span>' : '<img src="/images/frame/' + f + '.webp" alt="' + f + '" loading="lazy">') + '<span>' + f + '</span></button>'; }).join('') +
+        '</div><div class="jc-picker-title">挂件预览</div><div class="jc-picker-grid">' +
+        WIDGETS.map(function (w) { return '<button type="button" class="jc-pick' + (w === pendant ? ' active' : '') + '" data-kind="widget" data-val="' + w + '">' + (w === '0' ? '<span class="jc-none">无</span>' : '<img src="/images/widget/' + w + '.webp" alt="' + w + '" loading="lazy">') + '<span>' + w + '</span></button>'; }).join('') +
+        '</div></div>' : '');
     aside.insertBefore(card, aside.firstChild);
     // 统计数：从站内页面数
     fetch('/archives/').then(function (r) { return r.text(); }).then(function (h) {
@@ -78,9 +78,9 @@ window.JOE_CARD = {
       document.querySelectorAll('[data-jc-stat="tag"]').forEach(function (e) { e.textContent = n || '-'; });
     }).catch(function () {});
     document.querySelectorAll('[data-jc-stat="comment"]').forEach(function (e) { e.textContent = '0'; });
-    var fs = card.querySelector('#jc-frame-sel'), ps = card.querySelector('#jc-pendant-sel');
-    if (fs) fs.onchange = function () { localStorage.setItem('joe-frame', fs.value); location.reload(); };
-    if (ps) ps.onchange = function () { localStorage.setItem('joe-pendant', ps.value); location.reload(); };
+    card.querySelectorAll('.jc-pick').forEach(function (b) {
+      b.onclick = function () { localStorage.setItem(b.dataset.kind === 'frame' ? 'joe-frame' : 'joe-pendant', b.dataset.val); location.reload(); };
+    });
     // 悬停彩带
     var cv = card.querySelector('.jc-ribbons');
     if (cv) {

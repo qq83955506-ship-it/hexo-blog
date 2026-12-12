@@ -10,5 +10,5 @@
   "daily_quote": false,
   "stats": "category-tag-post",
   "ribbons": true,
-  "picker": false
+  "picker": true
 }

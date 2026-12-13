@@ -2,6 +2,7 @@
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function build() {
     if (document.querySelector('.blog-comments')) return;
+    if (!document.querySelector('#post')) return; // 只在文章页显示
     var anchor = document.querySelector('#content-inner') || document.querySelector('#body-wrap') || document.body;
     if (!anchor) return;
     var path = location.pathname;

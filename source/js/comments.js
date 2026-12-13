@@ -2,8 +2,10 @@
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function build() {
     if (document.querySelector('.blog-comments')) return;
-    if (!document.querySelector('#post')) return; // 只在文章页显示
-    var anchor = document.querySelector('#post');
+    var isPost = !!document.querySelector('#post');
+    var isExtra = /^\/(link|essay)\//.test(location.pathname);
+    if (!isPost && !isExtra) return;
+    var anchor = document.querySelector('#post') || document.querySelector('#page') || document.querySelector('#content-inner');
     if (!anchor) return;
     var path = location.pathname;
     var el = document.createElement('div');

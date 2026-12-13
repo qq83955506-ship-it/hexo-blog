@@ -109,3 +109,25 @@ search:
   path: search.xml
   field: post
   content: true
+
+# RSS 订阅
+feed:
+  type: atom
+  path: atom.xml
+  limit: 20
+  hub:
+  content: true
+  content_limit: 140
+  content_limit_delim: ' '
+  order_by: -date
+  icon: https://q1.qlogo.cn/g?b=qq&nk=83955506&s=640
+  autodiscovery: true
+  template:
+
+# 站点地图
+sitemap:
+  path: sitemap.xml
+  template: ./sitemap_template.xml
+  rel: false
+  tags: true
+  categories: true

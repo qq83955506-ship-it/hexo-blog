@@ -5,7 +5,6 @@ menu:
     分类: /categories/ || anzhiyu-icon-shapes
     标签: /tags/ || anzhiyu-icon-tags
   友链: /link/ || anzhiyu-icon-link
-  音乐: /music/ || anzhiyu-icon-music
   即刻: /essay/ || anzhiyu-icon-bolt
   关于: /about/ || anzhiyu-icon-user
   影视书单: /media/ || anzhiyu-icon-film
@@ -1133,7 +1132,7 @@ comment_barrage_config:
 # 左下角音乐配置项
 # https://github.com/metowolf/MetingJS
 nav_music:
-  enable: true
+  enable: false
   console_widescreen_music: false # 宽屏状态控制台显示音乐而不是标签 enable为true 控制台依然会显示
   id: 9590799858
   server: tencent

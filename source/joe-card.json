@@ -1,14 +1,1 @@
-{
-  "name": "楠神的blog",
-  "motto": "欲买桂花同载酒，终不似 少年游",
-  "avatar": "https://q1.qlogo.cn/g?b=qq&nk=83955506&s=640",
-  "cover": "/images/card-bg.jpg",
-  "avatar_shape": "circle",
-  "avatar_frame": "ease-cloud",
-  "avatar_pendant": "meteor",
-  "level": true,
-  "daily_quote": false,
-  "stats": "category-tag-post",
-  "ribbons": true,
-  "picker": false
-}
+{"name":"楠神的blog","motto":"欲买桂花同载酒，终不似 少年游","avatar":"https://q1.qlogo.cn/g?b=qq&nk=83955506&s=640","cover":"/images/card-bg.jpg","avatar_shape":"circle","avatar_frame":"ease-cloud","avatar_pendant":"meteor","level":true,"daily_quote":false,"stats":"category-tag-post","ribbons":true,"picker":false}

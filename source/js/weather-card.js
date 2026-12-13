@@ -7,7 +7,7 @@
     el.className = 'weather-card card-widget';
     el.innerHTML = '<div class="wc-head">🌤️ 浙江 · 湖州天气</div><div class="wc-body">加载中…</div>';
     card.parentNode.insertBefore(el, card.nextSibling);
-    fetch('https://api.open-meteo.com/v1/forecast?latitude=30.89&longitude=120.09&current=temperature_2m,apparent_temperature,weather_code,relative_humidity_2m,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=Asia%2FShanghai&forecast_days=4')
+    fetch('/api/weather')
       .then(function (r) { return r.json(); })
       .then(function (d) {
         var c = d.current, w = WMO[c.weather_code] || ['未知', '🌡️'];

@@ -7,7 +7,6 @@ menu:
   友链: /link/ || anzhiyu-icon-link
   音乐: /music/ || anzhiyu-icon-music
   即刻: /essay/ || anzhiyu-icon-bolt
-  装备: /equipment/ || anzhiyu-icon-toolbox
   关于: /about/ || anzhiyu-icon-user
   影视书单: /media/ || anzhiyu-icon-film
   # 文章:
@@ -1257,7 +1256,7 @@ inject:
   bottom:
     - <script src="/js/joe-card.js?v=6"></script>
     - <script src="/js/weather-card.js?v=3"></script>
-    - <script src="/js/comments.js?v=6"></script>
+    - <script src="/js/comments.js?v=7"></script>
     - <script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script>
     - <script src="https://cdn.jsdelivr.net/npm/meting@2.0.1/dist/Meting.min.js"></script>
     # 自定义js

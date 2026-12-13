@@ -62,24 +62,21 @@
     buff_top: 从零搭建
     buff_bottom: 一路折腾，一路热爱
   game:
-    game_tips: 爱好
-    game_title: 折腾网站
-    game_uid: blog.83955506.xyz
-    game_bg: https://bu.dusays.com/2023/02/15/63ec8fd9a9b17.png
+    game_tips: ""
+    game_title: ""
+    game_uid: ""
+    game_bg: ""
   comic:
-    comic_tips: 偏好
-    comic_title: 喜欢的站点
-    comic_list:
-      - name: CMLiussss Blog
-        href: https://blog.cmliussss.com
-        cover: https://blog.cmliussss.com/img/favicon.ico
+    comic_tips: ""
+    comic_title: ""
+    comic_list: []
   music:
-    music_tips: 音乐
-    music_title: 音乐馆
-    music_link: /music/
-    music_bg: https://bu.dusays.com/2023/02/15/63ec8fd9a9b17.png
+    music_tips: ""
+    music_title: ""
+    music_link: ""
+    music_bg: ""
   like:
-    like_tips: 关注
-    like_title: 电商与 AI
-    like_bottom: 淘宝/天猫玩法 · AI 工具 · 羊毛分享
-    like_bg: https://bu.dusays.com/2023/02/15/63ec8fd9a9b17.png
+    like_tips: ""
+    like_title: ""
+    like_bottom: ""
+    like_bg: ""

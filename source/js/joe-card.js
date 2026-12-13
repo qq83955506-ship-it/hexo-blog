@@ -25,8 +25,8 @@ window.JOE_CARD = {
   function build() {
     var aside = document.querySelector('#aside-content') || document.querySelector('.aside-content');
     if (!aside || document.querySelector('.joe-card')) return;
-    var frame = localStorage.getItem('joe-frame') || c.avatar_frame;
-    var pendant = localStorage.getItem('joe-pendant') || c.avatar_pendant;
+    var frame = c.avatar_frame;
+    var pendant = c.avatar_pendant;
     var card = document.createElement('div');
     card.className = 'joe-card';
     var motto = c.motto ? '<p class="jc-motto">' + c.motto + '</p>'

@@ -67,3 +67,17 @@
 .wc-days{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center}
 .wc-day{display:flex;flex-direction:column;gap:2px;font-size:12px;color:#666;background:rgba(66,90,239,.06);border-radius:10px;padding:8px 2px}
 .wc-ico{font-size:18px}
+.blog-comments{padding:18px;margin-top:20px}
+.bc-head{font-size:18px;font-weight:700;margin-bottom:12px}
+.bc-row{display:flex;gap:10px;margin-bottom:10px}
+.bc-row input{flex:1;padding:9px 12px;border:1px solid #e3e8f7;border-radius:10px;background:transparent;color:inherit}
+.bc-content{width:100%;padding:10px 12px;border:1px solid #e3e8f7;border-radius:10px;background:transparent;color:inherit;box-sizing:border-box}
+.bc-actions{display:flex;justify-content:space-between;align-items:center;margin:10px 0 16px}
+.bc-msg{color:#e1251b;font-size:13px}
+.bc-submit{background:#425aef;color:#fff;border:none;border-radius:10px;padding:9px 22px;cursor:pointer}
+.bc-item{border-top:1px dashed #e3e8f7;padding:12px 0}
+.bc-meta{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.bc-meta a{font-weight:700}
+.bc-loc,.bc-time{color:#999;font-size:12px}
+.bc-text{margin-top:6px;white-space:pre-wrap;word-break:break-word}
+.bc-empty{color:#999;text-align:center;padding:16px 0}

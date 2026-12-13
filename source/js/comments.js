@@ -16,6 +16,7 @@
       '<div class="bc-row"><input class="bc-nickname" placeholder="昵称 *必填" maxlength="30">' +
       '<input class="bc-website" placeholder="网站 *必填，如 https://example.com" maxlength="200"></div>' +
       '<textarea class="bc-content" placeholder="说点什么…" maxlength="1000" rows="3"></textarea>' +
+      '<div class="bc-row bc-captcha-row"><span class="bc-captcha-q">验证码加载中…</span><input class="bc-captcha" placeholder="验证码 *必填" maxlength="6"><button class="bc-captcha-refresh" type="button">换一题</button></div>' +
       '<div class="bc-actions"><span class="bc-msg"></span><button class="bc-submit" type="button">发表评论</button></div></div>' +
       '<div class="bc-list">加载评论中…</div>';
     var pager = anchor.querySelector('.pagination-post');
@@ -30,6 +31,15 @@
           '<div class="bc-text">' + esc(c.content) + '</div></div>';
       }).join('');
     }
+    var captchaToken = '';
+    function loadCaptcha() {
+      fetch('/api/captcha').then(function (r) { return r.json(); }).then(function (d) {
+        el.querySelector('.bc-captcha-q').textContent = '验证码：' + d.question;
+        captchaToken = d.token;
+      }).catch(function () { el.querySelector('.bc-captcha-q').textContent = '验证码加载失败'; });
+    }
+    loadCaptcha();
+    el.querySelector('.bc-captcha-refresh').onclick = loadCaptcha;
     fetch('/api/comments?path=' + encodeURIComponent(path))
       .then(function (r) { return r.json(); })
       .then(function (d) { render(d.comments || []); })
@@ -46,12 +56,21 @@
       msg.textContent = '提交中…';
       fetch('/api/comments', {
         method: 'POST', headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ path: path, nickname: nickname, website: website, content: content })
+        body: JSON.stringify({ path: path, nickname: nickname, website: website, content: content, captcha: el.querySelector('.bc-captcha').value.trim(), captcha_token: captchaToken })
       }).then(function (r) { return r.json(); }).then(function (d) {
-        if (d.error) { msg.textContent = d.error; return; }
+        if (d.error) { msg.textContent = d.error; loadCaptcha(); return; }
         msg.textContent = '发表成功';
         el.querySelector('.bc-content').value = '';
-        fetch('/api/comments?path=' + encodeURIComponent(path)).then(function (r) { return r.json(); }).then(function (d2) { render(d2.comments || []); });
+        var captchaToken = '';
+    function loadCaptcha() {
+      fetch('/api/captcha').then(function (r) { return r.json(); }).then(function (d) {
+        el.querySelector('.bc-captcha-q').textContent = '验证码：' + d.question;
+        captchaToken = d.token;
+      }).catch(function () { el.querySelector('.bc-captcha-q').textContent = '验证码加载失败'; });
+    }
+    loadCaptcha();
+    el.querySelector('.bc-captcha-refresh').onclick = loadCaptcha;
+    fetch('/api/comments?path=' + encodeURIComponent(path)).then(function (r) { return r.json(); }).then(function (d2) { render(d2.comments || []); });
       }).catch(function () { msg.textContent = '提交失败，请重试'; });
     };
   }

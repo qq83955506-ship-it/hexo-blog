@@ -3,7 +3,7 @@
   function build() {
     if (document.querySelector('.blog-comments')) return;
     if (!document.querySelector('#post')) return; // 只在文章页显示
-    var anchor = document.querySelector('#content-inner') || document.querySelector('#body-wrap') || document.body;
+    var anchor = document.querySelector('#post');
     if (!anchor) return;
     var path = location.pathname;
     var el = document.createElement('div');
@@ -16,7 +16,7 @@
       '<textarea class="bc-content" placeholder="说点什么…" maxlength="1000" rows="3"></textarea>' +
       '<div class="bc-actions"><span class="bc-msg"></span><button class="bc-submit" type="button">发表评论</button></div></div>' +
       '<div class="bc-list">加载评论中…</div>';
-    anchor.appendChild(el);
+    anchor.parentNode.insertBefore(el, anchor.nextSibling);
     var list = el.querySelector('.bc-list');
     function render(comments) {
       if (!comments.length) { list.innerHTML = '<div class="bc-empty">还没有评论，来抢沙发吧</div>'; return; }

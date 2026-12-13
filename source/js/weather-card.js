@@ -5,12 +5,13 @@
     if (!card || document.querySelector('.weather-card')) return;
     var el = document.createElement('div');
     el.className = 'weather-card card-widget';
-    el.innerHTML = '<div class="wc-head">🌤️ 浙江 · 湖州天气</div><div class="wc-body">加载中…</div>';
+    el.innerHTML = '<div class="wc-head">🌤️ 天气</div><div class="wc-body">加载中…</div>';
     card.parentNode.insertBefore(el, card.nextSibling);
     fetch('/api/weather')
       .then(function (r) { return r.json(); })
       .then(function (d) {
         var c = d.current, w = WMO[c.weather_code] || ['未知', '🌡️'];
+        el.querySelector('.wc-head').textContent = '🌤️ ' + (d._region ? d._region + ' · ' : '') + (d._city || '') + '天气';
         var days = d.daily.time.map(function (t, i) {
           var dw = WMO[d.daily.weather_code[i]] || ['未知', '🌡️'];
           var label = i === 0 ? '今天' : (new Date(t + 'T00:00:00').getMonth() + 1) + '/' + new Date(t + 'T00:00:00').getDate();

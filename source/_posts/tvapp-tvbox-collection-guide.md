@@ -3,13 +3,12 @@ title: TVAPP：全网 Android TV 盒子应用与 TVBox 壳子收集项目介绍
 date: 2026-12-13 14:10:00
 categories: [技术教程]
 tags: [TVbox接口, 电视盒子, Android TV, TVAPP]
-cover: /images/aerial-home.jpg
+cover: /images/tv-box.jpg
 description: TVAPP 是 GitHub 上收集 Android TV 电视盒子应用的开源仓库，涵盖影视壳子、电视直播、K歌、工具、游戏等分类，并整理 TVBox/影视仓等影音壳的接口配置源索引。本文介绍它的结构、壳子概念和安全使用注意事项。
 ---
 
-家里有安卓电视或盒子的，多少都听过「壳子」这个词：TVBox、影视仓、FongMi、OK影视……壳子本身只是播放器外壳，内容靠配置接口。壳子版本五花八门、接口三天两头失效，自己到处找很费劲。GitHub 上有个专门收集整理的仓库 **TVAPP**，把全网 Android TV 应用和 TVBox 接口源索引汇总在一页里，持续更新。
+家里有安卓电视或盒子的，多少都听过「壳子」这个词：TVBox、影视仓、FongMi、OK影视……壳子本身只是播放器外壳，内容靠配置接口。壳子版本五花八门、接口三天两头失效，自己到处找很费劲。有个专门收集整理的开源仓库 **TVAPP**，把全网 Android TV 应用和 TVBox 接口源索引汇总在一页里，持续更新。
 
-- **项目地址**：https://github.com/youhunwl/TVAPP
 - **许可证**：Apache-2.0
 - **收录范围**：影视、电视直播、K歌、实用工具、游戏、教育学习、运动健身等
 
@@ -56,4 +55,4 @@ description: TVAPP 是 GitHub 上收集 Android TV 电视盒子应用的开源�
 
 ## 怎么保持更新
 
-这个仓库更新很勤（应用版本、接口状态都在变），建议收藏项目页，用之前先看一眼 README 的状态标记。本文也会跟随项目页面变动同步更新介绍内容；具体接口地址请始终以项目页为准：https://github.com/youhunwl/TVAPP
+这个仓库更新很勤（应用版本、接口状态都在变），建议收藏项目页，用之前先看一眼 README 的状态标记。本文也会跟随项目页面变动同步更新介绍内容；具体接口地址请始终以项目页最新内容为准。

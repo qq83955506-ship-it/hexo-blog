@@ -1,3 +1,8 @@
+async function sign(text) {
+  const key = await crypto.subtle.importKey('raw', new TextEncoder().encode('blog-captcha-83955506'), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  const sig = await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(text));
+  return [...new Uint8Array(sig)].map(b => b.toString(16).padStart(2, '0')).join('');
+}
 function json(data, status) {
   return new Response(JSON.stringify(data), { status: status || 200, headers: { 'content-type': 'application/json' } });
 }
@@ -20,6 +25,12 @@ export async function onRequestPost(context) {
   if (!website) return json({ error: '网站必填' }, 400);
   if (!/^https?:\/\/[^\s]+\.[^\s]+/.test(website)) return json({ error: '网站请填完整网址，如 https://example.com' }, 400);
   if (!content) return json({ error: '评论内容不能为空' }, 400);
+  const cap = String(body.captcha || '').trim();
+  const token = String(body.captcha_token || '');
+  const parts = token.split('.');
+  if (!cap || parts.length !== 2 || Number(parts[0]) < Date.now() || await sign(parts[0] + ':' + cap) !== parts[1]) {
+    return json({ error: '验证码不对或已过期，请刷新验证码重试' }, 400);
+  }
   const cf = context.request.cf || {};
   const ip = context.request.headers.get('cf-connecting-ip') || '';
   const location = [cf.country, cf.region, cf.city].filter(Boolean).join(' · ');

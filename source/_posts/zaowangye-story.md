@@ -3,7 +3,7 @@ title: 灶王爷的故事：上天言好事，下界保平安
 date: 2026-12-17 12:50:00
 categories: [国风民俗]
 tags: [国风民俗, 灶王爷, 祭灶]
-cover: /images/zaowangye-cover.jpg
+cover: /images/zaowangye-cover-wide.jpg
 description: 厨房墙上贴的那张红纸，画的是灶王爷和灶王奶奶。他的来历有点扎心：休了贤妻、败光家产、讨饭讨到前妻家门口，最后钻了灶膛。聊聊灶王爷的传说、祭灶的讲究，还有老式灶马和新式年画到底哪张更正宗。
 ---
 

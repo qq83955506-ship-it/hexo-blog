@@ -1020,11 +1020,11 @@ pangu:
 # Lazyload (图片懒加载)
 # https://github.com/verlok/vanilla-lazyload
 lazyload:
-  enable: true
+  enable: false
   field: site # site/post
   placeholder:
-  blur: true
-  progressive: true
+  blur: false
+  progressive: false
 
 # PWA
 # See https://github.com/JLHwung/hexo-offline

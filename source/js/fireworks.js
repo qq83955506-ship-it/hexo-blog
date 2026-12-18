@@ -1,5 +1,6 @@
 // 点击烟花特效：pointerdown 在点击处爆一朵大烟花
 (function () {
+  if (/^\/\d{4}\/\d{2}\/\d{2}\//.test(location.pathname)) return; // 文章页不放特效
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   var canvas = document.createElement('canvas');

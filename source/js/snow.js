@@ -1,5 +1,6 @@
 // 全站飘雪特效：雪花大小不一、缓缓飘落带摆动，鼠标划过轻微散开
 (function () {
+  if (/^\/\d{4}\/\d{2}\/\d{2}\//.test(location.pathname)) return; // 文章页不放特效
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   var canvas = document.createElement('canvas');

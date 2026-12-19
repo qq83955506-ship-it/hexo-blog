@@ -1268,6 +1268,7 @@ inject:
     - <script src="/js/daynight.js?v=1"></script>
     - <script src="/js/footer-stats.js?v=2"></script>
     - <script src="/js/visitor-map.js?v=1"></script>
+    - <script src="/js/tag-sphere.js?v=1"></script>
     - <script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script>
     - <script src="https://cdn.jsdelivr.net/npm/meting@2.0.1/dist/Meting.min.js"></script>
     - <script>(function(){var hosts=['https://new.83955506.xyz','https://api.83955506.xyz','https://83955506.xyz','https://img.83955506.xyz','https://email.83955506.xyz','https://music.83955506.xyz','https://dh.83955506.xyz','https://tools.83955506.xyz','https://www.travellings.cn'];function fix(a){a.target='_blank';a.rel='noopener'}function match(a){return a&&hosts.some(function(h){return a.href&&a.href.indexOf(h)===0})}document.querySelectorAll('a[href]').forEach(function(a){if(match(a))fix(a)});document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(match(a))fix(a)},true);})();</script>

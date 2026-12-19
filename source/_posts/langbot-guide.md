@@ -1,0 +1,58 @@
+---
+title: QQ群里塞个AI客服，我看了看LangBot
+date: 2026-12-19 21:55:00
+categories:
+  - 技术教程
+tags:
+  - 技术教程
+  - AI
+  - LangBot
+cover: /images/langbot-cover.jpg
+description: LangBot是开源的聊天机器人接入底座，能把AI接进QQ、微信、企业微信、飞书、钉钉，部署四种方式挨个说清。
+---
+
+群里有人问，想在QQ群或者企业微信里放个AI自动回消息，有没有现成的。翻了一圈，[LangBot](https://github.com/langbot-app/LangBot) 这个可以看看，GitHub上2.6万星，Apache 2.0开源，商用没问题。
+
+它自己不做聊天窗口，干的是接入的活：QQ、微信、企业微信、公众号、飞书、钉钉、Telegram、Discord这些地方，机器人统一在一个后台管。模型随便换，OpenAI、Claude、Gemini、DeepSeek、通义、智谱、Kimi都能接，本地跑Ollama也行；已经在Dify、Coze、n8n里搭好的应用，也能直接挂进来。
+
+![LangBot后台](/images/langbot-overview.jpg)
+
+最实用的场景我觉得是客服。把产品说明、价格表、常见问题塞进知识库，机器人照着资料答，还有多轮上下文，不是一问一答的金鱼记忆。插件市场、工作流画布、敏感词过滤、消息日志这些也都有，群里用不至于失控。
+
+## 怎么装，四条路
+
+最省事的是在线版 LangBot Cloud，cloud.langbot.app，免费档自带模型，不用自己备API key，QQ扫码就能连。先试效果选这个，十分钟的事。
+
+![LangBot桌面版](/images/langbot-desktop.jpg)
+
+桌面版支持macOS和Windows，下载装上就跑，不用装Python也不用Docker，目前还是beta。毛病也明显：电脑关机机器人就下线，自己玩玩行，长期对外服务别指望它。
+
+想自己托管的，一行命令：
+
+```bash
+# macOS / Linux
+curl -fsSL https://langbot.app/install.sh | bash
+```
+
+```powershell
+# Windows PowerShell
+irm https://langbot.app/install.ps1 | iex
+```
+
+装完打开 http://localhost:5300 就是后台，以后升级一条 `lbctl upgrade`。
+
+有服务器、习惯Docker的走Compose：
+
+```bash
+git clone https://github.com/langbot-app/LangBot
+cd LangBot/docker
+docker compose --profile default up -d
+```
+
+## 说句实话
+
+这东西适合想做群机器人、企业微信客服、公众号自动回复的人，或者手里有几个平台要统一管的。只想本地开个聊天页面的话，它偏重，没必要。
+
+还有个提醒：个人微信号、QQ号接机器人有封号风险，软件再好也消不掉这个。真要玩，拿小号试，别拿主号上去莽。企业微信、公众号、飞书钉钉这些官方通道就稳妥得多。
+
+官网 langbot.app，文档也全，照着走基本不卡。

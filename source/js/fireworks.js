@@ -1,6 +1,7 @@
 // 点击烟花特效：pointerdown 在点击处爆一朵大烟花
 (function () {
-  if (/^\/\d{4}\/\d{2}\/\d{2}\//.test(location.pathname)) return; // 文章页不放特效
+  // 文章页不放特效：Pjax 跳转不重跑脚本，必须动态判当前路径
+  function isArticle() { return /^\/\d{4}\/\d{2}\/\d{2}\//.test(location.pathname); }
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   var canvas = document.createElement('canvas');
@@ -63,6 +64,12 @@
   }
 
   document.addEventListener('pointerdown', function (e) {
+    if (isArticle()) return;
     boom(e.clientX * dpr, e.clientY * dpr);
   }, { passive: true });
+
+  // Pjax 跳进文章页时清掉残留粒子
+  document.addEventListener('pjax:complete', function () {
+    if (isArticle()) { parts = []; ctx.clearRect(0, 0, canvas.width, canvas.height); }
+  });
 })();

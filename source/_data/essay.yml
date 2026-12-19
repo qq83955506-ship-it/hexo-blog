@@ -8,6 +8,8 @@
   essay_list:
     - content: 浙江也下雪了
       date: 2026-12-19
+      image:
+        - /images/essay-snow-20261219.jpg
       video:
         - /video/essay-snow-20261219.mp4
     - content: 又睡不着了！！！！！

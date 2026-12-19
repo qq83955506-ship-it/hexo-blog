@@ -1,6 +1,7 @@
 // 全站飘雪特效：雪花大小不一、缓缓飘落带摆动，鼠标划过轻微散开
 (function () {
-  if (/^\/\d{4}\/\d{2}\/\d{2}\//.test(location.pathname)) return; // 文章页不放特效
+  // 文章页不放特效：Pjax 跳转不重跑脚本，必须动态判当前路径
+  function isArticle() { return /^\/\d{4}\/\d{2}\/\d{2}\//.test(location.pathname); }
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   var canvas = document.createElement('canvas');
@@ -97,10 +98,23 @@
   function start() { if (!raf) raf = requestAnimationFrame(tick); }
   function stop() { if (raf) { cancelAnimationFrame(raf); raf = null; } }
 
+  // 文章页停雪并隐藏画布，非文章页恢复（Pjax 跳转后同步）
+  function sync() {
+    if (isArticle()) {
+      stop();
+      ctx.clearRect(0, 0, W, H);
+      canvas.style.display = 'none';
+    } else {
+      canvas.style.display = '';
+      if (!document.hidden) start();
+    }
+  }
+  document.addEventListener('pjax:complete', sync);
+
   // 页面隐藏时暂停，省电省性能
   document.addEventListener('visibilitychange', function () {
-    if (document.hidden) stop(); else start();
+    if (document.hidden) stop(); else if (!isArticle()) start();
   });
 
-  if (!document.hidden) start();
+  sync();
 })();

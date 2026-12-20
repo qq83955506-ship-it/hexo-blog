@@ -329,7 +329,7 @@ addtoany:
 comments:
   # Up to two comments system, the first will be shown as default
   # Choose: Valine/Waline/Twikoo/Artalk
-  use: # Twikoo/Waline
+  use: Twikoo # Twikoo/Waline
   text: true # Display the comment name next to the button
   # lazyload: The comment system will be load when comment element enters the browser's viewport.
   # If you set it to true, the comment count will be invalid
@@ -375,7 +375,7 @@ waline:
 # Twikoo
 # https://github.com/imaegoo/twikoo
 twikoo:
-  envId:
+  envId: https://twikoo.83955506.xyz
   region:
   visitor: false
   option:
@@ -1266,7 +1266,6 @@ inject:
     - <script src="/js/scroll-top.js?v=2"></script>
     - <script src="/js/joe-card.js?v=99"></script>
     - <script src="/js/weather-card.js?v=3"></script>
-    - <script src="/js/comments.js?v=8"></script>
     - <script src="/js/daynight.js?v=1"></script>
     - <script src="/js/footer-stats.js?v=2"></script>
     - <script>(function(){var s=['/js/visitor-map.js?v=1','/js/tag-sphere.js?v=1'];function load(){s.forEach(function(u){var e=document.createElement('script');e.src=u;e.async=false;document.body.appendChild(e)})}if('requestIdleCallback' in window){requestIdleCallback(load,{timeout:2500})}else if(document.readyState==='complete'){setTimeout(load,300)}else{window.addEventListener('load',function(){setTimeout(load,300)})}})();</script>

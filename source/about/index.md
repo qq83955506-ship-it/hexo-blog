@@ -2,6 +2,7 @@
 title: 关于我
 date: 2026-12-11 19:00:00
 type: about
+comments: false
 ---
 
 ## 🧑‍💻 关于我

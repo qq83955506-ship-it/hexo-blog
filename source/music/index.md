@@ -115,7 +115,7 @@ box-shadow:0 14px 34px rgba(255,106,0,.45),inset 0 1px 0 rgba(255,255,255,.55)}
 var $=function(id){return document.getElementById(id)};
 var root=$('mp'),audio=$('mp-audio');audio.volume=.7;
 function fmt(s){if(!isFinite(s))return'0:00';s=Math.floor(s);return Math.floor(s/60)+':'+('0'+s%60).slice(-2)}
-function coverUrl(s){return'https://y.gtimg.cn/music/photo_new/T002R300x300M000'+s.picId+'.jpg'}
+function coverUrl(s){return s.picId?'https://y.gtimg.cn/music/photo_new/T002R300x300M000'+s.picId+'.jpg':'/images/thumb/card-bg.webp'}
 function fill(el){el.style.setProperty('--fill',el.value+'%')}
 function render(){var ul=$('mp-list');ul.innerHTML='';
 list.forEach(function(s,i){var li=document.createElement('li');if(i===idx)li.className='active';

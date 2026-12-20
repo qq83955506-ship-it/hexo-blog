@@ -1,7 +1,7 @@
 // 首页/列表页性能优化（2026-12-21 用户批准：不删文章、不去特效）
 // 1) 列表封面图（post_bg / todayCard-cover）换成 640px WebP 缩略图
 //    缩略图在 source/images/thumb/<原名>.webp，不存在时自动用原图（新文章没做缩略图也不破图）
-// 2) 首屏前 2 张封面立即加载，其余原生 loading=lazy（只动列表封面，正文图片保持直接加载）
+// 2) 前 8 张封面（轮播+今日卡+首篇）立即加载，其余原生 loading=lazy（只动列表封面，正文图片保持直接加载）
 // 3) QQ 头像只要小图，别拉 640px
 'use strict';
 
@@ -39,6 +39,8 @@ hexo.extend.filter.register('after_render:html', function (str) {
     if (/loading=/.test(out)) return out;
     if (coverIndex <= 2) {
       out = out.replace('<img', '<img loading="eager" fetchpriority="high" decoding="async"');
+    } else if (coverIndex <= 8) {
+      out = out.replace('<img', '<img loading="eager" decoding="async"');
     } else {
       out = out.replace('<img', '<img loading="lazy" decoding="async"');
     }

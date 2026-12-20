@@ -1294,6 +1294,7 @@ CDN:
   custom_format: # https://npm.elemecdn.com/${name}@latest/${file}
 
   option:
+    twikoo: /js/twikoo.all.min.js
     # main_css:
     # main:
     # utils:

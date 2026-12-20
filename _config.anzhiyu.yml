@@ -1004,7 +1004,7 @@ pjax:
 
 # Inject the css and script (aplayer/meting)
 aplayerInject:
-  enable: true
+  enable: false # 2026-12-21 首页优化：自研播放器不用 APlayer/Meting，关掉重复加载
   per_page: true
 
 # Snackbar (Toast Notification 弹窗)
@@ -1253,11 +1253,10 @@ inject:
     - <style>html,body{overflow-anchor:none}</style>
     - <script>(function(){try{var m=JSON.parse(localStorage.getItem('daynight-manual')||'null');var d=new Date();var today=d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();if(m&&m.date===today&&(m.mode==='dark'||m.mode==='light')){m.mode==='dark'?activateDarkMode():activateLightMode();}else{localStorage.removeItem('theme');var h=d.getHours();(h>=19||h<7)?activateDarkMode():activateLightMode();}}catch(e){}})();</script>
     - <link rel="stylesheet" href="/css/joe-card.css?v=6">
-    - <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css">
     - <style>.author-content-item.personalities,.author-content-item.myphoto,.author-content-item.game-yuanshen,.author-content-item.comic-content,.author-content-item.like-music,.author-content-item.like-technology{display:none !important}</style>
     - <style>.post-reward{display:none !important}</style>
     - <style>#sidebar-menus{padding:20px 18px}#sidebar-menus .sidebar-site-data{background:linear-gradient(135deg,#425AEF,#7b8cff);border-radius:16px;padding:14px 0;margin-bottom:16px}#sidebar-menus .sidebar-site-data a{color:#fff}#sidebar-menus .sidebar-menu-item-title{font-size:12px;opacity:.55;margin:14px 4px 8px;display:block}#sidebar-menus .menu-item{border-radius:12px}#sidebar-menus .site-page{padding:10px 12px;border-radius:12px}#sidebar-menus .site-page:hover{background:rgba(66,90,239,.1)}</style>
-    - <style>.card-widget.card-info{background:url(/images/card-bg.jpg) center/cover no-repeat !important}.card-widget.card-info .author-info__desc{white-space:normal !important;line-height:1.5;max-width:9em}</style>
+    - <style>.card-widget.card-info{background:url(/images/thumb/card-bg.webp) center/cover no-repeat !important}.card-widget.card-info .author-info__desc{white-space:normal !important;line-height:1.5;max-width:9em}</style>
     # 自定义css
     # - <link rel="stylesheet" href="/css/custom.css" media="defer" onload="this.media='all'">
 
@@ -1266,14 +1265,9 @@ inject:
     - <script src="/js/joe-card.js?v=99"></script>
     - <script src="/js/weather-card.js?v=3"></script>
     - <script src="/js/comments.js?v=8"></script>
-    - <script src="/js/fireworks.js?v=3"></script>
-    - <script src="/js/snow.js?v=3"></script>
     - <script src="/js/daynight.js?v=1"></script>
     - <script src="/js/footer-stats.js?v=2"></script>
-    - <script src="/js/visitor-map.js?v=1"></script>
-    - <script src="/js/tag-sphere.js?v=1"></script>
-    - <script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script>
-    - <script src="https://cdn.jsdelivr.net/npm/meting@2.0.1/dist/Meting.min.js"></script>
+    - <script>(function(){var s=['/js/fireworks.js?v=3','/js/snow.js?v=3','/js/visitor-map.js?v=1','/js/tag-sphere.js?v=1'];function load(){s.forEach(function(u){var e=document.createElement('script');e.src=u;e.async=false;document.body.appendChild(e)})}if('requestIdleCallback' in window){requestIdleCallback(load,{timeout:2500})}else if(document.readyState==='complete'){setTimeout(load,300)}else{window.addEventListener('load',function(){setTimeout(load,300)})}})();</script>
     - <script>(function(){var hosts=['https://new.83955506.xyz','https://api.83955506.xyz','https://83955506.xyz','https://img.83955506.xyz','https://email.83955506.xyz','https://music.83955506.xyz','https://dh.83955506.xyz','https://tools.83955506.xyz','https://www.travellings.cn','https://www.foreverblog.cn'];function fix(a){a.target='_blank';a.rel='noopener'}function match(a){return a&&hosts.some(function(h){return a.href&&a.href.indexOf(h)===0})}document.querySelectorAll('a[href]').forEach(function(a){if(match(a))fix(a)});document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(match(a))fix(a)},true);})();</script>
     # 自定义js
     # - <script src="/js/xxx"></script>

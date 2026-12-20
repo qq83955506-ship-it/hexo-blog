@@ -34,7 +34,9 @@ export async function onRequestPost(context) {
     'CREATE TABLE IF NOT EXISTS visitor_seen (' +
     'day TEXT NOT NULL, hash TEXT NOT NULL, PRIMARY KEY (day, hash))'
   ).run();
-  const ip = context.request.headers.get('cf-connecting-ip') || '';
+  let ip = context.request.headers.get('cf-connecting-ip') || '';
+  // IPv6 按 /64 前缀去重：隐私地址在同一 /64 内轮换，整地址哈希拦不住同一访客。
+  if (ip.includes(':')) ip = ip.split(':').slice(0, 4).join(':') + '::/64';
   if (ip) {
     const day = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);
     const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(day + '|' + ip));
@@ -42,7 +44,7 @@ export async function onRequestPost(context) {
     const seen = await db.prepare(
       'INSERT OR IGNORE INTO visitor_seen (day, hash) VALUES (?, ?)'
     ).bind(day, hash).run();
-    if (!seen.meta || seen.meta.changes === 0) return json(await list(db));
+    if (!seen.meta || seen.meta.changes === 0) return json({ ...(await list(db)), counted: false });
     await db.prepare("DELETE FROM visitor_seen WHERE day < date(?, '-7 days')").bind(day).run();
   }
   const cf = context.request.cf || {};
@@ -56,5 +58,5 @@ export async function onRequestPost(context) {
       'ON CONFLICT(country, region, lat, lon) DO UPDATE SET count = count + 1, last_at = excluded.last_at'
     ).bind(country, region, lat, lon, new Date().toISOString()).run();
   }
-  return json(await list(db));
+  return json({ ...(await list(db)), counted: true });
 }

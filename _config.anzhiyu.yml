@@ -1250,7 +1250,7 @@ dynamicEffect:
 inject:
   head:
     - <script>if('scrollRestoration' in history)history.scrollRestoration='manual';</script>
-    - <style>@media screen and (max-width:768px){.swiper_container_card{scroll-snap-type:x proximity;padding-right:.5rem}#bannerGroup{flex:0 0 34vw;width:34vw}.categoryGroup .categoryItem{min-width:0;width:100%}.topGroup .recent-post-item{width:52vw;min-width:52vw;scroll-snap-align:start}}</style>
+    - <style>@media screen and (max-width:768px){.swiper_container_card{scroll-snap-type:x proximity;padding-right:.5rem}#bannerGroup{flex:0 0 34vw;width:34vw;min-width:0}.categoryGroup{width:100%}.categoryGroup .categoryItem{min-width:0;width:100%}.topGroup .recent-post-item{width:50vw;min-width:50vw;scroll-snap-align:start}}</style>
     - <script>(function(){if(!/iPhone|iPad|iPod/.test(navigator.userAgent))return;var real;Object.defineProperty(window,'Pjax',{configurable:true,get:function(){return real},set:function(){real=function(){this.loadUrl=function(u){window.location.href=u}};real.prototype.loadUrl=function(u){window.location.href=u}}})})();</script>
     - <style>html,body{overflow-anchor:none}</style>
     - <script>(function(){try{var m=JSON.parse(localStorage.getItem('daynight-manual')||'null');var d=new Date();var today=d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();if(m&&m.date===today&&(m.mode==='dark'||m.mode==='light')){m.mode==='dark'?activateDarkMode():activateLightMode();}else{localStorage.removeItem('theme');var h=d.getHours();(h>=19||h<7)?activateDarkMode():activateLightMode();}}catch(e){}})();</script>

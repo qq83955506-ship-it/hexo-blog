@@ -2,7 +2,8 @@
 // 1) 列表封面图（post_bg / todayCard-cover）换成 640px WebP 缩略图
 //    缩略图在 source/images/thumb/<原名>.webp，不存在时自动用原图（新文章没做缩略图也不破图）
 // 2) 前 8 张封面（轮播+今日卡+首篇）立即加载，其余原生 loading=lazy（只动列表封面，正文图片保持直接加载）
-// 3) QQ 头像只要小图，别拉 640px
+// 3) QQ 头像只要小图，别拉 640px。注意 qlogo 的 s 只认固定档位（40/100/140/640），
+//    写 s=240 会被打回 40x40 小图，加载页头像拉到 100px 显示就糊了（2026-12-21 实测）
 'use strict';
 
 const fs = require('fs');
@@ -24,9 +25,10 @@ function hasThumb(stem) {
 hexo.extend.filter.register('after_render:html', function (str) {
   let coverIndex = 0;
   str = str.replace(/<img\b[^>]*>/g, function (tag) {
-    // QQ 头像缩小请求尺寸
+    // QQ 头像缩小请求尺寸（加载页大头像保持 640 高清，其余用 140 档）
     if (tag.indexOf('q1.qlogo.cn') !== -1) {
-      return tag.replace(/s=640/, 's=240');
+      if (/class="[^"]*\bloading-img\b/.test(tag)) return tag;
+      return tag.replace(/s=640/, 's=140');
     }
     const isCover = /class="[^"]*\b(post_bg|todayCard-cover)\b/.test(tag);
     if (!isCover) return tag;

@@ -8,6 +8,13 @@ function json(data, status) {
 }
 export async function onRequestGet(context) {
   const url = new URL(context.request.url);
+  // 全站最新评论（供新评论通知巡检，只含页面上已公开的字段）
+  if (url.searchParams.get('recent')) {
+    const { results } = await context.env.COMMENTS_DB
+      .prepare('SELECT id, path, nickname, website, content, location, created_at FROM comments ORDER BY id DESC LIMIT 20')
+      .all();
+    return json({ comments: results });
+  }
   const path = url.searchParams.get('path') || '/';
   const { results } = await context.env.COMMENTS_DB
     .prepare('SELECT id, nickname, website, content, location, created_at FROM comments WHERE path = ? ORDER BY id DESC LIMIT 100')

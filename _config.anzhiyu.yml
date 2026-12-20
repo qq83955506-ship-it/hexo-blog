@@ -1250,6 +1250,7 @@ dynamicEffect:
 inject:
   head:
     - <script>if('scrollRestoration' in history)history.scrollRestoration='manual';</script>
+    - <style>html,body{overflow-anchor:none}</style>
     - <script>(function(){try{var m=JSON.parse(localStorage.getItem('daynight-manual')||'null');var d=new Date();var today=d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();if(m&&m.date===today&&(m.mode==='dark'||m.mode==='light')){m.mode==='dark'?activateDarkMode():activateLightMode();}else{localStorage.removeItem('theme');var h=d.getHours();(h>=19||h<7)?activateDarkMode():activateLightMode();}}catch(e){}})();</script>
     - <link rel="stylesheet" href="/css/joe-card.css?v=6">
     - <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css">
@@ -1261,7 +1262,7 @@ inject:
     # - <link rel="stylesheet" href="/css/custom.css" media="defer" onload="this.media='all'">
 
   bottom:
-    - <script src="/js/scroll-top.js?v=1"></script>
+    - <script src="/js/scroll-top.js?v=2"></script>
     - <script src="/js/joe-card.js?v=99"></script>
     - <script src="/js/weather-card.js?v=3"></script>
     - <script src="/js/comments.js?v=8"></script>

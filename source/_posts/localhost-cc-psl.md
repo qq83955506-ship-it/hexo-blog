@@ -23,4 +23,4 @@ description: 免费二级域名 localhost.cc 刚被收录进 PSL，普通前缀1
 
 还有一句老话：免费二级域名的根域名在人家手里。个人博客、测试站、工具入口放心用；要做品牌、收款、长期业务的，还是老老实实买一个自己的域名，控制权在自己手里最踏实。另外 localhost 这个词在本地开发里有特殊含义，写代码和文档的时候注意别和本机地址混淆。
 
-想先占个名字的，注册链接放这儿：[localhost.cc 注册](https://localhost.cc/invite/eqlrb)，这是我的邀请链接，走它注册能多拿点积分。
+想先占个名字的，注册链接放这儿：[localhost.cc 注册](https://localhost.cc/invite/traxq)，这是我的邀请链接，走它注册能多拿点积分。

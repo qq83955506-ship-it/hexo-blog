@@ -1,4 +1,5 @@
 // 访客地图：只存国家/省份级聚合计数与约 11km 精度的取整坐标，不存 IP。
+// 去重：同一 IP 每天只计一次，存的是 IP 的 SHA-256 哈希（按日），不存原始 IP。
 function json(data, status) {
   return new Response(JSON.stringify(data), {
     status: status || 200,
@@ -29,6 +30,21 @@ export async function onRequestPost(context) {
   await ensureTable(db);
   const ua = context.request.headers.get('user-agent') || '';
   if (/bot|crawl|spider|slurp|preview/i.test(ua)) return json(await list(db));
+  await db.prepare(
+    'CREATE TABLE IF NOT EXISTS visitor_seen (' +
+    'day TEXT NOT NULL, hash TEXT NOT NULL, PRIMARY KEY (day, hash))'
+  ).run();
+  const ip = context.request.headers.get('cf-connecting-ip') || '';
+  if (ip) {
+    const day = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);
+    const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(day + '|' + ip));
+    const hash = [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
+    const seen = await db.prepare(
+      'INSERT OR IGNORE INTO visitor_seen (day, hash) VALUES (?, ?)'
+    ).bind(day, hash).run();
+    if (!seen.meta || seen.meta.changes === 0) return json(await list(db));
+    await db.prepare("DELETE FROM visitor_seen WHERE day < date(?, '-7 days')").bind(day).run();
+  }
   const cf = context.request.cf || {};
   const country = String(cf.country || '').slice(0, 2).toUpperCase();
   const region = String(cf.region || '').slice(0, 40);

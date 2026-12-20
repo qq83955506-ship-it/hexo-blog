@@ -6,9 +6,9 @@ menu:
     标签: /tags/ || anzhiyu-icon-tags
   友链: /link/ || anzhiyu-icon-link
   开往: https://www.travellings.cn/go.html || anzhiyu-icon-train
+  虫洞: https://www.foreverblog.cn/go.html || anzhiyu-icon-paper-plane
   即刻: /essay/ || anzhiyu-icon-bolt
   关于: /about/ || anzhiyu-icon-user
-  影视书单: /media/ || anzhiyu-icon-film
   TVbox接口: https://api.83955506.xyz/ || anzhiyu-icon-play
   其他项目:
     楠神资讯: https://new.83955506.xyz || anzhiyu-icon-fire
@@ -1273,7 +1273,7 @@ inject:
     - <script src="/js/tag-sphere.js?v=1"></script>
     - <script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script>
     - <script src="https://cdn.jsdelivr.net/npm/meting@2.0.1/dist/Meting.min.js"></script>
-    - <script>(function(){var hosts=['https://new.83955506.xyz','https://api.83955506.xyz','https://83955506.xyz','https://img.83955506.xyz','https://email.83955506.xyz','https://music.83955506.xyz','https://dh.83955506.xyz','https://tools.83955506.xyz','https://www.travellings.cn'];function fix(a){a.target='_blank';a.rel='noopener'}function match(a){return a&&hosts.some(function(h){return a.href&&a.href.indexOf(h)===0})}document.querySelectorAll('a[href]').forEach(function(a){if(match(a))fix(a)});document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(match(a))fix(a)},true);})();</script>
+    - <script>(function(){var hosts=['https://new.83955506.xyz','https://api.83955506.xyz','https://83955506.xyz','https://img.83955506.xyz','https://email.83955506.xyz','https://music.83955506.xyz','https://dh.83955506.xyz','https://tools.83955506.xyz','https://www.travellings.cn','https://www.foreverblog.cn'];function fix(a){a.target='_blank';a.rel='noopener'}function match(a){return a&&hosts.some(function(h){return a.href&&a.href.indexOf(h)===0})}document.querySelectorAll('a[href]').forEach(function(a){if(match(a))fix(a)});document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(match(a))fix(a)},true);})();</script>
     # 自定义js
     # - <script src="/js/xxx"></script>
 

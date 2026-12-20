@@ -1,14 +1,14 @@
 - name: 楠神
   subtitle: 欲买桂花同载酒，终不似少年游
   avatarImg: https://q1.qlogo.cn/g?b=qq&nk=83955506&s=640
-  description: 🧑‍💻 业余开发者 · 📦 电商运营 · 👨‍👩‍👧 已婚有娃
+  description: 🧑‍💻 业余开发者 · 📦 电商运营 · 📝 记录生活
   helloAbout: 业余，但从不敷衍。
   avatarSkills:
     left:
       - 🧑‍💻 业余开发者
       - 📦 电商运营
     right:
-      - 👨‍👩‍👧 已婚有娃
+      - 📝 记录生活
       - 🐑 薅羊毛小能手
   aboutsiteTips:
     tips: 追求

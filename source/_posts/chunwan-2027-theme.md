@@ -13,6 +13,8 @@ description: 12月17日，中央广播电视总台发布了2027年春节联欢�
 
 ![2027年总台春晚主题发布图（图源：央视新闻）](/images/chunwan-2027-cover.webp)
 
+<div style="position:relative;width:100%;aspect-ratio:16/9;margin:1rem 0;border-radius:12px;overflow:hidden"><iframe style="position:absolute;inset:0;width:100%;height:100%" src="https://www.youtube.com/embed/f5YrFaNkadk?si=hEW4gFfnf0HaO_3_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+
 ## 「绵绵」两个字，出处不小
 
 「绵绵」出自《诗经·大雅·绵》：「绵绵瓜瓞，民之初生。」瓜瓞就是大瓜小瓜，藤蔓上连绵不断，古人拿它寄托生命相续、家国兴盛的愿景。到了今天，「绵绵用力、久久为功」又给这两个字添了新意思：持之以恒，笃行不怠。

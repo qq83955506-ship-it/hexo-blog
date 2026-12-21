@@ -18,35 +18,35 @@
 
   var css = [
     /* 背景：包饺子图 + 暖红罩层，深浅色各一档，保证卡片文字可读 */
-    'html.dongzhi #web_bg{background-image:linear-gradient(rgba(255,243,230,.82),rgba(255,226,205,.88)),url(/images/dongzhi-jiaozi.webp)!important;background-size:cover!important;background-position:center!important}',
-    'html.dongzhi[data-theme="dark"] #web_bg{background-image:linear-gradient(rgba(46,16,12,.78),rgba(30,10,10,.86)),url(/images/dongzhi-jiaozi.webp)!important}',
+    'html.dongzhi #web_bg{background-image:linear-gradient(rgba(255,238,222,.64),rgba(255,214,190,.74)),url(/images/dongzhi-jiaozi.webp)!important;background-size:cover!important;background-position:center!important}',
+    'html.dongzhi[data-theme="dark"] #web_bg{background-image:linear-gradient(rgba(52,18,12,.62),rgba(34,12,10,.72)),url(/images/dongzhi-jiaozi.webp)!important}',
     '#dongzhi-fx{position:fixed;inset:0;z-index:999;pointer-events:none;overflow:hidden}',
     /* 红灯笼 */
-    '.dz-lantern{position:absolute;top:0;width:54px;text-align:center;transform-origin:50% 0;animation:dz-sway 3.6s ease-in-out infinite alternate}',
-    '.dz-lantern.left{left:26px}.dz-lantern.right{right:26px;animation-delay:-1.8s}',
+    '.dz-lantern{position:absolute;top:0;width:66px;text-align:center;transform-origin:50% 0;animation:dz-sway 3.6s ease-in-out infinite alternate}',
+    '.dz-lantern.left{left:30px}.dz-lantern.right{right:30px;animation-delay:-1.8s}.dz-lantern.small{width:46px;opacity:.94}.dz-lantern.small .body{width:46px;height:40px;font-size:20px;line-height:40px}.dz-lantern.small.left2{left:112px;animation-delay:-.9s}.dz-lantern.small.right2{right:112px;animation-delay:-2.6s}.dz-lantern.small .string{height:58px}',
     '.dz-lantern .string{width:2px;height:34px;margin:0 auto;background:linear-gradient(#c8102e,#e8b64c)}',
-    '.dz-lantern .body{position:relative;width:54px;height:46px;margin:0 auto;border-radius:50%/46%;',
+    '.dz-lantern .body{position:relative;width:66px;height:56px;margin:0 auto;border-radius:50%/46%;',
     'background:radial-gradient(ellipse at 50% 38%,#ff7a59,#e42313 58%,#b30d1e);',
     'box-shadow:0 6px 22px rgba(228,35,19,.45),inset 0 0 0 2px rgba(255,205,110,.55);',
-    'color:#ffe9a8;font:700 24px/46px "KaiTi","STKaiti",serif;text-shadow:0 1px 3px rgba(120,0,0,.6)}',
+    'color:#ffe9a8;font:700 29px/56px "KaiTi","STKaiti",serif;text-shadow:0 1px 3px rgba(120,0,0,.6)}',
     '.dz-lantern .body::before,.dz-lantern .body::after{content:"";position:absolute;left:50%;transform:translateX(-50%);width:26px;height:5px;border-radius:3px;background:linear-gradient(90deg,#b8860b,#ffd873,#b8860b)}',
     '.dz-lantern .body::before{top:-4px}.dz-lantern .body::after{bottom:-4px}',
     '.dz-lantern .tassel{width:3px;height:26px;margin:5px auto 0;border-radius:2px;background:repeating-linear-gradient(#e42313 0 3px,#ffb03a 3px 6px)}',
-    '@keyframes dz-sway{from{transform:rotate(3.2deg)}to{transform:rotate(-3.2deg)}}',
+    '@keyframes dz-sway{from{transform:rotate(3.2deg)}to{transform:rotate(-3.2deg)}}@keyframes dz-glow{from{box-shadow:0 6px 18px rgba(168,15,28,.45),inset 0 0 0 1.5px rgba(255,205,110,.7)}to{box-shadow:0 6px 30px rgba(228,35,19,.75),inset 0 0 0 2px rgba(255,220,140,.95)}}',
     /* 春联（桌面端两侧竖幅，手机隐藏免挡内容） */
     '.dz-couplet{position:absolute;top:23vh;width:40px;padding:16px 0;border-radius:8px;text-align:center;',
     'background:linear-gradient(180deg,#d81e26,#a80f1c);color:#ffe9a8;box-shadow:0 8px 24px rgba(168,15,28,.4),inset 0 0 0 2px rgba(255,205,110,.6);',
     'font:700 24px/1.55 "KaiTi","STKaiti",serif;letter-spacing:.12em;writing-mode:vertical-rl}',
     '.dz-couplet.left{left:14px}.dz-couplet.right{right:14px}',
     /* 顶部横批小牌 */
-    '.dz-banner{position:absolute;top:66px;left:50%;transform:translateX(-50%);padding:5px 18px;border-radius:999px;',
+    '.dz-banner{position:absolute;top:64px;animation:dz-glow 2.2s ease-in-out infinite alternate;left:50%;transform:translateX(-50%);padding:7px 24px;border-radius:999px;',
     'background:linear-gradient(90deg,#a80f1c,#e42313,#a80f1c);color:#ffe9a8;box-shadow:0 6px 18px rgba(168,15,28,.45),inset 0 0 0 1.5px rgba(255,205,110,.7);',
-    'font:700 15px/1.4 "KaiTi","STKaiti",serif;letter-spacing:.35em;text-indent:.35em;white-space:nowrap}',
+    'font:700 17px/1.4 "KaiTi","STKaiti",serif;letter-spacing:.35em;text-indent:.35em;white-space:nowrap}',
     /* 飘落饺子 / 福 / 金点 */
     '.dz-fall{position:absolute;top:-6vh;will-change:transform,opacity;animation:dz-fall linear infinite}',
     '@keyframes dz-fall{0%{transform:translate3d(0,-6vh,0) rotate(0deg);opacity:0}8%{opacity:1}88%{opacity:1}100%{transform:translate3d(var(--sway,4vw),112vh,0) rotate(300deg);opacity:0}}',
-    '@media (max-width:900px){.dz-couplet{display:none}.dz-lantern{transform:scale(.78)}.dz-lantern.left{left:6px}.dz-lantern.right{right:6px}.dz-banner{top:58px;font-size:13px}}',
-    '@media (prefers-reduced-motion:reduce){.dz-lantern,.dz-fall{animation:none!important}.dz-fall{display:none}}'
+    '@media (max-width:900px){.dz-couplet,.dz-lantern.small{display:none}.dz-lantern{transform:scale(.78)}.dz-lantern.left{left:6px}.dz-lantern.right{right:6px}.dz-banner{top:58px;font-size:13px}}',
+    '@media (prefers-reduced-motion:reduce){.dz-lantern,.dz-fall,.dz-banner{animation:none!important}.dz-fall{display:none}}'
   ].join('\n');
   var style = document.createElement('style');
   style.textContent = css;
@@ -59,6 +59,8 @@
   fx.innerHTML =
     '<div class="dz-lantern left"><div class="string"></div><div class="body">福</div><div class="tassel"></div></div>' +
     '<div class="dz-lantern right"><div class="string"></div><div class="body">冬</div><div class="tassel"></div></div>' +
+    '<div class="dz-lantern small left2"><div class="string"></div><div class="body">饺</div><div class="tassel"></div></div>' +
+    '<div class="dz-lantern small right2"><div class="string"></div><div class="body">子</div><div class="tassel"></div></div>' +
     '<div class="dz-couplet left">冬至大如年</div>' +
     '<div class="dz-couplet right">人间小团圆</div>' +
     '<div class="dz-banner">冬至安康 · 吃饺子啦</div>' +
@@ -66,24 +68,24 @@
   document.body.appendChild(fx);
 
   var rain = fx.querySelector('.dz-rain');
-  var glyphs = ['🥟', '🥟', '🥟', '福', '✦', '●'];
+  var glyphs = ['🥟', '🥟', '🥟', '🥟', '🥟', '福', '福', '✦', '●', '✦'];
   function buildRain() {
     rain.innerHTML = '';
     var isPost = /^\/20\d\d\//.test(location.pathname);
     if (isPost) return;
-    var n = Math.min(26, Math.max(14, Math.floor(innerWidth / 56)));
+    var n = Math.min(46, Math.max(26, Math.floor(innerWidth / 34)));
     for (var i = 0; i < n; i++) {
       var s = document.createElement('span');
       var g = glyphs[i % glyphs.length];
       s.className = 'dz-fall';
       s.textContent = g;
-      var size = g === '🥟' ? 20 + Math.random() * 16 : g === '福' ? 15 + Math.random() * 8 : 8 + Math.random() * 7;
+      var size = g === '🥟' ? 24 + Math.random() * 20 : g === '福' ? 17 + Math.random() * 10 : 9 + Math.random() * 8;
       s.style.left = (Math.random() * 100) + 'vw';
       s.style.fontSize = size + 'px';
       s.style.color = g === '福' ? 'rgba(216,30,38,.75)' : 'rgba(232,182,76,.85)';
       s.style.fontWeight = '700';
       s.style.setProperty('--sway', (Math.random() * 10 - 5) + 'vw');
-      s.style.animationDuration = (9 + Math.random() * 9) + 's';
+      s.style.animationDuration = (7 + Math.random() * 8) + 's';
       s.style.animationDelay = (-Math.random() * 16) + 's';
       rain.appendChild(s);
     }

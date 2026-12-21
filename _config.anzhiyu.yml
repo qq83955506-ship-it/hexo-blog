@@ -1251,6 +1251,7 @@ dynamicEffect:
 inject:
   head:
     - <script>if('scrollRestoration' in history)history.scrollRestoration='manual';</script>
+    - <script>(function(){function hide(){var b=document.getElementById('loading-box');if(b)b.classList.add('loaded')}document.addEventListener('DOMContentLoaded',function(){setTimeout(hide,150)});setTimeout(hide,1200)})();</script>
     - <style>@media screen and (max-width:768px){.swiper_container_card{scroll-snap-type:x proximity;padding-right:.5rem}#bannerGroup{flex:0 0 34vw;width:34vw;min-width:0}.categoryGroup{width:100%}.categoryGroup .categoryItem{min-width:0;width:100%}.topGroup .recent-post-item{width:50vw;min-width:50vw;scroll-snap-align:start}}</style>
     - <script>(function(){if(!/iPhone|iPad|iPod/.test(navigator.userAgent))return;var real;Object.defineProperty(window,'Pjax',{configurable:true,get:function(){return real},set:function(){real=function(){this.loadUrl=function(u){window.location.href=u}};real.prototype.loadUrl=function(u){window.location.href=u}}})})();</script>
     - <style>html,body{overflow-anchor:none}</style>

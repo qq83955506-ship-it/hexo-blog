@@ -3,11 +3,11 @@ title: Cloudflare 优选加速新玩法：用 AxisNow 自动调度三网线路
 date: 2026-12-13 16:05:00
 categories: [Cloudflare教程]
 tags: [Cloudflare, 优选域名, AxisNow]
-cover: /images/axisnow-cf.jpg
+cover: /images/axisnow-cf.webp
 description: 传统优选域名要人工找、手动改、三网分别维护。AxisNow 把这套流程自动化：按运营商分流、每5分钟拨测评分、自动切换线路。本文整理原理、配置两步走、实测数据和风险提醒。
 ---
 
-![网络线路](/images/axisnow-cf.jpg)
+![网络线路](/images/axisnow-cf.webp)
 
 Cloudflare 的站点有个老毛病：海外打开飞快，国内打开慢吞吞。原因不复杂，默认分配的接入地址对大陆线路不友好。
 

@@ -4,14 +4,14 @@ date: 2026-12-20 20:00:00
 tags: [电商资讯, 淘宝天猫, AI, 年货节]
 categories:
 - "电商资讯"
-cover: "/images/ecommerce-20261220-cover.jpg"
+cover: "/images/ecommerce-20261220-cover.webp"
 ---
 
 周日的消息，合规味儿有点重：收银台里支付和信贷没分开的平台被通报，抖店两条新规一前一后落地，一条管卖什么，一条管客服怎么说话。大促那边，快手年终狂欢今天收官，年货的备战已经接上。以下共 9 条，2026 年 12 月 20 日日报。
 
 ## 一、国内电商资讯
 
-![快递分拣中心](/images/ecommerce-20261220-cover.jpg)
+![快递分拣中心](/images/ecommerce-20261220-cover.webp)
 
 ### 1. 收银台整改通报：淘天、京东、小红书过关，抖音商城、拼多多、快手被点名
 
@@ -61,7 +61,7 @@ cover: "/images/ecommerce-20261220-cover.jpg"
 
 来源：[亿邦动力](https://www.ebrun.com/20261212/728413.shtml)
 
-![年货季包裹分拣](/images/ecommerce-20261220-logistics.jpg)
+![年货季包裹分拣](/images/ecommerce-20261220-logistics.webp)
 
 ## 二、AI 知识
 
@@ -73,7 +73,7 @@ cover: "/images/ecommerce-20261220-cover.jpg"
 
 来源：[Wavovo](https://wavovo.com/guides/33074-qwen38-copy-nano-banana-3-ecommerce-pdp-r24)
 
-![AI 电商详情页设计工具界面](/images/ecommerce-20261220-ai.jpg)
+![AI 电商详情页设计工具界面](/images/ecommerce-20261220-ai.webp)
 
 ### 8. AI 客服加作图，2026 年拼的是双闭环不是单点工具
 

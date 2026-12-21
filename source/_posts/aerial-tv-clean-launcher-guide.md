@@ -3,13 +3,13 @@ title: 给国产电视一块干净桌面：Aerial 开源电视桌面安装教程
 date: 2026-12-13 14:00:00
 categories: [技术教程]
 tags: [电视, Android TV, 开源项目, Aerial]
-cover: /images/aerial-home.jpg
+cover: /images/aerial-home.webp
 description: Aerial 是参照 Apple TV 设计的开源 Android TV 桌面，没有广告和推荐流，开机自动接管。本文详细介绍功能、各品牌打开 ADB 的方法、三种安装方式和还原办法。
 ---
 
 国产电视的桌面大家都懂：开机先看广告，首页满屏剧集推荐、会员角标、限免弹窗，想找个自己装的 App 还得翻半天。今天介绍一个开源项目 **Aerial**，参照 Apple TV（tvOS）做的 Android TV 桌面：**没有广告，没有推荐流，只有你的 App、壁纸和航拍屏保**。适合小米、TCL、创维、索尼等国产电视，也能装在盒子和投影仪上，开机自动进入，待机也不会被清理。
 
-![Aerial 首页](/images/aerial-home.jpg)
+![Aerial 首页](/images/aerial-home.webp)
 
 - **项目地址**：https://github.com/pengchujin/aerial-tv
 - **官网**：https://aerial.qust.me
@@ -22,7 +22,7 @@ description: Aerial 是参照 Apple TV 设计的开源 Android TV 桌面，没�
 | --- | --- |
 | 满屏剧集推荐、会员和限免角标 | 干净的 App 磁贴 + 壁纸 |
 
-![电视自带桌面](/images/aerial-stock-xiaomi.jpg)
+![电视自带桌面](/images/aerial-stock-xiaomi.webp)
 
 ## 功能一览
 
@@ -35,13 +35,13 @@ description: Aerial 是参照 Apple TV 设计的开源 Android TV 桌面，没�
 - **壁纸**：必应每日精选、14 张内置壁纸、手机扫码传的照片和视频，或者航拍——停在主屏幕 10 秒后在磁贴后面播放。
 - **个性化**：每排 4、5 或 6 个 App，单排或双排、时钟大小和位置、App 名称、焦点样式、按键声音都能改。
 
-![应用网格](/images/aerial-grid.jpg)
+![应用网格](/images/aerial-grid.webp)
 
-![控制中心](/images/aerial-control-center.jpg)
+![控制中心](/images/aerial-control-center.webp)
 
-![航拍屏保](/images/aerial-screensaver-aerial.jpg)
+![航拍屏保](/images/aerial-screensaver-aerial.webp)
 
-![个性化设置](/images/aerial-columns.jpg)
+![个性化设置](/images/aerial-columns.webp)
 
 ## 安装前准备
 

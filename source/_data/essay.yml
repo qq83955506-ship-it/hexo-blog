@@ -4,17 +4,17 @@
   buttonText: 关于我
   buttonLink: /about/
   limit: 30
-  top_background: /images/essay-bg.jpg
+  top_background: /images/essay-bg.webp
   essay_list:
     - content: 浙江也下雪了
       date: 2026-12-19
       image:
-        - /images/essay-snow-20261219.jpg
+        - /images/essay-snow-20261219.webp
     - content: 又睡不着了！！！！！
       date: 2026-12-13
     - content: 今天有些冷🥶 湖州这天儿，风一吹直打哆嗦，大家记得添衣。
       date: 2026-12-12
       image:
-        - /images/essay-cold-20261212.jpg
+        - /images/essay-cold-20261212.webp
     - content: 新博客上线了，Hexo + 安知鱼主题，慢慢把这里填满。
       date: 2026-12-11

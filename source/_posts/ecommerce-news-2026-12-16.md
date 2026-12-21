@@ -4,14 +4,14 @@ date: 2026-12-16 20:00:00
 tags: [电商资讯, 淘宝天猫, AI, 年货节]
 categories:
 - "电商资讯"
-cover: "/images/ecommerce-20261216-cover.jpg"
+cover: "/images/ecommerce-20261216-cover.webp"
 ---
 
 今日精选国内电商与 AI 资讯共 10 条。年末规则集中落地：京东今天起按店铺星级限定可经营的三级类目数量，拼多多保证金分档同日生效，分数和资金门槛一起收紧；年货战场则提前开打，快手年货节双选会今天在广州把 700 多家商家和 300 多位达人摆到一张桌上，京东超市年货节 12 月 21 日接棒并向 POP 商家开放更多资源。AI 侧看可灵 4.5 把带货短视频拉到 45 秒直出、DeepSeek 新版能替用户搜商品问客服加购物车，以及一句话做小工具发小红书还能进站内付费。以下为 2026 年 12 月 16 日日报。
 
 ## 一、国内电商资讯
 
-![电商仓配分拣](/images/ecommerce-20261216-cover.jpg)
+![电商仓配分拣](/images/ecommerce-20261216-cover.webp)
 
 ### 1. 前 11 月网上零售增 3.4%：吃类涨 14.7%，用类还在跌
 
@@ -37,7 +37,7 @@ cover: "/images/ecommerce-20261216-cover.jpg"
 
 来源：[卖家网](https://www.maijiaw.com/article/655008)；[卖家网](https://www.maijiaw.com/article/654798)
 
-![直播带货后台](/images/ecommerce-20261216-live.jpg)
+![直播带货后台](/images/ecommerce-20261216-live.webp)
 
 ### 4. 快手年货节双选会今日广州开场，700 家商家对接 300 位达人
 
@@ -73,7 +73,7 @@ cover: "/images/ecommerce-20261216-cover.jpg"
 
 ## 二、AI 知识
 
-![AI 购物助手](/images/ecommerce-20261216-ai.jpg)
+![AI 购物助手](/images/ecommerce-20261216-ai.webp)
 
 ### 8. 可灵 Kling 4.5 Preview 上线：45 秒直出，先拍 480p 样片再转 1080p
 

@@ -3,13 +3,13 @@ title: 免费申请 3 个域名并托管到 Cloudflare：DNSHE 全流程教程
 date: 2026-12-13 14:25:00
 categories: [Cloudflare教程]
 tags: [Cloudflare, 免费域名, DNSHE]
-cover: /images/free-domain.jpg
+cover: /images/free-domain.webp
 description: 一个账号免费申请 3 个域名、无需信用卡、免费续期，再托管到 Cloudflare 用免费 DNS、HTTPS 和 CDN。适合个人博客、作品集、开源演示和练手项目，附续期规则的重要提醒。
 ---
 
 做个人网站、博客、作品集，或者拿 AI 编程工具搓了个小站想发到网上，第一道坎往往是域名：买一个不贵，但年年续费，还得绑支付方式。最近有个叫 **DNSHE** 的非营利域名平台，一个账号可以**免费申请 3 个域名，不用绑信用卡，续期也免费**，而且能改 NS 服务器托管到 Cloudflare，白嫖 Cloudflare 的 DNS 解析、HTTPS 证书、CDN 和基础防护。这篇把全流程走一遍。
 
-![域名与网络](/images/free-domain.jpg)
+![域名与网络](/images/free-domain.webp)
 
 先说清一个概念：服务器是房子，IP 是门牌号，域名是好记的地址。绑定域名后访客输域名就能访问，以后换服务器只改解析记录，域名不用换。
 

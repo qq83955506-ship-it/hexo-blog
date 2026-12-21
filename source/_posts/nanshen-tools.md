@@ -6,13 +6,13 @@ categories:
 tags:
   - 技术教程
   - 在线工具
-cover: /images/nanshen-tools-cover.jpg
+cover: /images/nanshen-tools-cover.webp
 description: 自己常用的9个小工具整理成了一个站，JS/HTML混淆、WebClip、图片水印、二维码、Whois和ICP查询，免登录，浏览器本地运行。
 ---
 
 平时折腾站点，隔三差五就要用几个小工具：混淆一段代码、给网页做个桌面图标、查个域名备案。每次都去搜、去一个个网站切，有的还要注册登录，烦得很。干脆把自己常用的整理到一起，做了个楠神工具站：[tools.83955506.xyz](https://tools.83955506.xyz/)，打开就能用。
 
-![楠神工具站](/images/nanshen-tools-cover.jpg)
+![楠神工具站](/images/nanshen-tools-cover.webp)
 
 站里现在有9个工具，一个个说：
 

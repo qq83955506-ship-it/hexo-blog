@@ -37,8 +37,8 @@
   map:
     title: 我现在住在
     StrengthenTitle: 中国·浙江
-    background: /images/china-flag.jpg
-    backgroundDark: /images/china-flag.jpg
+    background: /images/china-flag.webp
+    backgroundDark: /images/china-flag.webp
   selfInfo:
     selfInfoTips1: 生于
     selfInfoContentYear: "少年游"

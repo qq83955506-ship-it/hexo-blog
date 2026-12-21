@@ -3,7 +3,7 @@ window.JOE_CARD = {
   name: '楠神的blog',
   motto: '欲买桂花同载酒，终不似少年游',
   avatar: 'https://q1.qlogo.cn/g?b=qq&nk=83955506&s=640',
-  cover: '/images/card-bg.jpg',
+  cover: '/images/card-bg.webp',
   avatar_shape: 'circle',        // circle 圆形 / rounded 圆角矩形
   avatar_frame: 'gufeng',        // 头像框，'0' 为无，见下方 FRAMES
   avatar_pendant: '0',           // 头像挂件，'0' 为无，见下方 WIDGETS

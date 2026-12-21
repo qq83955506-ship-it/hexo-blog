@@ -6,13 +6,13 @@ categories:
 tags:
   - 技术教程
   - 网站收藏
-cover: /images/websites-wander-cover.jpg
+cover: /images/websites-wander-cover.webp
 description: 收藏夹里一批换个视角看世界的网站，航班船舶、别人窗外、海底光缆、星空博物馆，无聊时打开溜达一圈。
 ---
 
 娃睡了、手机也刷腻了的时候，我就爱打开收藏夹里这批网站瞎逛。没啥正经用处，就是换个视角看世界，地球上天上地下都能溜达一圈，一不小心半小时就没了。
 
-![空间站上看地球的夜，城市灯光连成一片](/images/websites-wander-cover.jpg)
+![空间站上看地球的夜，城市灯光连成一片](/images/websites-wander-cover.webp)
 
 ## 先看看地球现在忙啥
 
@@ -31,7 +31,7 @@ description: 收藏夹里一批换个视角看世界的网站，航班船舶、�
 - [VirtualVacation](https://virtualvacation.us)用视频带你逛不同地方，没空出门的时候当个轻量版云旅游也不错。
 - [AtlasObscura](https://atlasobscura.com)专门收集奇奇怪怪的旅行地点，越翻越觉得世界上还有好多没听过的地方。
 
-![卫星拼出来的世界地图，跟平时看的还真不太一样](/images/websites-wander-world.jpg)
+![卫星拼出来的世界地图，跟平时看的还真不太一样](/images/websites-wander-world.webp)
 
 ## 地图越看越不对劲
 
@@ -41,7 +41,7 @@ description: 收藏夹里一批换个视角看世界的网站，航班船舶、�
 - [DavidRumsey](https://davidrumsey.com)收藏了大量历史地图，放大看细节时，连街道和地名都像在讲旧故事。
 - [OpenStreetMap](https://openstreetmap.org)是大家一起维护的地图，找小路、看看周边细节时，经常能碰到意想不到的信息。
 
-![南半球的星空，银河横在天上](/images/websites-wander-stars.jpg)
+![南半球的星空，银河横在天上](/images/websites-wander-stars.webp)
 
 ## 抬头看点远的
 

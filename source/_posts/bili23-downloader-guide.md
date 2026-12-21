@@ -7,13 +7,13 @@ tags:
   - B站
   - 下载工具
   - 开源软件
-cover: /images/bili23-main.png
+cover: /images/bili23-main.webp
 description: Bili23-Downloader 是一款开源、免费、跨平台的 B 站视频下载工具，支持多线程加速、8K/4K 画质、弹幕字幕、批量解析和 NFO 元数据，Windows、macOS、Linux 都能用。
 ---
 
 想把 B 站视频存到本地离线看、备份收藏夹、或者把喜欢的 UP 主作品整理进自己的媒体库，[Bili23-Downloader](https://github.com/ScottSloan/Bili23-Downloader) 是目前口碑很好的选择。它开源免费、无广告，Windows、macOS、Linux 三个平台都能用，GitHub 上已经接近一万 star。
 
-![Bili23-Downloader 主界面](/images/bili23-main.png)
+![Bili23-Downloader 主界面](/images/bili23-main.webp)
 
 ## 它能下什么
 

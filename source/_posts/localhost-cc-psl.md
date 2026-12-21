@@ -3,13 +3,13 @@ title: localhost.cc进PSL了，先别急着往Cloudflare搬
 date: 2026-12-20 21:05:00
 categories: [技术教程]
 tags: [免费域名, PSL, Cloudflare]
-cover: /images/localhost-cc-cover.jpg
+cover: /images/localhost-cc-cover.webp
 description: 免费二级域名 localhost.cc 刚被收录进 PSL，普通前缀10积分认领、每年免费续费。但 Cloudflare 还没同步新名单、NS 也没开放，现在还托管不过去，先说清楚再注册。
 ---
 
 免费二级域名又多了一个能打的。localhost.cc 在12月18日晚合并进了 Public Suffix List，也就是大家常说的 PSL，进的是 PRIVATE 区，PR 编号 3689。
 
-![域名与网络](/images/localhost-cc-cover.jpg)
+![域名与网络](/images/localhost-cc-cover.webp)
 
 进 PSL 有什么用？简单说，浏览器和各大平台共用这张公共后缀名单。localhost.cc 进了名单之后，`你的名字.localhost.cc` 会被当成一个独立站点，Cookie 跟别人的子域名互相隔离，不会串。拿它做博客、测试站、工具入口，身份比普通二级子域名干净一截。
 
@@ -17,7 +17,7 @@ description: 免费二级域名 localhost.cc 刚被收录进 PSL，普通前缀1
 
 注册门槛也不高，GitHub 一键登录或者邮箱注册都行，免实名、免绑卡。解析支持 A、AAAA、CNAME、TXT、MX，指向 Cloudflare Pages、Vercel、GitHub Pages 这类托管平台都没问题。
 
-![Cloudflare DNS面板](/images/localhost-cc-dns.jpg)
+![Cloudflare DNS面板](/images/localhost-cc-dns.webp)
 
 不过先说清最容易误会的一点：进了 PSL，不等于现在就能把子域名当根域名托管到 Cloudflare。Cloudflare 还没同步这份新名单，要等它下次拉取列表；而且平台这边 NS 记录暂时也不开放。两个条件都满足之前，你只能在它自己的面板里管解析。冲着托管 CF 去的，先认领占个好名字可以，但别指望今天就能搬过去。
 

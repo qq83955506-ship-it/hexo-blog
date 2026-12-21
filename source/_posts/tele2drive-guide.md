@@ -7,7 +7,7 @@ tags:
   - 技术教程
   - 开源项目
   - Telegram
-cover: /images/tele2drive-cover.jpg
+cover: /images/tele2drive-cover.webp
 description: Tele2Drive 把 Telegram 挂成 Windows 虚拟硬盘，资源管理器里多出一块显示 1PB 的盘，文件夹对应私有频道双向同步。
 ---
 
@@ -15,7 +15,7 @@ description: Tele2Drive 把 Telegram 挂成 Windows 虚拟硬盘，资源管理�
 
 说得挺玄乎——把 Telegram 变成 Windows 的虚拟硬盘，资源管理器里直接多出一块盘，容量显示 1PB。我当时第一反应是：这玩意儿不会是逗我玩的吧。点进去看了下，还真有人这么干。
 
-![Tele2Drive 项目图标](/images/tele2drive-cover.jpg)
+![Tele2Drive 项目图标](/images/tele2drive-cover.webp)
 
 原理其实不复杂，每个文件夹对应一个 Telegram 的私有频道，双向同步。也就是说你往里拖个文件，它就在后台把文件塞进频道里，反过来频道里有的东西，盘里也能看到。我的收藏也能同步进来，这点倒挺意外。单个文件要是超过 2GB，会自动分片，不至于卡死。
 

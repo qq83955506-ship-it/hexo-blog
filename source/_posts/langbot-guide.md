@@ -7,7 +7,7 @@ tags:
   - 技术教程
   - AI
   - LangBot
-cover: /images/langbot-cover.jpg
+cover: /images/langbot-cover.webp
 description: LangBot是开源的聊天机器人接入底座，能把AI接进QQ、微信、企业微信、飞书、钉钉，部署四种方式挨个说清。
 ---
 
@@ -15,7 +15,7 @@ description: LangBot是开源的聊天机器人接入底座，能把AI接进QQ�
 
 它自己不做聊天窗口，干的是接入的活：QQ、微信、企业微信、公众号、飞书、钉钉、Telegram、Discord这些地方，机器人统一在一个后台管。模型随便换，OpenAI、Claude、Gemini、DeepSeek、通义、智谱、Kimi都能接，本地跑Ollama也行；已经在Dify、Coze、n8n里搭好的应用，也能直接挂进来。
 
-![LangBot后台](/images/langbot-overview.jpg)
+![LangBot后台](/images/langbot-overview.webp)
 
 最实用的场景我觉得是客服。把产品说明、价格表、常见问题塞进知识库，机器人照着资料答，还有多轮上下文，不是一问一答的金鱼记忆。插件市场、工作流画布、敏感词过滤、消息日志这些也都有，群里用不至于失控。
 
@@ -23,7 +23,7 @@ description: LangBot是开源的聊天机器人接入底座，能把AI接进QQ�
 
 最省事的是在线版 LangBot Cloud，cloud.langbot.app，免费档自带模型，不用自己备API key，QQ扫码就能连。先试效果选这个，十分钟的事。
 
-![LangBot桌面版](/images/langbot-desktop.jpg)
+![LangBot桌面版](/images/langbot-desktop.webp)
 
 桌面版支持macOS和Windows，下载装上就跑，不用装Python也不用Docker，目前还是beta。毛病也明显：电脑关机机器人就下线，自己玩玩行，长期对外服务别指望它。
 

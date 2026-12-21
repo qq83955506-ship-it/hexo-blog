@@ -4,14 +4,14 @@ date: 2026-12-14 20:00:00
 tags: [电商资讯, 淘宝天猫, AI]
 categories:
 - "电商资讯"
-cover: "/images/ecommerce-20261214-cover.jpg"
+cover: "/images/ecommerce-20261214-cover.webp"
 ---
 
 今日精选国内电商与 AI 资讯共 9 条。双12主期今晚收官，年末战场转入长线：拼多多把自动收货缩到 8 天、单笔提现不限额，现金流先松一口气；抖音年终狂欢季进入第二阶段，消费券铺到豆包、红果短剧等应用里；微信小店把“好内容”写成硬标准，内容达标的直播间 GMV 是未达标的 5.2 倍。AI 侧看苏宁把数据处理从 2 小时压到半小时、沃尔玛让 AI 代理在对话里完成选品结算，以及一套 337 个电商 AI 技能包。以下为 2026 年 12 月 14 日日报。
 
 ## 一、国内电商资讯
 
-![电商包裹分拣](/images/ecommerce-20261214-cover.jpg)
+![电商包裹分拣](/images/ecommerce-20261214-cover.webp)
 
 ### 1. 拼多多自动收货缩至 8 天、单笔提现不限额，回款再提速
 
@@ -37,7 +37,7 @@ cover: "/images/ecommerce-20261214-cover.jpg"
 
 来源：[亿邦动力电商周报](https://www.ebrun.com/20261212/728413.shtml)；[热象文化传媒](https://rexiang.com.cn/detail.php?id=7859)
 
-![直播带货](/images/ecommerce-20261214-live.jpg)
+![直播带货](/images/ecommerce-20261214-live.webp)
 
 ### 4. 京东秒送加码服饰美妆即时零售，最快 9 分钟送达
 
@@ -65,7 +65,7 @@ cover: "/images/ecommerce-20261214-cover.jpg"
 
 ## 二、AI 知识
 
-![AI 购物助手](/images/ecommerce-20261214-ai.jpg)
+![AI 购物助手](/images/ecommerce-20261214-ai.webp)
 
 ### 7. 苏宁组建 200 人 AI 团队，运营数据处理从 2 小时压到半小时
 

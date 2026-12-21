@@ -3,7 +3,7 @@ title: 一条鱼，在徽州山村里游了六百多年
 date: 2026-12-19 14:20:00
 categories: [国风民俗]
 tags: [国风民俗, 安徽徽州, 民俗]
-cover: /images/anhui-yudeng-cover.jpg
+cover: /images/anhui-yudeng-cover.webp
 description: 安徽歙县汪满田村，每年正月十三到十六，几百条鱼灯从祠堂游进巷子、游过小桥。木头房子怕火，村民就请鱼来「克火」，这一游，就是六百多年。
 ---
 
@@ -11,7 +11,7 @@ description: 安徽歙县汪满田村，每年正月十三到十六，几百条�
 
 这叫**嬉鱼灯**。相传从明朝初年就开始了，算下来六百多年。2022年，汪满田鱼灯列入安徽省第六批省级非物质文化遗产代表性项目名录。一个山村的灯会，能年年办、代代传，靠的不是谁下文件，是全村人自己动手、自己抬、自己看。
 
-![鱼灯过桥，水里还有一条鱼](/images/anhui-yudeng-cover.jpg)
+![鱼灯过桥，水里还有一条鱼](/images/anhui-yudeng-cover.webp)
 
 ## 木头房子怕火，就请鱼来坐镇
 
@@ -19,7 +19,7 @@ description: 安徽歙县汪满田村，每年正月十三到十六，几百条�
 
 还有个更市井的传说，说村里早先有程、叶两姓，一个带禾旁、一个带草头，都容易让人联想到火，汪姓人家便兴起鱼灯会来镇一镇。传说归传说，听个乐呵就好，但你能听出来，老百姓过日子，讲究的是个心安：怕火，就把水请进村；盼丰年，就把「余」抬上街。
 
-![群鱼出巷，巷子一下子亮了](/images/anhui-yudeng-qunyu.jpg)
+![群鱼出巷，巷子一下子亮了](/images/anhui-yudeng-qunyu.webp)
 
 ## 扎一条鱼，没你想的那么简单
 
@@ -29,9 +29,9 @@ description: 安徽歙县汪满田村，每年正月十三到十六，几百条�
 
 小鱼灯也不少，孩子们提着满街跑，还有花篮灯、五谷灯，以及狮、猴、猪、牛、羊、兔各种动物灯跟在后面凑热闹。所以你看到的不是一条鱼，是一整个「水族加动物园」在村里夜游。
 
-![大鱼灯的眼睛，夜里格外有神](/images/anhui-yudeng-shuangyu.jpg)
+![大鱼灯的眼睛，夜里格外有神](/images/anhui-yudeng-shuangyu.webp)
 
-![小巷里抬鱼，肩膀和脚步都得配合](/images/anhui-yudeng-xiaoxiang.jpg)
+![小巷里抬鱼，肩膀和脚步都得配合](/images/anhui-yudeng-xiaoxiang.webp)
 
 ## 正月十三到十六，连游四个晚上
 
@@ -39,13 +39,13 @@ description: 安徽歙县汪满田村，每年正月十三到十六，几百条�
 
 鱼灯到哪家门口，哪家就放鞭炮、烟花迎「福鱼」，图个新一年四季平安、风调雨顺。锣鼓声、鞭炮声、人声混在一起，地上铺一层红纸屑，河面上倒映着鱼灯的光，鱼在水里游，灯在水里晃，那个场面，照片只能拍出个大概。
 
-![鞭炮迎福鱼，红纸屑铺满地](/images/anhui-yudeng-bianpao.jpg)
+![鞭炮迎福鱼，红纸屑铺满地](/images/anhui-yudeng-bianpao.webp)
 
-![河边的鱼灯，倒影比真身还梦幻](/images/anhui-yudeng-shuiying.jpg)
+![河边的鱼灯，倒影比真身还梦幻](/images/anhui-yudeng-shuiying.webp)
 
 队伍里还有举火把的，火光一窜一窜，鱼灯的眼睛在烟里若隐若现。抬灯的人其实挺累，鱼灯不轻，巷子又窄，还得跟着锣鼓的节奏摆动，让鱼看起来像在水里扭。围观的人举着手机追着跑，孩子们提着小鱼灯跟在后头，跑丢了也不怕——满村都是灯，跟着光走就能回家。
 
-![火把映着鱼头，烟火气十足](/images/anhui-yudeng-huoba.jpg)
+![火把映着鱼头，烟火气十足](/images/anhui-yudeng-huoba.webp)
 
 ## 在外打工的人，过年回来扎鱼
 
@@ -53,9 +53,9 @@ description: 安徽歙县汪满田村，每年正月十三到十六，几百条�
 
 更让人高兴的是年轻人回来了。在外地工作的村民，过年专门赶回来扎灯、抬灯；村里还培养了一批年轻的传承人。以前怕的是手艺没人接，现在鱼灯成了村子的名片，年轻人愿意学，老手艺人也乐意教。六百多年的老规矩，就这么跟新日子接上了。
 
-![街巷里的人和鱼，谁也不让谁](/images/anhui-yudeng-jiexiang.jpg)
+![街巷里的人和鱼，谁也不让谁](/images/anhui-yudeng-jiexiang.webp)
 
-![鱼灯游起来，尾巴都带着光](/images/anhui-yudeng-youyi.jpg)
+![鱼灯游起来，尾巴都带着光](/images/anhui-yudeng-youyi.webp)
 
 ## 想去看，先想清楚这几件事
 

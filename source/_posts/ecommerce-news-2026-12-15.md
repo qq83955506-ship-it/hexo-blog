@@ -4,14 +4,14 @@ date: 2026-12-15 20:00:00
 tags: [电商资讯, 淘宝天猫, AI, 双旦礼遇季]
 categories:
 - "电商资讯"
-cover: "/images/ecommerce-20261215-cover.jpg"
+cover: "/images/ecommerce-20261215-cover.webp"
 ---
 
 今日精选国内电商与 AI 资讯共 10 条。双12主期刚收官，年末档期没有空窗：天猫双旦礼遇季今天接档到 12 月 25 日，1688 商人节同日进入爆发日，一边卖货一边备货。规则侧更值得盯紧——抖音价格违规新规 12 月 17 日生效，严重档新增限单和冻结货款；小红书店铺分同时卡着闪拍权限和账期，分数正在从展示指标变成硬门槛。AI 侧看千问办公电商版把跨平台看板和素材批量生成装进一个工作台、豆包成为独立成交渠道后 GEO 成新课题，以及京东数字人直播带动商家 GMV 超 235 亿元。以下为 2026 年 12 月 15 日日报。
 
 ## 一、国内电商资讯
 
-![电商包裹分拣](/images/ecommerce-20261215-cover.jpg)
+![电商包裹分拣](/images/ecommerce-20261215-cover.webp)
 
 ### 1. 天猫双旦礼遇季今日接档，官方立减卖到 12 月 25 日
 
@@ -37,7 +37,7 @@ cover: "/images/ecommerce-20261215-cover.jpg"
 
 来源：[抖音电商学习中心](https://school.jinritemai.com/doudian/web/articlev0/aJuvMnH6ioxd)；[抖音电商学习中心](https://school.jinritemai.com/doudian/web/articlev0/aJutXgFwMuys)
 
-![直播带货](/images/ecommerce-20261215-live.jpg)
+![直播带货](/images/ecommerce-20261215-live.webp)
 
 ### 4. 小红书店铺分变硬门槛：闪拍看 4.3 分，账期看 4.5 分
 
@@ -73,7 +73,7 @@ cover: "/images/ecommerce-20261215-cover.jpg"
 
 ## 二、AI 知识
 
-![AI 购物助手](/images/ecommerce-20261215-ai.jpg)
+![AI 购物助手](/images/ecommerce-20261215-ai.webp)
 
 ### 8. 千问办公电商版：跨平台看板、爆款素材、ROI 优化装进一个工作台
 

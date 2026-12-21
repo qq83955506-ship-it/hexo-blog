@@ -7,23 +7,23 @@ tags:
   - 技术教程
   - AI
   - DeepSeek
-cover: /images/deepseek-1214-cover.jpg
+cover: /images/deepseek-1214-cover.webp
 description: DeepSeek V4.1 Flash 1214这几天很火，OpenCode、WorkBuddy、Freebuff三个工具都能免费用，挨个说说怎么进、有什么坑。
 ---
 
 这几天 DeepSeek V4.1 Flash 1214 挺火，群里都在问怎么免费用。我试了一圈，现在有三个工具能白嫖它写代码，路子各不一样，挨个说。
 
-![Freebuff官网](/images/deepseek-1214-cover.jpg)
+![Freebuff官网](/images/deepseek-1214-cover.webp)
 
 先说 [OpenCode](https://opencode.ai/)。客户端下载装好，进设置、模型列表，免费的 DeepSeek V4.1 Flash 1214 就在里面，选上就能用，还能调推理强度，想让它多想一会儿还是快点出结果，自己看着办。
 
-![OpenCode界面](/images/deepseek-1214-opencode.jpg)
+![OpenCode界面](/images/deepseek-1214-opencode.webp)
 
 坑也有：有时候会跳「免费额度已用完」。我的处理顺序是先换个节点；不行就注册 OpenCode 账号，GitHub 登录就行，在后台创建自己的 API 密钥填回客户端；还不行就更新到最新版重装。实测更新完就能正常回复了，大部分人卡的其实是版本太旧。
 
 第二个是 WorkBuddy，腾讯今年推的全场景 AI 智能体桌面工作台。跟它说一句话，它自己拆步骤、调工具、读写你电脑里的文件，最后把成品交给你，不只是写代码。
 
-![WorkBuddy界面](/images/deepseek-1214-workbuddy.jpg)
+![WorkBuddy界面](/images/deepseek-1214-workbuddy.webp)
 
 下载注册登录，旧版本先检查更新到最新，模型列表里就有 DeepSeek 1214，免费到 12 月 31 号，还有十来天，能薅就薅。这里有个细节：DeepSeek 官方 12 月 14 日更新后，原来的 Flash 调用名没变，后端已经切到 V4.1 Flash 1214，所以 WorkBuddy 走官方通道，跑的就是新版，不用怀疑是不是挂羊头。
 

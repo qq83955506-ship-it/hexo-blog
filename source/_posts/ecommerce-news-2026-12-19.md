@@ -4,14 +4,14 @@ date: 2026-12-19 20:00:00
 tags: [电商资讯, 淘宝天猫, AI, 年货节]
 categories:
 - "电商资讯"
-cover: "/images/ecommerce-20261219-cover.jpg"
+cover: "/images/ecommerce-20261219-cover.webp"
 ---
 
 周六的消息不算多，但有几条挺实在：微信小店直接降佣来抢服饰商家，拼多多和抖音的年货、元旦大促都已经开跑，直播间那边又多了一个官方号。AI 这边，视频生成和经营智能体都在往「能干活」走。以下共 9 条，2026 年 12 月 19 日日报。
 
 ## 一、国内电商资讯
 
-![年货直播间](/images/ecommerce-20261219-cover.jpg)
+![年货直播间](/images/ecommerce-20261219-cover.webp)
 
 ### 1. 微信小店服饰降佣：货架交易费率降到 1%，还向淘天、抖音商家开放
 
@@ -63,7 +63,7 @@ cover: "/images/ecommerce-20261219-cover.jpg"
 
 ## 二、AI 知识
 
-![AI 电商视频生成](/images/ecommerce-20261219-ai.jpg)
+![AI 电商视频生成](/images/ecommerce-20261219-ai.webp)
 
 ### 7. 京东健康发布医药经营智能体 Medwork，秒送覆盖超 7 亿用户
 
@@ -81,7 +81,7 @@ cover: "/images/ecommerce-20261219-cover.jpg"
 
 来源：[news.cn](http://www.news.cn/tech/20261218/8031032378f7448493df9759d0ab15c9/c.html)
 
-![AI 生成电商视频素材](/images/ecommerce-20261219-live.jpg)
+![AI 生成电商视频素材](/images/ecommerce-20261219-live.webp)
 
 ### 9. SHOPLINE 发布 Horizon 2027：独立站开始拼 AI 经营和 GEO 流量
 

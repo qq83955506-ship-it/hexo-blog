@@ -4,14 +4,14 @@ date: 2026-12-13 20:00:00
 tags: [电商资讯, 淘宝天猫, AI, 双12]
 categories:
 - "电商资讯"
-cover: "/images/ecommerce-20261213-cover.jpg"
+cover: "/images/ecommerce-20261213-cover.webp"
 ---
 
 今日精选国内电商与 AI 资讯共 9 条。年末大促进入接档期：天猫双12将于 12 月 14 日收官、双旦礼遇季随即接续到 25 日；1688 商人节 12 月 15 日正式启动，年终备货窗口打开；微信内测把小程序店铺和商品接入微信小店公域场景。AI 侧重点看阿里成立企业 AI 事业部、京东眼镜 AI 试戴覆盖数十万款商品，以及飞猪 AI 旗舰店把市场信息处理耗时缩短 90%。以下为 2026 年 12 月 13 日日报。
 
 ## 一、国内电商资讯
 
-![年末大促物流分拣](/images/ecommerce-20261213-cover.jpg)
+![年末大促物流分拣](/images/ecommerce-20261213-cover.webp)
 
 ### 1. 天猫双12明日收官，双旦礼遇季 12 月 15 日接档至 25 日
 
@@ -37,7 +37,7 @@ cover: "/images/ecommerce-20261213-cover.jpg"
 
 来源：[亿邦动力](https://www.ebrun.com/20261209/728176.shtml)
 
-![直播电商带货](/images/ecommerce-20261213-live.jpg)
+![直播电商带货](/images/ecommerce-20261213-live.webp)
 
 ### 4. 抖音收紧服务商 CPS 准入：入驻超 365 天、续约率也要达标
 
@@ -65,7 +65,7 @@ cover: "/images/ecommerce-20261213-cover.jpg"
 
 ## 二、AI 知识
 
-![AI 虚拟试戴眼镜](/images/ecommerce-20261213-tryon.jpg)
+![AI 虚拟试戴眼镜](/images/ecommerce-20261213-tryon.webp)
 
 ### 7. 阿里成立企业 AI 事业部，整合千问办公、钉钉、Qoder、瓴羊
 

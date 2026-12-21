@@ -1089,7 +1089,7 @@ home_top:
   banner:
     tips: 国风民俗
     title: 进入国风民俗板块
-    image: /images/card-bg.jpg
+    image: /images/card-bg.webp
     link: /categories/国风民俗/
 
 # 朋友圈配置

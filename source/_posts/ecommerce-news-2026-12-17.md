@@ -4,14 +4,14 @@ date: 2026-12-17 20:00:00
 tags: [电商资讯, 淘宝天猫, AI, 年货节]
 categories:
 - "电商资讯"
-cover: "/images/ecommerce-20261217-cover.jpg"
+cover: "/images/ecommerce-20261217-cover.webp"
 ---
 
 今天这期有点「监管味」。快手因为幽灵外卖被罚没 4.17 亿元，收银台里支付和信贷混着摆的平台被挨个点名，微信小店刚把服务号放进带货渠道，拼多多则在清理海淘直邮的不合规物流商。另一头，年末生意照常转：京东 MALL 三重补贴抢跨年焕新，亚马逊全球开店跨境峰会在厦门收官。AI 侧看上海出台「人工智能+消费」行动方案、京东 JoyAI 个人智能体公测，以及连连数字把 AI 数字员工接进了跨境支付。以下共 9 条，2026 年 12 月 17 日日报。
 
 ## 一、国内电商资讯
 
-![电商仓配分拣](/images/ecommerce-20261217-cover.jpg)
+![电商仓配分拣](/images/ecommerce-20261217-cover.webp)
 
 ### 1. 快手幽灵外卖被罚没 4.17 亿元，3740 家店全部下架
 
@@ -37,7 +37,7 @@ cover: "/images/ecommerce-20261217-cover.jpg"
 
 来源：[人人都是自媒体](https://www.woshizmt.cn/category/weixin/3507.html)
 
-![直播带货](/images/ecommerce-20261217-live.jpg)
+![直播带货](/images/ecommerce-20261217-live.webp)
 
 ### 4. 拼多多清退不合规海淘物流商，轨迹对不上按虚假发货处理
 
@@ -65,7 +65,7 @@ cover: "/images/ecommerce-20261217-cover.jpg"
 
 ## 二、AI 知识
 
-![AI 购物助手](/images/ecommerce-20261217-ai.jpg)
+![AI 购物助手](/images/ecommerce-20261217-ai.webp)
 
 ### 7. 上海出台「人工智能+消费」行动方案，电商智能体被点名扶持
 

@@ -4,14 +4,14 @@ date: 2026-12-18 20:00:00
 tags: [电商资讯, 淘宝天猫, AI, 年货节]
 categories:
 - "电商资讯"
-cover: "/images/ecommerce-20261218-cover.jpg"
+cover: "/images/ecommerce-20261218-cover.webp"
 ---
 
 今天翻了一圈消息，最扎眼的不是谁家又发了多少补贴，而是几份新规和意见稿。补贴会过期，规则会留下来，所以我先把规则类的往前放，年货节和 AI 的放后面。以下共 9 条，2026 年 12 月 18 日日报。
 
 ## 一、国内电商资讯
 
-![直播带货](/images/ecommerce-20261218-live.jpg)
+![直播带货](/images/ecommerce-20261218-live.webp)
 
 ### 1. 直播电商广告，要出监管指南了
 
@@ -63,7 +63,7 @@ cover: "/images/ecommerce-20261218-cover.jpg"
 
 ## 二、AI 知识
 
-![AI 导购与电商](/images/ecommerce-20261218-ai.jpg)
+![AI 导购与电商](/images/ecommerce-20261218-ai.webp)
 
 ### 7. GEO 开始算成交了：慧博「慧智见」把 AI 曝光对齐到 SKU
 

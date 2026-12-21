@@ -22,7 +22,35 @@ function hasThumb(stem) {
   return thumbSet.has(stem + '.webp');
 }
 
+// 4) 境外 CDN 脚本/样式改站内自托管（source/js/vendor、source/css/vendor），
+//    首页用不上的（灯箱/二维码/快捷键/提示条）加 defer 不挡渲染
+//    （2026-12-21 晚用户反馈 F5 仍慢：境外 CDN 单个 0.6–2.4s）
+const VENDOR_MAP = {
+  'https://cdn.cbd.int/pace-js@1.2.4/pace.min.js': '/js/vendor/pace.min.js',
+  'https://cdn.cbd.int/@fancyapps/ui@6.1.6/dist/fancybox/fancybox.umd.js': '/js/vendor/fancybox.umd.js',
+  'https://cdn.cbd.int/instant.page@5.2.0/instantpage.js': '/js/vendor/instantpage.js',
+  'https://cdn.cbd.int/node-snackbar@0.1.16/dist/snackbar.min.js': '/js/vendor/snackbar.min.js',
+  'https://npm.elemecdn.com/anzhiyu-theme-static@1.0.0/dark/dark.js': '/js/vendor/dark.js',
+  'https://cdn.cbd.int/anzhiyu-theme-static@1.0.0/waterfall/waterfall.js': '/js/vendor/waterfall.js',
+  'https://cdn.cbd.int/qrcodejs@1.0.0/qrcode.min.js': '/js/vendor/qrcode.min.js',
+  'https://cdn.cbd.int/pjax@0.2.8/pjax.min.js': '/js/vendor/pjax.min.js',
+  'https://cdn.cbd.int/anzhiyu-theme-static@1.1.5/accesskey/accesskey.js': '/js/vendor/accesskey.js',
+  'https://cdn.cbd.int/node-snackbar@0.1.16/dist/snackbar.min.css': '/css/vendor/snackbar.min.css',
+  'https://cdn.cbd.int/@fancyapps/ui@6.1.6/dist/fancybox/fancybox.css': '/css/vendor/fancybox.css',
+  'https://npm.elemecdn.com/anzhiyu-theme-static@1.0.0/swiper/swiper.min.css': '/css/vendor/swiper.min.css',
+  'https://cdn.cbd.int/anzhiyu-theme-static@1.1.10/progress_bar/progress_bar.css': '/css/vendor/progress_bar.css',
+  'https://cdn.cbd.int/anzhiyu-theme-static@1.1.9/icon/ali_iconfont_css.css': '/css/vendor/ali_iconfont_css.css'
+};
+const DEFER_SRC = ['/js/vendor/fancybox.umd.js', '/js/vendor/snackbar.min.js', '/js/vendor/qrcode.min.js', '/js/vendor/accesskey.js'];
+
 hexo.extend.filter.register('after_render:html', function (str) {
+  for (const [from, to] of Object.entries(VENDOR_MAP)) {
+    str = str.split(from).join(to);
+  }
+  for (const src of DEFER_SRC) {
+    str = str.replace('<script src="' + src + '">', '<script defer src="' + src + '">');
+    str = str.replace('<script charset="UTF-8" src="' + src + '">', '<script defer charset="UTF-8" src="' + src + '">');
+  }
   let coverIndex = 0;
   str = str.replace(/<img\b[^>]*>/g, function (tag) {
     // QQ 头像缩小请求尺寸（加载页大头像保持 640 高清，其余用 140 档）

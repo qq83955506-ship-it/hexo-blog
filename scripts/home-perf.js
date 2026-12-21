@@ -41,7 +41,7 @@ const VENDOR_MAP = {
   'https://cdn.cbd.int/anzhiyu-theme-static@1.1.10/progress_bar/progress_bar.css': '/css/vendor/progress_bar.css',
   'https://cdn.cbd.int/anzhiyu-theme-static@1.1.9/icon/ali_iconfont_css.css': '/css/vendor/ali_iconfont_css.css'
 };
-const DEFER_SRC = ['/js/vendor/fancybox.umd.js', '/js/vendor/snackbar.min.js', '/js/vendor/qrcode.min.js', '/js/vendor/accesskey.js'];
+const DEFER_SRC = ['/js/vendor/fancybox.umd.js', '/js/vendor/snackbar.min.js', '/js/vendor/qrcode.min.js', '/js/vendor/accesskey.js', '/js/tw_cn.js'];
 
 hexo.extend.filter.register('after_render:html', function (str) {
   for (const [from, to] of Object.entries(VENDOR_MAP)) {

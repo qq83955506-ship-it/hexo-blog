@@ -1263,6 +1263,7 @@ inject:
     # - <link rel="stylesheet" href="/css/custom.css" media="defer" onload="this.media='all'">
 
   bottom:
+    - <script src="/js/comment-position.js?v=1"></script>
     - <script src="/js/scroll-top.js?v=2"></script>
     - <script src="/js/joe-card.js?v=99"></script>
     - <script src="/js/weather-card.js?v=3"></script>

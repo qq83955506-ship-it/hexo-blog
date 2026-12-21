@@ -45,7 +45,7 @@
     /* 飘落饺子 / 福 / 金点 */
     '.dz-fall{position:absolute;top:-6vh;will-change:transform,opacity;animation:dz-fall linear infinite}',
     '@keyframes dz-fall{0%{transform:translate3d(0,-6vh,0) rotate(0deg);opacity:0}8%{opacity:1}88%{opacity:1}100%{transform:translate3d(var(--sway,4vw),112vh,0) rotate(300deg);opacity:0}}',
-    '@media (max-width:900px){.dz-couplet,.dz-lantern.small{display:none}.dz-lantern{transform:scale(.78)}.dz-lantern.left{left:6px}.dz-lantern.right{right:6px}.dz-banner{top:58px;font-size:13px}}',
+    '@media (max-width:900px){.dz-couplet,.dz-lantern.small{display:none}.dz-lantern{width:52px}.dz-lantern .string{height:24px}.dz-lantern .body{width:52px;height:44px;font-size:23px;line-height:44px}.dz-lantern .tassel{height:18px}.dz-lantern.left{left:6px}.dz-lantern.right{right:6px}.dz-banner{top:58px;font-size:13px;max-width:92vw}}',
     '@media (prefers-reduced-motion:reduce){.dz-lantern,.dz-fall,.dz-banner{animation:none!important}.dz-fall{display:none}}'
   ].join('\n');
   var style = document.createElement('style');
@@ -73,7 +73,7 @@
     rain.innerHTML = '';
     var isPost = /^\/20\d\d\//.test(location.pathname);
     if (isPost) return;
-    var n = Math.min(46, Math.max(26, Math.floor(innerWidth / 34)));
+    var n = innerWidth < 600 ? 18 : Math.min(46, Math.max(26, Math.floor(innerWidth / 34)));
     for (var i = 0; i < n; i++) {
       var s = document.createElement('span');
       var g = glyphs[i % glyphs.length];

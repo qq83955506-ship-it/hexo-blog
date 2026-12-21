@@ -39,7 +39,7 @@ const VENDOR_MAP = {
   'https://cdn.cbd.int/@fancyapps/ui@6.1.6/dist/fancybox/fancybox.css': '/css/vendor/fancybox.css',
   'https://npm.elemecdn.com/anzhiyu-theme-static@1.0.0/swiper/swiper.min.css': '/css/vendor/swiper.min.css',
   'https://cdn.cbd.int/anzhiyu-theme-static@1.1.10/progress_bar/progress_bar.css': '/css/vendor/progress_bar.css',
-  'https://cdn.cbd.int/anzhiyu-theme-static@1.1.9/icon/ali_iconfont_css.css': '/css/vendor/ali_iconfont_css.css'
+  'https://cdn.cbd.int/anzhiyu-theme-static@1.1.9/icon/ali_iconfont_css.css': '/css/vendor/ali_iconfont_css.css?v=2'
 };
 const DEFER_SRC = ['/js/vendor/fancybox.umd.js', '/js/vendor/snackbar.min.js', '/js/vendor/qrcode.min.js', '/js/vendor/accesskey.js', '/js/tw_cn.js'];
 

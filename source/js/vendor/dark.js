@@ -43,8 +43,12 @@ function dark() {
       h = s.getContext("2d");
       for (var t = 0; t < i; t++) c[t] = new y, c[t].reset();
       u()
-  }(), function t() {
-      document.getElementsByTagName('html')[0].getAttribute('data-theme') == 'dark' && u(), window.requestAnimationFrame(t)
+  }(), function t(now) {
+      window.requestAnimationFrame(t);
+      if (document.hidden) return;
+      if (now - (t._last || 0) < 33) return;
+      t._last = now;
+      document.getElementsByTagName('html')[0].getAttribute('data-theme') == 'dark' && u()
   }()
 };
 dark()

@@ -51,9 +51,12 @@
     var dragging = false, moved = 0, lastX = 0, lastY = 0;
     var hovering = false, visible = true;
 
-    function frame() {
+    var lastT = 0;
+    function frame(now) {
       raf = requestAnimationFrame(frame);
       if (!visible || document.hidden) return;
+      if (now - lastT < 33 && !dragging) return;
+      lastT = now;
       if (!dragging) {
         var targetY = hovering ? 0.0012 : 0.0035; // 悬停放慢，方便点
         velY += (targetY - velY) * 0.04;

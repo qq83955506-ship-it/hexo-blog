@@ -64,19 +64,21 @@ window.JOE_CARD = {
         WIDGETS.map(function (w) { return '<button type="button" class="jc-pick' + (w === pendant ? ' active' : '') + '" data-kind="widget" data-val="' + w + '">' + (w === '0' ? '<span class="jc-none">无</span>' : '<img src="/images/widget/' + w + '.webp" alt="' + w + '" loading="lazy">') + '<span>' + w + '</span></button>'; }).join('') +
         '</div></div>' : '');
     aside.insertBefore(card, aside.firstChild);
-    // 统计数：从站内页面数
-    fetch('/archives/').then(function (r) { return r.text(); }).then(function (h) {
-      var posts = (h.match(/archive-article-title|article-sort-item-title/g) || []).length;
-      document.querySelectorAll('[data-jc-stat="post"]').forEach(function (e) { e.textContent = posts || '-'; });
-    }).catch(function () {});
-    fetch('/categories/').then(function (r) { return r.text(); }).then(function (h) {
-      var n = new Set(h.match(/href="\/categories\/[^"\/]+\//g) || []).size;
-      document.querySelectorAll('[data-jc-stat="category"]').forEach(function (e) { e.textContent = n || '-'; });
-    }).catch(function () {});
-    fetch('/tags/').then(function (r) { return r.text(); }).then(function (h) {
-      var n = new Set(h.match(/href="\/tags\/[^"\/]+\//g) || []).size;
-      document.querySelectorAll('[data-jc-stat="tag"]').forEach(function (e) { e.textContent = n || '-'; });
-    }).catch(function () {});
+    // 统计数：读主题已渲染的 .site-data（文章/标签/分类真值），不再抓归档/标签/分类页现数
+    // 旧法数的是分页后的归档页（恒为每页10篇）和标签页链接数（虚高），且每次多3个请求拖慢首页
+    var siteData = {};
+    document.querySelectorAll('.site-data a').forEach(function (a) {
+      var num = a.querySelector('.length-num');
+      if (!num) return;
+      var href = a.getAttribute('href') || '';
+      if (href.indexOf('/archives') === 0) siteData.post = num.textContent.trim();
+      else if (href.indexOf('/tags') === 0) siteData.tag = num.textContent.trim();
+      else if (href.indexOf('/categories') === 0) siteData.category = num.textContent.trim();
+    });
+    ['post', 'tag', 'category'].forEach(function (k) {
+      if (!siteData[k]) return;
+      document.querySelectorAll('[data-jc-stat="' + k + '"]').forEach(function (e) { e.textContent = siteData[k]; });
+    });
     document.querySelectorAll('[data-jc-stat="comment"]').forEach(function (e) { e.textContent = '0'; });
     card.querySelectorAll('.jc-pick').forEach(function (b) {
       b.onclick = function () { localStorage.setItem(b.dataset.kind === 'frame' ? 'joe-frame' : 'joe-pendant', b.dataset.val); location.reload(); };

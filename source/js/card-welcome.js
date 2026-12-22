@@ -52,10 +52,14 @@
     if (!el) return;
     var region = (d.region || '').replace(/省$/, '').replace(/市$/, '');
     var city = d.city || '';
-    var place = region && city && region !== city.replace(/市$/, '')
-      ? region + '省 ' + city
-      : (city || region || '远方');
-    if (d.country && d.country !== 'CN') place = d.country + ' ' + place;
+    var place;
+    if (d.country && d.country !== 'CN') {
+      place = [d.country, region, city].filter(Boolean).join(' ');
+    } else {
+      place = region && city && region !== city.replace(/市$/, '')
+        ? region + '省 ' + city
+        : (city || region || '远方');
+    }
     var km = '';
     var lat = parseFloat(d.latitude), lng = parseFloat(d.longitude);
     if (!isNaN(lat) && !isNaN(lng)) {

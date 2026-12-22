@@ -133,5 +133,3 @@ Cloudflare 会扫描现有 DNS 记录，确认后继续，然后给出两个 Nam
 3. Squarespace 验证邮件 15 天内必须完成，过期域名会被暂停。
 4. 只能一年一年续，不能一次买多年；绑的卡别注销，余额留够，续费失败域名会过期。
 5. 管理员账号 用户名@你的域名 和密码记好，Squarespace 和 Google 后台都靠它登录。
-
-教程参考：[smallstep.one 的土耳其区便宜域名教程](https://smallstep.one/turkey-google-workspace-cheap-domain/)，已有博友按这个流程亲测走通，截图都是实测过程。价格和规则随时可能变，以你结账页实际显示为准。

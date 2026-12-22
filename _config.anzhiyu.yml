@@ -1260,6 +1260,7 @@ inject:
     - <link rel="stylesheet" href="/css/joe-card.css?v=7">
     - <style>.author-content-item.personalities,.author-content-item.myphoto,.author-content-item.game-yuanshen,.author-content-item.comic-content,.author-content-item.like-music,.author-content-item.like-technology{display:none !important}</style>
     - <style>.post-reward{display:none !important}</style>
+    - <style>.twikoo .tk-owo-emotion[src*="/stickers/bren/"]{width:120px}</style>
     - <style>#sidebar-menus{padding:20px 18px}#sidebar-menus .sidebar-site-data{background:linear-gradient(135deg,#425AEF,#7b8cff);border-radius:16px;padding:14px 0;margin-bottom:16px}#sidebar-menus .sidebar-site-data a{color:#fff}#sidebar-menus .sidebar-menu-item-title{font-size:12px;opacity:.55;margin:14px 4px 8px;display:block}#sidebar-menus .menu-item{border-radius:12px}#sidebar-menus .site-page{padding:10px 12px;border-radius:12px}#sidebar-menus .site-page:hover{background:rgba(66,90,239,.1)}</style>
     - <style>.card-widget.card-info{background:url(/images/thumb/card-bg.webp) center/cover no-repeat !important}.card-widget.card-info .author-info__desc{white-space:normal !important;line-height:1.5;max-width:9em}</style>
     # 自定义css

@@ -30,6 +30,9 @@
     '香港': '东方之珠，我的爱人',
     '澳门': '小城故事多，充满喜和乐'
   };
+  // 国内地名转汉字（Cloudflare 返回英文拼音），国外保持英文
+  var PROV = { Beijing:'北京', Tianjin:'天津', Hebei:'河北', Shanxi:'山西', 'Inner Mongolia':'内蒙古', Liaoning:'辽宁', Jilin:'吉林', Heilongjiang:'黑龙江', Shanghai:'上海', Jiangsu:'江苏', Zhejiang:'浙江', Anhui:'安徽', Fujian:'福建', Jiangxi:'江西', Shandong:'山东', Henan:'河南', Hubei:'湖北', Hunan:'湖南', Guangdong:'广东', Guangxi:'广西', Hainan:'海南', Chongqing:'重庆', Sichuan:'四川', Guizhou:'贵州', Yunnan:'云南', Tibet:'西藏', Xizang:'西藏', Shaanxi:'陕西', Gansu:'甘肃', Qinghai:'青海', Ningxia:'宁夏', Xinjiang:'新疆', Taiwan:'台湾', 'Hong Kong':'香港', Macau:'澳门', Macao:'澳门' };
+  var CITY = { Hangzhou:'杭州', Ningbo:'宁波', Wenzhou:'温州', Jiaxing:'嘉兴', Huzhou:'湖州', Shaoxing:'绍兴', Jinhua:'金华', Quzhou:'衢州', Zhoushan:'舟山', Taizhou:'台州', Lishui:'丽水', Nanjing:'南京', Suzhou:'苏州', Wuxi:'无锡', Changzhou:'常州', Xuzhou:'徐州', Nantong:'南通', Yangzhou:'扬州', Zhenjiang:'镇江', Yancheng:'盐城', Huai\'an':'淮安', Lianyungang:'连云港', Suqian:'宿迁', Taizhou2:'泰州', Shanghai:'上海', Beijing:'北京', Guangzhou:'广州', Shenzhen:'深圳', Dongguan:'东莞', Foshan:'佛山', Zhuhai:'珠海', Zhongshan:'中山', Huizhou:'惠州', Shantou:'汕头', Chengdu:'成都', Chongqing:'重庆', Wuhan:'武汉', Changsha:'长沙', Zhengzhou:'郑州', Xi\'an':'西安', Tianjin:'天津', Qingdao:'青岛', Jinan:'济南', Dalian:'大连', Shenyang:'沈阳', Harbin:'哈尔滨', Changchun:'长春', Kunming:'昆明', Guiyang:'贵阳', Fuzhou:'福州', Xiamen:'厦门', Quanzhou:'泉州', Nanchang:'南昌', Hefei:'合肥', Shijiazhuang:'石家庄', Taiyuan:'太原', Hohhot:'呼和浩特', Urumqi:'乌鲁木齐', Lhasa:'拉萨', Yinchuan:'银川', Xining:'西宁', Lanzhou:'兰州', Haikou:'海口', Sanya:'三亚', Nanning:'南宁', Taipei:'台北', 'Hong Kong':'香港', Macau:'澳门' };
   function dist(lat1, lng1, lat2, lng2) {
     var R = 6371, rad = Math.PI / 180;
     var dLat = (lat2 - lat1) * rad, dLng = (lng2 - lng1) * rad;
@@ -54,11 +57,14 @@
     var city = d.city || '';
     var place;
     if (d.country && d.country !== 'CN') {
+      // 国外：英文原样
       place = [d.country, region, city].filter(Boolean).join(' ');
     } else {
-      place = region && city && region !== city.replace(/市$/, '')
-        ? region + '省 ' + city
-        : (city || region || '远方');
+      // 国内：汉字，格式「浙江 杭州」
+      var rCn = PROV[region] || region;
+      var cCn = CITY[city] || city.replace(/市$/, '');
+      region = rCn;
+      place = rCn && cCn && rCn !== cCn ? rCn + ' ' + cCn : (cCn || rCn || '远方');
     }
     var km = '';
     var lat = parseFloat(d.latitude), lng = parseFloat(d.longitude);

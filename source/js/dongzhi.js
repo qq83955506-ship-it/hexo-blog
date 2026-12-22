@@ -92,4 +92,29 @@
   }
   buildRain();
   document.addEventListener('pjax:complete', buildRain);
+
+  /* 冬至海报弹窗：一进来弹一张海报+一句话，关掉后本次浏览不再弹 */
+  try {
+    if (!sessionStorage.getItem('dz-poster-seen')) {
+      var popCss = document.createElement('style');
+      popCss.textContent = '#dz-pop{position:fixed;inset:0;z-index:10000;background:rgba(20,8,6,.72);display:flex;align-items:center;justify-content:center;padding:20px;box-sizing:border-box}' +
+        '#dz-pop .card{max-width:min(420px,92vw);max-height:92vh;overflow:auto;background:#fff8ee;border-radius:18px;padding:14px;text-align:center;box-shadow:0 18px 60px rgba(0,0,0,.45)}' +
+        '#dz-pop img{width:100%;border-radius:12px;display:block}' +
+        '#dz-pop p{margin:14px 6px 6px;font-size:17px;line-height:1.6;color:#5a2a1a}' +
+        '#dz-pop button{margin:10px 0 4px;border:0;border-radius:999px;padding:10px 34px;font-size:15px;background:#b91c1c;color:#fff;cursor:pointer}';
+      document.head.appendChild(popCss);
+      var pop = document.createElement('div');
+      pop.id = 'dz-pop';
+      pop.innerHTML = '<div class="card"><img src="/images/dongzhi-poster.webp" alt="冬至海报">' +
+        '<p>冬至大如年，人间小团圆。今晚吃饺子，也别落下汤圆。</p>' +
+        '<button type="button">冬至安康</button></div>';
+      document.body.appendChild(pop);
+      var closePop = function () {
+        pop.remove();
+        try { sessionStorage.setItem('dz-poster-seen', '1'); } catch (e) {}
+      };
+      pop.querySelector('button').addEventListener('click', closePop);
+      pop.addEventListener('click', function (e) { if (e.target === pop) closePop(); });
+    }
+  } catch (e) { /* 弹窗失败不影响页面 */ }
 })();

@@ -2,8 +2,8 @@
 (function () {
   var left = document.querySelector('.footer-bar-left');
   if (!left || document.getElementById('footer-stats')) return;
-  var start = new Date(2026, 11, 11); // 建站 2026-12-11
-  var days = Math.max(1, Math.floor((Date.now() - start.getTime()) / 86400000) + 1);
+  var start = Date.UTC(2026, 11, 11); // 建站 2026-12-11，与侧边栏 runtimeshow 同口径（满24小时算1天）
+  var days = Math.max(1, Math.floor((Date.now() - start) / 86400000));
   var wrap = document.createElement('div');
   wrap.id = 'footer-stats';
   wrap.style.cssText = 'font-size:12px;opacity:.65;margin-top:2px';

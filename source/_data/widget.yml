@@ -1,1 +1,3 @@
-top: []
+top:
+  - class_name: card-welcome
+    html: '<div class="item-headline"><i class="anzhiyufont anzhiyu-icon-user"></i><span>当前访客</span></div><div class="item-content"><div id="welcome-info-widget"><p>正在定位你的城市…</p></div></div><style>#welcome-info-widget p{margin:.45em 0;line-height:1.6}#welcome-info-widget .welcome-place,#welcome-info-widget .welcome-ip{color:var(--anzhiyu-main,#425AEF)}#welcome-info-widget .welcome-tip{color:#e6a23c;font-weight:600}</style>'

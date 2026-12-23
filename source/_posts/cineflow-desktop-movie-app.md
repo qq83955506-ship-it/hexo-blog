@@ -1,6 +1,6 @@
 ---
 title: 想看什么直接说，CineFlow 这款开源观影应用有点顺手
-date: 2026-12-23 20:05:00
+date: 2026-12-23 19:55:00
 categories: [折腾]
 tags: [开源项目, 影视, 桌面应用]
 cover: /images/cineflow-cover.webp

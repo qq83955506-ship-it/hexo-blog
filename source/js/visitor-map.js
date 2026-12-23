@@ -81,7 +81,10 @@
     var hit = false;
     try { hit = localStorage.getItem('visitor-map-day') !== today; } catch (e) {}
     var req = hit
-      ? fetch('/api/visitors', { method: 'POST' }).then(function (r) { return r.json(); })
+      ? fetch('/api/visitors', { method: 'POST', headers: { 'content-type': 'application/json', 'x-visitor-map': '1' },
+          body: JSON.stringify({ page: location.pathname, referrer: document.referrer || '',
+            screen: screen.width + 'x' + screen.height, lang: navigator.language || '' }) })
+          .then(function (r) { return r.json(); })
       : fetch('/api/visitors').then(function (r) { return r.json(); });
     req.then(function (d) {
       if (hit) { try { localStorage.setItem('visitor-map-day', today); } catch (e) {} }

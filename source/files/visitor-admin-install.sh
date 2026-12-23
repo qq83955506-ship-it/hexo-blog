@@ -12,7 +12,7 @@ if [ ! -f /opt/visitor-admin/cert.pem ]; then
   [ -x "$HOME/.acme.sh/acme.sh" ] && ACME="$HOME/.acme.sh/acme.sh"
   if [ -n "$ACME" ]; then
     mkdir -p /var/www/html
-    "$ACME" --issue -d sg1.83955506.xyz -w /var/www/html --keylength ec-384 || true
+    "$ACME" --issue --server letsencrypt -d sg1.83955506.xyz -w /var/www/html --keylength ec-384 || true
     "$ACME" --install-cert -d sg1.83955506.xyz --ecc \
       --fullchain-file /opt/visitor-admin/cert.pem \
       --key-file /opt/visitor-admin/key.pem \

@@ -103,7 +103,7 @@ hexo.extend.filter.register('after_render:html', function (str) {
     let out = tag;
     const m = out.match(/src="\/images\/([^"/]+)\.(?:jpe?g|png|webp)"/i);
     if (m && hasThumb(m[1])) {
-      out = out.replace(m[0], 'src="/images/thumb/' + m[1] + '.webp"');
+      out = out.replace(m[0], 'src="/images/thumb/' + m[1] + '.webp?v=2"');
     }
     if (coverIndex === 1) {
       const sm = out.match(/src="([^"]+)"/);
@@ -112,7 +112,7 @@ hexo.extend.filter.register('after_render:html', function (str) {
     if (/loading=/.test(out)) return out;
     if (coverIndex <= 2) {
       out = out.replace('<img', '<img loading="eager" fetchpriority="high" decoding="async"');
-    } else if (coverIndex <= 8) {
+    } else if (coverIndex <= 4) {
       out = out.replace('<img', '<img loading="eager" decoding="async"');
     } else {
       out = out.replace('<img', '<img loading="lazy" decoding="async"');

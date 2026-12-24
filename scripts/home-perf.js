@@ -56,6 +56,7 @@ const JOE_CSS = '/* 博主卡片（复刻 theme-joe-next BloggerCard，CC BY-NC-
 hexo.extend.filter.register('after_generate', function () {
   const headers = [
     '/*',
+    '  X-Blog-Perf: 1',
     '  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=86400',
     '/js/*',
     '  Cache-Control: public, max-age=86400, stale-while-revalidate=604800',

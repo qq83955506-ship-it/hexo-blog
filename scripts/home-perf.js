@@ -53,7 +53,7 @@ const JOE_CSS = '/* 博主卡片（复刻 theme-joe-next BloggerCard，CC BY-NC-
 
 // 6) CF Pages 缓存头（2026-12-24 极致提速）：HTML 边缘缓存 5 分钟 + SWR，
 //    静态资源长缓存。Hexo 不拷贝下划线文件，生成后手动写 public/_headers
-hexo.on('generateAfter', function () {
+hexo.extend.filter.register('after_generate', function () {
   const headers = [
     '/*',
     '  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=86400',

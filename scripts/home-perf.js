@@ -41,10 +41,10 @@ const VENDOR_MAP = {
   'https://cdn.cbd.int/anzhiyu-theme-static@1.1.10/progress_bar/progress_bar.css': '/css/vendor/progress_bar.css',
   'https://cdn.cbd.int/anzhiyu-theme-static@1.1.9/icon/ali_iconfont_css.css': '/css/vendor/ali_iconfont_css.css?v=2'
 };
-const DEFER_SRC = ['/js/vendor/snackbar.min.js', '/js/tw_cn.js'];
+const DEFER_SRC = ['/js/vendor/snackbar.min.js', '/js/tw_cn.js', '/js/vendor/fancybox.umd.js', '/js/vendor/qrcode.min.js'];
 // 5) 首屏用不上的重脚本改闲时加载（2026-12-24 极致提速用户批准）：
 //    灯箱/二维码/快捷键/瀑布流/本地搜索，浏览器空闲后再拉，不挡首屏
-const IDLE_SRC = ['/js/vendor/fancybox.umd.js', '/js/vendor/qrcode.min.js', '/js/vendor/accesskey.js', '/js/vendor/waterfall.js', '/js/search/local-search.js'];
+const IDLE_SRC = ['/js/vendor/accesskey.js', '/js/vendor/waterfall.js', '/js/search/local-search.js']; // 注意：fancybox/qrcode 被 main.js 初始化直接调用，闲时加载会抛错打断菜单绑定，只能 defer
 const IDLE_LOADER = '<script>/*idle-scripts*/(function(){var l=' + JSON.stringify(IDLE_SRC) + ';function go(){l.forEach(function(s){var t=document.createElement("script");t.src=s;t.defer=true;document.body.appendChild(t)})}if("requestIdleCallback" in window){requestIdleCallback(go,{timeout:2500})}else{setTimeout(go,1500)}})();</script>';
 
 

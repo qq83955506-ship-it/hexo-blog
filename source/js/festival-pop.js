@@ -1,11 +1,11 @@
 /* 节日/节气海报进站弹窗：仅当天（Asia/Shanghai）弹出，关掉后本次浏览不再弹，次日自动消失。 */
 (function () {
   'use strict';
-  var DATE = '2026-12-24';
-  var IMG = '/images/pinganye-poster.webp';
-  var ALT = '平安夜海报';
-  var TEXT = '平安夜，愿你平安喜乐，万事顺遂。';
-  var BTN = '平安喜乐';
+  var DATE = '2026-12-25';
+  var IMG = '/images/shengdan-poster.webp';
+  var ALT = '圣诞节海报';
+  var TEXT = '圣诞快乐，愿你被这个冬天温柔以待。';
+  var BTN = '圣诞快乐';
   var today = '';
   try {
     today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Shanghai' }).format(new Date());

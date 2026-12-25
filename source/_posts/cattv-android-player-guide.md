@@ -11,7 +11,7 @@ cover: /images/cattv-tv-home.webp
 description: CatTV 是一款基于 AVBox 二次开发的开源安卓视频播放器，支持本地播放和自主配置播放源，无广告、无追踪，数据只存本地，手机、平板、TV 三端都有适配。
 ---
 
-最近刷 GitHub 看到一个新项目 [CatTV](https://github.com/cx342662/CatTV)，口号是「随心乐享，每一天」。它是一款面向安卓的轻量视频播放器，基于开源项目 AVBox 做品牌调整和二次开发，Kotlin 写的，AGPL-3.0 协议开源，目前最新版是 v1.3.9。
+最近刷 GitHub 看到一个新项目 CatTV，口号是「随心乐享，每一天」。它是一款面向安卓的轻量视频播放器，基于开源项目 AVBox 做品牌调整和二次开发，Kotlin 写的，AGPL-3.0 协议开源，目前最新版是 v1.3.9。
 
 ![CatTV TV端首页](/images/cattv-tv-home.webp)
 
@@ -32,7 +32,9 @@ description: CatTV 是一款基于 AVBox 二次开发的开源安卓视频播放
 
 ## 怎么下载
 
-去项目主页的 Releases 页面下 APK 就行：[github.com/cx342662/CatTV/releases](https://github.com/cx342662/CatTV/releases)。项目地址：[https://github.com/cx342662/CatTV](https://github.com/cx342662/CatTV)
+去项目主页的 Releases 页面下 APK 就行，链接在下面，评论后即可查看：
+
+<div class="comment-lock" data-comment-lock="W3sibGFiZWwiOiAi6aG555uu5Li76aG1IiwgInVybCI6ICJodHRwczovL2dpdGh1Yi5jb20vY3gzNDI2NjIvQ2F0VFYifSwgeyJsYWJlbCI6ICJSZWxlYXNlcyDkuIvovb0gQVBLIiwgInVybCI6ICJodHRwczovL2dpdGh1Yi5jb20vY3gzNDI2NjIvQ2F0VFYvcmVsZWFzZXMifV0=" style="border:1px dashed var(--anzhiyu-main,#425aef);border-radius:12px;padding:14px 16px;margin:12px 0;line-height:1.8">🔒 项目主页与下载链接已隐藏，<a href="#post-comment">在下方评论后</a>即可查看（评论后稍等几秒自动显示）。</div>
 
 装好之后就是个干净的播放器界面，本地视频直接能播；播放源需要自己在设置里配置，这里就不展开了，大家按自己的需求来，注意用合法合规的源。
 

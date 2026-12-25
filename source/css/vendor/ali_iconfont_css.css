@@ -1,6 +1,6 @@
 @font-face {
   font-family: "anzhiyufont";
-  src: url('./font_2508400_fpn9ui60u6q.woff?t=1690446183540') format('woff');
+  src: url('./font_2508400_fpn9ui60u6q.woff2') format('woff2'), url('./font_2508400_fpn9ui60u6q.woff?t=1690446183540') format('woff');
 }
 .anzhiyufont {
   font-family: "anzhiyufont" !important;

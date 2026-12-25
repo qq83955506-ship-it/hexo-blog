@@ -1302,6 +1302,7 @@ inject:
 
   bottom:
     - <script src="/js/comment-position.js?v=1"></script>
+    - <script src="/js/comment-lock.js?v=1" defer></script>
     - <script src="/js/reveal.js?v=1" defer></script>
     - <script src="/js/scroll-top.js?v=2"></script>
     - <script src="/js/joe-card.js?v=100"></script>

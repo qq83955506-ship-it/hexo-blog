@@ -146,6 +146,13 @@ CITY_CN = {
  'Rio de Janeiro':'里约热内卢','Buenos Aires':'布宜诺斯艾利斯','Santiago':'圣地亚哥','Lima':'利马',
  'Bogotá':'波哥大','Bogota':'波哥大','Mexico City':'墨西哥城',
 }
+def ref_domain(ref):
+    r = (ref or '').strip()
+    if not r: return '直接访问'
+    try: host = urlparse(r).netloc
+    except Exception: host = ''
+    if not host: host = r.split('/')[0]
+    return host.lower() or '直接访问'
 def zh_country(c): return COUNTRY_CN.get(c, c)
 def zh_region(r): return REGION_CN.get(r, r)
 def zh_city(c): return CITY_CN.get(c, c)
@@ -333,34 +340,46 @@ class H(BaseHTTPRequestHandler):
             for r in rows: agg[zh_region(r['k'])] = agg.get(zh_region(r['k']), 0) + r['n']
             items = sorted(agg.items(), key=lambda x: -x[1])[:8]
             return ''.join(f'<tr><td>{html.escape(k)}</td><td>{v}</td></tr>' for k, v in items) or '<tr><td colspan="2">暂无</td></tr>'
+        def top_referrer():
+            rows = c.execute("SELECT referrer k, COUNT(*) n FROM visits WHERE bot=0 GROUP BY referrer").fetchall()
+            agg = {}; total = 0
+            for r in rows:
+                d = ref_domain(r['k']); agg[d] = agg.get(d, 0) + r['n']; total += r['n']
+            if not total: return '<tr><td colspan="3">暂无</td></tr>'
+            items = sorted(agg.items(), key=lambda x: -x[1])[:10]
+            return ''.join(f'<tr><td>{html.escape(k)}</td><td>{v}</td><td>{v * 100 / total:.1f}%</td></tr>' for k, v in items)
         filt = q.get('f', ['all'])[0]
         where = {'bot': 'WHERE bot=1', 'real': 'WHERE bot=0', 'counted': 'WHERE counted=1'}.get(filt, '')
         kw = q.get('kw', [''])[0].strip()
         args = []
         if kw:
-            where += (' AND ' if where else 'WHERE ') + '(ip LIKE ? OR region LIKE ? OR city LIKE ? OR page LIKE ? OR ua LIKE ?)'
-            args = [f'%{kw}%'] * 5
+            where += (' AND ' if where else 'WHERE ') + '(ip LIKE ? OR region LIKE ? OR city LIKE ? OR page LIKE ? OR ua LIKE ? OR referrer LIKE ?)'
+            args = [f'%{kw}%'] * 6
         rows = c.execute(f'SELECT * FROM visits {where} ORDER BY id DESC LIMIT 200', args).fetchall()
         trs = ''
         for r in rows:
             t = time.strftime('%m-%d %H:%M:%S', time.gmtime(r['ts'] + 8 * 3600))
             place = ' '.join(x for x in [zh_country(r['country']), zh_region(r['region']), zh_city(r['city'])] if x)
             tag = '<span class="tag bot">机器人</span>' if r['bot'] else ('<span class="tag">已计入</span>' if r['counted'] else '<span class="tag no">未计入</span>')
+            ref = (r['referrer'] or '').strip()
+            ref_cell = (f'<td title="{html.escape(ref)}">{html.escape(ref_domain(ref))}</td>' if ref
+                        else '<td><span class="tag no">直接访问</span></td>')
             trs += (f'<tr><td>{t}</td><td>{html.escape(r["ip"] or "")}</td><td>{html.escape(place)}</td>'
                     f'<td>{html.escape(r["device"] or "")} · {html.escape(r["os"] or "")} · {html.escape(r["browser"] or "")}</td>'
-                    f'<td>{html.escape(r["page"] or "")}</td><td>{tag} {html.escape(r["bot_reason"] or "")}</td>'
+                    f'<td>{html.escape(r["page"] or "")}</td>{ref_cell}<td>{tag} {html.escape(r["bot_reason"] or "")}</td>'
                     f'<td title="{html.escape(r["ua"] or "")}">{html.escape((r["asn_org"] or "")[:28])}</td></tr>')
         body = f'''<div class="wrap"><h1>访客地图后台</h1>
-        <div class="sub">记录博客每次访客上报的 IP、设备、地区与页面；机器人与机房 IP 只记录、不计入地图。 <a href="/export.csv">导出 CSV</a> · <a href="/logout">退出</a></div>
+        <div class="sub">记录博客每次访客上报的 IP、设备、地区、页面与来源；机器人与机房 IP 只记录、不计入地图。 <a href="/export.csv">导出 CSV</a> · <a href="/logout">退出</a></div>
         <div class="cards">{''.join(f'<div class="card"><b>{v}</b><span>{k}</span></div>' for k, v in stats)}</div>
         <div class="row">
           <a href="/?f=all"><button class="ghost">全部</button></a><a href="/?f=real"><button class="ghost">真实访客</button></a>
           <a href="/?f=bot"><button class="ghost">机器人/机房</button></a><a href="/?f=counted"><button class="ghost">已计入地图</button></a>
-          <form method="get" class="row"><input name="kw" value="{html.escape(kw)}" placeholder="搜 IP / 地区 / 页面"><button>搜索</button></form>
+          <form method="get" class="row"><input name="kw" value="{html.escape(kw)}" placeholder="搜 IP / 地区 / 页面 / 来源"><button>搜索</button></form>
           <form method="post" action="/reset-map" onsubmit="return confirm('清零博客访客地图的聚合计数？后台明细记录保留。')"><button class="ghost">清零地图计数</button></form>
         </div>
-        <div class="panel"><table><tr><th>时间</th><th>IP</th><th>地区</th><th>设备</th><th>页面</th><th>状态</th><th>运营商/机房</th></tr>{trs or '<tr><td colspan="7">暂无记录，等第一位访客</td></tr>'}</table></div>
+        <div class="panel"><table><tr><th>时间</th><th>IP</th><th>地区</th><th>设备</th><th>页面</th><th>来源</th><th>状态</th><th>运营商/机房</th></tr>{trs or '<tr><td colspan="8">暂无记录，等第一位访客</td></tr>'}</table></div>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px">
+          <div class="panel"><h3>来源 Top</h3><table><tr><th>来源域名</th><th>次数</th><th>占比</th></tr>{top_referrer()}</table></div>
           <div class="panel"><h3>地区 Top</h3><table>{top_region()}</table></div>
           <div class="panel"><h3>设备</h3><table>{top('device')}</table></div>
           <div class="panel"><h3>浏览器</h3><table>{top('browser')}</table></div>

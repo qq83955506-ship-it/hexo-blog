@@ -43,6 +43,6 @@ description: 楠神TV 是我给家里老人做的电视端空壳播放器，安�
 
 APK 下载链接在下面，评论后即可查看：
 
-<div class="comment-lock" data-comment-lock="W3sibGFiZWwiOiAi5qWg56WeVFYgQVBLIOS4i+i9vSIsICJ1cmwiOiAiaHR0cHM6Ly9pbWcuODM5NTU1MDYueHl6L2ZpbGUvMTc5ODI2NTM2MzczN19uYW5zaGVuLXR2LmFwayJ9XQ==" style="border:1px dashed var(--anzhiyu-main,#425aef);border-radius:12px;padding:14px 16px;margin:12px 0;line-height:1.8">🔒 下载链接已隐藏，<a href="#post-comment">在下方评论后</a>即可查看（评论后稍等几秒自动显示）。</div>
+<div class="comment-lock" data-comment-lock="W3sibGFiZWwiOiAi5qWg56WeVFYgQVBLIOS4i+i9vSIsICJ1cmwiOiAiaHR0cHM6Ly9pbWcuODM5NTU1MDYueHl6L2ZpbGUvMTc5ODI3NjM1OTM2Nl9uYW5zaGVuLXR2MS4xLmFwayJ9XQ==" style="border:1px dashed var(--anzhiyu-main,#425aef);border-radius:12px;padding:14px 16px;margin:12px 0;line-height:1.8">🔒 下载链接已隐藏，<a href="#post-comment">在下方评论后</a>即可查看（评论后稍等几秒自动显示）。</div>
 
-装到电视或盒子上就能用。再次提醒：这是空壳播放器，不提供任何源，源请自己准备合法合规的。有问题评论区留言，我看到会回。
+现在下载的是 1.1 版，修了个小毛病：播放时连按两下返回键就能退出回桌面，不会再退不出去。装到电视或盒子上就能用。再次提醒：这是空壳播放器，不提供任何源，源请自己准备合法合规的。有问题评论区留言，我看到会回。

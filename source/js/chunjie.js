@@ -66,7 +66,7 @@
     '<div class="cj-couplet left">龙狮闹新春</div>' +
     '<div class="cj-couplet right">三羊开泰喜</div>' +
     '<div class="cj-banner">羊年大吉 · 龙狮呈祥</div>' +
-    '<img class="cj-sheep" src="/images/chunjie-sheep.webp" alt="羊年吉祥物">' +
+    '<img class="cj-sheep" src="/images/chunjie-sheep.webp" alt="羊年吉祥物" style="display:block">' +
     '<div class="cj-rain"></div>';
   document.body.appendChild(fx);
 

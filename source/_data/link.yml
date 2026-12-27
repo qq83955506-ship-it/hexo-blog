@@ -10,30 +10,14 @@
   class_desc: 欢迎交换友链
   flink_style: anzhiyu
   link_list:
-    - name: CMLiussss Blog
-      link: https://blog.cmliussss.com
-      avatar: https://blog.cmliussss.com/img/favicon.ico
-      descr: CM喂饭干货满满
     - name: Mereith's Blog
       link: https://www.mereith.com/
       avatar: /images/friends/mereith.jpg
       descr: 技术、分享、折腾
-    - name: 若梦博客
-      link: https://www.rmbk.cc
-      avatar: https://www.rmbk.cc/favicon.ico
-      descr: 中文独立博客聚合与收录
     - name: 笔墨迹
       link: https://bimoji.cn
       avatar: https://bimoji.cn/images/blogscn-icon.png
       descr: 致敬还在写博客的我们
-    - name: 核桃小屋
-      link: https://www.htaoo.com
-      avatar: https://img.htaoo.wxxx.net/img/logo1.png
-      descr: 生活，处处有惊喜
-    - name: 好站网
-      link: https://haozhan.wang
-      avatar: https://haozhan.wang/favicon.ico
-      descr: 优质网站收录与推荐
     - name: 博客集
       link: https://bloginc.cn
       avatar: https://bloginc.cn/favicon.ico
@@ -50,35 +34,11 @@
       link: https://www.iczrx.cn/
       avatar: https://q2.qlogo.cn/headimg_dl?dst_uin=1463656527&spec=640
       descr: 做好量变的准备，促进事物的质变。
-    - name: 果果闪光堆放处
-      link: https://blog.kokomi.me/
-      avatar: https://blog.kokomi.me/images/avatar.jpg
-      descr: 赛博痒痒挠，专治不舒服
     - name: WishMeLz
       link: https://blog.itsse.cn/
       avatar: https://blog.itsse.cn/favicon.ico
       descr: 记录一些我感兴趣的事，希望与大家分享
-    - name: 姓王者的博客
-      link: https://xingwangzhe.fun/
-      avatar: https://xingwangzhe.fun/avatar.webp
-      descr: 探索、学习、进步、创造无限可能！
-    - name: 橙树志
-      link: https://citydatum.cn/
-      avatar: https://citydatum.cn/wp-content/uploads/2024/12/citydatum-512.png
-      descr: 过已过，来未来，唯当下。
-    - name: 貓魚 – 2Cat.Net
-      link: https://2cat.net/
-      avatar: https://2cat.net/wp-content/uploads/2026/10/cropped-IMG_20261030_161633-32x32.png
-      descr: 記錄貓魚日常生活同好玩趣事
-    - name: crzliang
-      link: https://blog.crzliang.cn/
-      avatar: https://avatars.githubusercontent.com/u/47844112?v=4
-      descr: 爱骑摩托、摄影、研究网络安全和喜欢折腾
     - name: 阿锋的小宇宙
       link: https://blog.feng.pub/
       avatar: https://blog.feng.pub/static/logo/avatar.jpg
       descr: 沧海一粟，微亮而渺小。
-    - name: 玻狸的笔记本
-      link: https://note.glassfoxowo.com/
-      avatar: https://note.glassfoxowo.com/favicon.avif
-      descr: 玻狸的笔记本，全是水，偶尔能找到一些技术文章。

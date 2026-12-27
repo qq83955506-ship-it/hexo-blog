@@ -324,10 +324,10 @@ class H(BaseHTTPRequestHandler):
         def one(sql, *a):
             r = c.execute(sql, a).fetchone(); return r[0] if r and r[0] is not None else 0
         stats = [
+            ('今日真实访客', f"{one('SELECT COUNT(DISTINCT ip) FROM visits WHERE day=? AND bot=0', today)} 人"),
+            ('总计真实访客', f"{one('SELECT COUNT(DISTINCT ip) FROM visits WHERE bot=0')} 人"),
             ('今日记录', one('SELECT COUNT(*) FROM visits WHERE day=?', today)),
-            ('今日独立 IP', one('SELECT COUNT(DISTINCT ip) FROM visits WHERE day=? AND bot=0', today)),
             ('累计记录', one('SELECT COUNT(*) FROM visits')),
-            ('累计独立 IP', one('SELECT COUNT(DISTINCT ip) FROM visits WHERE bot=0')),
             ('机器人/机房拦截', one('SELECT COUNT(*) FROM visits WHERE bot=1')),
             ('计入地图', one('SELECT COUNT(*) FROM visits WHERE counted=1')),
         ]

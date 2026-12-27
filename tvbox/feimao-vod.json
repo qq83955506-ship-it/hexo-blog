@@ -1,5 +1,7 @@
 {
   "spider": "https://img2.gelonghui.com/library/39734-6aae12c8-0cd4-4119-941b-0c0db3c355be.png;md5;39734fc30dc00a73358cb35cbc9fa7ff",
+  "wallpaper": "https://深色壁纸.xxooo.cf/",
+  "logo": "http://w.junce.dpdns.org/fm.gif",
   "sites": [
     {
       "key": "csp_Duopan",
@@ -479,5 +481,6 @@
         "document.getElementsByClassName('swal-button swal-button--confirm')[0].click()"
       ]
     }
-  ]
+  ],
+  "lives": []
 }

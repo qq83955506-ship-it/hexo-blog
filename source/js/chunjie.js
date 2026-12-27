@@ -61,14 +61,14 @@
     '<div class="cj-lantern right"><div class="string"></div><div class="body">春</div><div class="tassel"></div></div>' +
     '<div class="cj-lantern small left2"><div class="string"></div><div class="body">喜</div><div class="tassel"></div></div>' +
     '<div class="cj-lantern small right2"><div class="string"></div><div class="body">乐</div><div class="tassel"></div></div>' +
-    '<div class="cj-couplet left">春回大地暖</div>' +
-    '<div class="cj-couplet right">福满人间喜</div>' +
-    '<div class="cj-banner">新春大吉 · 万事胜意</div>' +
+    '<div class="cj-couplet left">龙狮闹新春</div>' +
+    '<div class="cj-couplet right">三羊开泰喜</div>' +
+    '<div class="cj-banner">羊年大吉 · 龙狮呈祥</div>' +
     '<div class="cj-rain"></div>';
   document.body.appendChild(fx);
 
   var rain = fx.querySelector('.cj-rain');
-  var glyphs = ['福', '福', '春', '喜', '✦', '●', '✦', '福'];
+  var glyphs = ['福', '羊', '春', '喜', '🦁', '✦', '●', '福'];
   function buildRain() {
     rain.innerHTML = '';
     var isPost = /^\/20\d\d\//.test(location.pathname);
@@ -79,10 +79,10 @@
       var g = glyphs[i % glyphs.length];
       s.className = 'cj-fall';
       s.textContent = g;
-      var size = (g === '福' || g === '春' || g === '喜') ? 17 + Math.random() * 12 : 9 + Math.random() * 8;
+      var size = (g === '🦁') ? 26 + Math.random() * 14 : (g === '福' || g === '春' || g === '喜' || g === '羊') ? 17 + Math.random() * 12 : 9 + Math.random() * 8;
       s.style.left = (Math.random() * 100) + 'vw';
       s.style.fontSize = size + 'px';
-      s.style.color = (g === '福' || g === '春' || g === '喜') ? 'rgba(216,30,38,.75)' : 'rgba(232,182,76,.85)';
+      s.style.color = (g === '福' || g === '春' || g === '喜' || g === '羊') ? 'rgba(216,30,38,.75)' : 'rgba(232,182,76,.85)';
       s.style.fontWeight = '700';
       s.style.setProperty('--sway', (Math.random() * 10 - 5) + 'vw');
       s.style.animationDuration = (7 + Math.random() * 8) + 's';

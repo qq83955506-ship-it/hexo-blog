@@ -16,4 +16,4 @@ cover: /images/meow-cover.webp
 
 几个已知限制作者写得很坦白：源站播放地址常绑定 IP 几分钟过期，上游线路经常整条失效要手动换线；iPhone 的 IPA 未签名要自签，免费 Apple ID 七天过期；部分投影仪有 32 位聚合搜索崩溃问题，已隔离进程退避重试。还有一条有意思的声明：代码文档测试发版全程 AI 驱动，作者没法逐版本人工验证，升级自己斟酌。
 
-安装包都在 GitHub Releases，按设备选：电视投影仪手机装 APK，Windows 有安装版和免安装版，macOS 分 Apple 芯片和 Intel，飞牛有 fpk 包，NAS 直接 Docker。项目 GPL-3.0 开源，文档站 upchr.github.io/meow，仓库 github.com/upchr/meow。
+安装包都在 GitHub Releases，按设备选：电视投影仪手机装 APK，Windows 有安装版和免安装版，macOS 分 Apple 芯片和 Intel，飞牛有 fpk 包，NAS 直接 Docker。项目 GPL-3.0 开源，文档站 [upchr.github.io/meow](https://upchr.github.io/meow/)，仓库 [github.com/upchr/meow](https://github.com/upchr/meow)。

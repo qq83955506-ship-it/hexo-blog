@@ -10,6 +10,8 @@ Koreplay 是给 Android 手机和平板设计的媒体播放器，10 月建仓�
 
 ![可啾](/images/koreplay-cover.webp)
 
+![Koreplay 官网展示图](/images/koreplay-app.webp)
+
 它最大的特点是插件化：本体只负责启动和插件校验，界面、播放器、脚本运行环境、追剧扩展全是按需安装的插件。首次打开只有文件管理，连上插件市场装好界面和 Media3 播放器，重启才进主界面。接口依赖什么脚本就装什么运行环境，JAR、JavaScript、Python、Node.js 各有各的插件，不用的一概不装，包体干净。插件变更后应用会核验签名、完整性、架构和兼容性。
 
 ![主题与外观设置](/images/koreplay-appearance.webp)
@@ -25,6 +27,8 @@ Koreplay 是给 Android 手机和平板设计的媒体播放器，10 月建仓�
 ![弹幕外观设置](/images/koreplay-danmaku.webp)
 
 追剧党有个扩展：装上后详情页点追更进本机周历，按日期看更新，看到 85% 自动标记看过。连接自己的 Trakt 账号还能多设备同步待看列表和已看集数，离线操作排队联网再同步。
+
+官网还补了桌面版：Koreplay PC 支持 Windows、macOS、Linux，基于 Qt 6、Rust 与 libmpv，支持 10-bit HDR、杜比视界、蓝光 ISO，内置 Anime4K、FSR 等实时超分着色器，凭据走系统安全托管。桌面与移动两套原生客户端共享配置格式、首页主题与追更体系。安卓通用本体仅约 12 MB。
 
 安装要 Android 8.0 以上 ARM 手机或平板，Releases 里下文件名含 mobile-universal 的 APK，ARM32 和 ARM64 通用。项目不内置媒体源，接口配置自己在设置里添加。项目主页、下载和官网链接在下面，评论后即可查看：
 

@@ -6,6 +6,8 @@
   limit: 30
   top_background: /images/essay-bg.webp
   essay_list:
+    - content: 遇到问题，分析问题，解决问题，验证结果！
+      date: 2026-12-31
     - content: 浙江也下雪了
       date: 2026-12-19
       image:

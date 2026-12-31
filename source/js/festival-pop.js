@@ -32,6 +32,14 @@
       try { sessionStorage.setItem('festival-pop-seen-' + DATE, '1'); } catch (e) {}
     };
     pop.querySelector('button').addEventListener('click', closePop);
+    var btn = pop.querySelector('button');
+    var left = 3;
+    btn.textContent = BTN + '（' + left + '）';
+    var timer = setInterval(function () {
+      left -= 1;
+      if (left <= 0) { clearInterval(timer); closePop(); }
+      else { btn.textContent = BTN + '（' + left + '）'; }
+    }, 1000);
     pop.addEventListener('click', function (e) { if (e.target === pop) closePop(); });
   } catch (e) { /* 弹窗失败不影响页面 */ }
 })();

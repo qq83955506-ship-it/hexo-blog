@@ -444,7 +444,7 @@ footer:
   owner:
     enable: true
     since: 2026
-  custom_text: <a href="https://www.travellings.cn/go.html" target="_blank" rel="noopener" title="开往-友链接力"><img src="/images/badge/travellings.gif" alt="开往-友链接力" width="120" style="display:block;margin:0 auto"></a>
+  custom_text: <a href="https://icp.gov.moe/20270100.html" target="_blank">萌ICP备20270100号</a><br><a href="https://www.travellings.cn/go.html" target="_blank" rel="noopener" title="开往-友链接力"><img src="/images/badge/travellings.gif" alt="开往-友链接力" width="120" style="display:block;margin:0 auto"></a>
   runtime:
     enable: true
     launch_time: 12/11/2026 00:00:00 # 网站上线时间

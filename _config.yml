@@ -123,7 +123,7 @@ feed:
   content_limit: 140
   content_limit_delim: ' '
   order_by: -date
-  icon: https://q1.qlogo.cn/g?b=qq&nk=83955506&s=640
+  icon: /images/avatar.webp
   autodiscovery: true
   template:
 

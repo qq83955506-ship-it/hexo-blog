@@ -1306,7 +1306,7 @@ inject:
     - <script src="/js/comment-lock.js?v=1" defer></script>
     - <script src="/js/reveal.js?v=1" defer></script>
     - <script src="/js/scroll-top.js?v=2"></script>
-    - <script src="/js/joe-card.js?v=100"></script>
+    - <script src="/js/joe-card.js?v=101"></script>
     - <script src="/js/daynight.js?v=1"></script>
     - <script src="/js/footer-stats.js?v=3"></script>
     - <script src="/js/dongzhi.js?v=4" defer></script>

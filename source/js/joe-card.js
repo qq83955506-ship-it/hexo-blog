@@ -51,8 +51,8 @@ window.JOE_CARD = {
       '<img class="jc-cover" src="' + c.cover + '" alt="">' +
       '<div class="jc-user"><div class="jc-avatar-wrap' + (c.avatar_shape === 'rounded' ? ' round' : '') + '">' +
       '<img class="jc-avatar" src="' + c.avatar + '" alt="博主头像">' +
-      (frame !== '0' ? '<img class="jc-frame ' + frame + '" src="/images/frame/' + frame + '.webp" alt="">' : '') +
-      (pendant !== '0' ? '<img class="jc-widget ' + pendant + '" src="/images/widget/' + pendant + '.webp" alt="">' : '') +
+      (frame !== '0' ? '<img class="jc-frame ' + frame + '" src="/images/frame/' + frame + '.webp?v=2" alt="">' : '') +
+      (pendant !== '0' ? '<img class="jc-widget ' + pendant + '" src="/images/widget/' + pendant + '.webp?v=2" alt="">' : '') +
       '</div><a class="jc-name" href="/">' + c.name +
       (c.level ? ' <span class="jc-level" title="博主">👑</span>' : '') + '</a>' + motto + '</div>' +
       '<div class="jc-count">' + items + '</div>' +

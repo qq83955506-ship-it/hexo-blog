@@ -50,7 +50,7 @@ nav:
       item:
         - name: Halo博客
           link: https://blog.951928534.xyz
-          icon: https://q1.qlogo.cn/g?b=qq&nk=83955506&s=640
+          icon: /images/avatar.webp
 
 # mourn （哀悼日，指定日期网站简单变灰，不包括滚动条）
 # 注意： 仅网站首页变灰，其他页面正常显示
@@ -153,11 +153,11 @@ katex:
 # --------------------------------------
 
 # Favicon（网站图标）
-favicon: https://q1.qlogo.cn/g?b=qq&nk=83955506&s=640
+favicon: /images/avatar.webp
 
 # Avatar (头像)
 avatar:
-  img: https://q1.qlogo.cn/g?b=qq&nk=83955506&s=640
+  img: /images/avatar.webp
   effect: false
 
 # Disable all banner image
@@ -262,10 +262,10 @@ post_copyright:
 reward:
   enable: false
   QR_code:
-    - img: https://q1.qlogo.cn/g?b=qq&nk=83955506&s=640
+    - img: /images/avatar.webp
       link:
       text: 微信
-    - img: https://q1.qlogo.cn/g?b=qq&nk=83955506&s=640
+    - img: /images/avatar.webp
       link:
       text: 支付宝
 
@@ -474,7 +474,7 @@ footer:
       #   message: 本站采用知识共享署名-非商业性使用-相同方式共享4.0国际许可协议进行许可
   socialBar:
     enable: true
-    centerImg: https://q1.qlogo.cn/g?b=qq&nk=83955506&s=140
+    centerImg: /images/avatar.webp
     left:
       - title: 邮箱
         link: mailto:qqq83955506@gmail.com
@@ -838,7 +838,7 @@ preloader:
   source: 3
   # pace theme (see https://codebyzach.github.io/pace/)
   pace_css_url:
-  avatar: https://q1.qlogo.cn/g?b=qq&nk=83955506&s=640 # 自定加载动画义头像
+  avatar: /images/avatar.webp # 自定加载动画义头像
 
 # aside (侧边栏)
 # --------------------------------------
@@ -1313,7 +1313,7 @@ inject:
     - <script src="/js/festival-pop.js?v=3" defer></script>
     - <script src="/js/chunjie.js?v=7" defer></script>
     - '<style>#bber .timeline #waterfall{opacity:1 !important}#bber ul.list{display:block !important}#bber .timeline ul li.bber-item{width:100% !important;margin:0 0 0 !important;border:none !important;border-bottom:1px solid var(--anzhiyu-card-border,#eee) !important;border-radius:0 !important;box-shadow:none !important;background:transparent !important;padding:16px 4px 12px 64px !important;position:relative}.moments-head{position:absolute;left:4px;top:16px;width:44px;height:44px;border-radius:6px;overflow:hidden}.moments-head img{width:100%;height:100%;object-fit:cover}.moments-name{color:#576b95;font-weight:600;font-size:15px;margin-bottom:4px}#bber .datacont{font-size:15px;line-height:1.6}#bber .bber-container-img{display:grid !important;grid-template-columns:repeat(3,1fr);gap:4px;max-width:420px;margin-top:8px}#bber .bber-content-img img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px}#bber .bber-content-noimg{display:none !important}#bber .bber-item hr{display:none !important}#bber .bber-info-time{color:#999;font-size:12px}#bber .bber-info-time i{display:none}</style>'
-    - <script>(function(){function deco(){document.querySelectorAll('#bber li.bber-item').forEach(function(li){if(li.querySelector('.moments-head'))return;var h=document.createElement('div');h.className='moments-head';h.innerHTML='<img src="https://q1.qlogo.cn/g?b=qq&nk=83955506&s=140" alt="楠神">';li.prepend(h);var n=document.createElement('div');n.className='moments-name';n.textContent='楠神';li.insertBefore(n,li.firstChild.nextSibling)})}document.addEventListener('DOMContentLoaded',deco);document.addEventListener('pjax:complete',deco)})();</script>
+    - <script>(function(){function deco(){document.querySelectorAll('#bber li.bber-item').forEach(function(li){if(li.querySelector('.moments-head'))return;var h=document.createElement('div');h.className='moments-head';h.innerHTML='<img src="/images/avatar.webp" alt="楠神">';li.prepend(h);var n=document.createElement('div');n.className='moments-name';n.textContent='楠神';li.insertBefore(n,li.firstChild.nextSibling)})}document.addEventListener('DOMContentLoaded',deco);document.addEventListener('pjax:complete',deco)})();</script>
     - '<style>#bber .timeline #waterfall{opacity:1 !important}</style>'
     - <script>(function(){function fmt(){document.querySelectorAll('#bber time.datatime').forEach(function(t){var d=new Date(t.getAttribute('datetime'));if(isNaN(d))return;var p=function(n){return (n<10?'0':'')+n};var base=d.getFullYear()+'年'+(d.getMonth()+1)+'月'+d.getDate()+'日';t.textContent=(d.getHours()===8&&d.getMinutes()===0)?base:base+' '+p(d.getHours())+':'+p(d.getMinutes())})}document.addEventListener('DOMContentLoaded',function(){fmt();setTimeout(fmt,800)});document.addEventListener('pjax:complete',function(){fmt();setTimeout(fmt,800)})})();</script>
     - <script>(function(){var s=['/js/visitor-map.js?v=3','/js/tag-sphere.js?v=2'];function load(){s.forEach(function(u){var e=document.createElement('script');e.src=u;e.async=false;document.body.appendChild(e)})}if('requestIdleCallback' in window){requestIdleCallback(load,{timeout:2500})}else if(document.readyState==='complete'){setTimeout(load,300)}else{window.addEventListener('load',function(){setTimeout(load,300)})}})();</script>
